@@ -1,0 +1,4 @@
+# Raw downloads are evidence: preserve exact bytes for SHA-256 verification.
+data/raw/* -text
+*.pdf -text
+*.zip -text
