@@ -1,31 +1,186 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>城市轨道交通 · 图谱出行</title>
 <style>
-:root{font:15px/1.65 system-ui,sans-serif;color:#172d43;background:#f1f5f9}*{box-sizing:border-box}body{margin:0}header{background:#143f5a;color:white;padding:25px max(5vw,20px)}h1{margin:0;font-size:25px}header p{margin:5px 0;opacity:.8}main{max-width:1180px;margin:24px auto;padding:0 18px;display:grid;grid-template-columns:1fr 1fr;gap:18px}section{background:white;border-radius:14px;padding:22px;border:1px solid #dce5ec}h2{margin:0 0 14px;font-size:19px}.wide{grid-column:1/-1}label{display:block;margin:10px 0 4px}input,select,button{font:inherit;border:1px solid #c8d7e2;border-radius:7px;padding:8px 12px}input,select{max-width:100%;width:100%}button{background:#176681;color:white;cursor:pointer;margin-top:10px}button.alt{background:#eef4f7;color:#174660}pre{white-space:pre-wrap;word-break:break-word;max-height:380px;overflow:auto;font-size:12px;background:#f5f8fa;padding:14px}.row{display:flex;gap:10px}.row>*{flex:1}.hint{color:#637588;font-size:13px}.answer{white-space:pre-wrap;border-left:3px solid #2188a7;padding:10px;margin-top:14px}svg{width:100%;height:260px;background:#f7fafc;border-radius:8px}.error{color:#b02c26}#notice{padding:8px 5vw;background:#fff5db;font-size:13px}@media(max-width:760px){main{grid-template-columns:1fr}.wide{grid-column:auto}}
-</style></head><body><header><h1>城市轨道交通 · 图谱出行</h1><p>TuGraph · 路径比较 · 原始票价 · 官方证据</p></header><div id="notice">数据为官方CSV静态快照。不能据此保证设施实时可用、全程无障碍或列车行程时间。</div><main>
-<section><h2>账号与会话</h2><label>用户名</label><input id="username" autocomplete="username"><label>密码（至少12位）</label><input id="password" type="password" autocomplete="current-password"><div class="row"><button id="login">登录</button><button id="register" class="alt">注册普通用户</button><button id="logout" class="alt">退出</button></div><p id="identity" class="hint">尚未登录</p></section>
-<section><h2>数据连接</h2><button id="status">检查实际数据库状态</button><pre id="statusResult">等待检查；页面打开不代表数据库连接成功。</pre></section>
-<section class="wide"><h2>自然语言查询</h2><div class="row"><input id="question" placeholder="例如：香港站有哪些无障碍设施？"><select id="mode"><option value="baseline">规则检索（不调用模型）</option><option value="full">Schema感知 + GraphRAG（需免费额度）</option></select></div><div class="row"><input id="conversation" value="default" aria-label="会话编号"><button id="ask">发送</button><button id="history" class="alt">读取当前会话</button></div><div id="answer" class="answer">答案、执行查询和来源将展示在这里。</div><details><summary>实际Cypher、记录与来源</summary><pre id="chatResult"></pre></details></section>
-<section><h2>路径规划与比较</h2><label>起点</label><select id="source"></select><label>终点</label><select id="target"></select><button id="loadStations" class="alt">加载数据库站点</button> <button id="route">比较最少站数 / 最少换乘</button><pre id="routeResult"></pre></section>
-<section><h2>票价与无障碍</h2><p class="hint">使用左侧起终点查询完整OD票价。所有金额为港币，各支付及乘客字段分别保留。</p><button id="fares">查起终点票价</button> <button id="facilities" class="alt">查起点设施</button><pre id="fareResult"></pre></section>
-<section class="wide"><h2>起点邻域子图</h2><button id="graph">读取真实邻接关系</button><svg id="network" viewBox="0 0 1000 260" aria-label="车站邻域关系图"></svg><pre id="graphResult"></pre></section>
-<section class="wide"><h2>管理员知识维护</h2><p class="hint">仅管理员可用。修改前查看版本；停用为可恢复的逻辑操作，不会物理删除节点。关系增量维护及账号管理可使用 <a href="/docs" target="_blank">交互式API页面</a>。</p><div class="row"><select id="editLabel"><option>Station</option><option>Line</option><option>Fare</option><option>Facility</option></select><select id="editAction"><option value="update">更新</option><option value="create">新增</option><option value="retire">停用</option><option value="restore">恢复</option></select><input id="editId" placeholder="完整主键，例如 MTR:44"><input id="editVersion" type="number" min="0" value="1" aria-label="预期版本"></div><label>属性JSON（停用/恢复填 {}）</label><input id="editProperties" value="{}"><label>来源与修改说明</label><input id="editNote" placeholder="说明证据来源及修改理由"><button id="editSubmit">提交结构化维护请求</button> <button id="versions" class="alt">查看版本审计</button><pre id="editResult"></pre></section>
-</main><script>
-const $=id=>document.getElementById(id),show=(id,value)=>$(id).textContent=typeof value==='string'?value:JSON.stringify(value,null,2);
+:root{font:15px/1.7 "Segoe UI","Microsoft YaHei",sans-serif;color:#203b39;background:#f3f6f3;--green:#176b54;--muted:#6d7e78;--border:#e0e8e2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:30px}
+body{margin:0}
+a{color:var(--green)}
+button,input,select{font:inherit}
+button,a,input,select,summary{outline-offset:4px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d59137}
+button{border:1px solid transparent;border-radius:9px;padding:10px 17px;background:var(--green);color:white;cursor:pointer;transition:background .15s,transform .15s}
+button:hover{background:#115440}
+button:active{transform:translateY(1px)}
+button:disabled{opacity:.55;cursor:wait}
+button.alt{color:#29564a;background:#edf4ef;border-color:#dce7df}
+button.alt:hover{background:#e0ece3}
+.sidebar{position:fixed;inset:0 auto 0 0;width:224px;background:#153d34;color:#e3efe8;padding:32px 22px;display:flex;flex-direction:column;z-index:3}
+.brand{font-size:23px;font-weight:750;letter-spacing:1px}
+.brand small{display:block;font-size:10px;letter-spacing:3px;color:#a4c6b7;margin-top:4px}
+.rail-icon{display:inline-grid;place-items:center;background:#d5edaa;color:#153d34;border-radius:10px;width:36px;height:36px;margin-right:9px}
+.sidebar nav{display:grid;gap:9px;margin-top:48px}
+.sidebar nav a{color:#c7ddd1;text-decoration:none;padding:11px 12px;border-radius:8px;font-size:14px}
+.sidebar nav a:hover,.sidebar nav a.active{background:#2b5447;color:#fff}
+.nav-index{color:#8eb4a2;font-size:11px;margin-right:13px}
+.side-foot{margin-top:auto;font-size:11px;color:#a4c6b7;border-top:1px solid #386052;padding-top:20px}
+.workspace{margin-left:224px}
+.topbar{height:72px;border-bottom:1px solid var(--border);padding:0 38px;display:flex;align-items:center;justify-content:space-between;background:#fbfcfa;font-size:13px;color:var(--muted)}
+.topbar strong{color:#274b3e}
+.pill{border:1px solid #d5e3d8;border-radius:30px;padding:4px 11px;font-size:11px;background:#edf5eb;color:#42644d}
+main{max-width:1280px;margin:auto;padding:30px 38px 48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+section{min-width:0;background:#fff;border:1px solid var(--border);border-radius:15px;padding:25px;box-shadow:0 3px 12px #1b473405;scroll-margin-top:25px}
+section h2{font-size:18px;letter-spacing:.1px;margin:0 0 18px;display:flex;align-items:center;gap:11px}
+section h2:before{content:'';width:4px;height:18px;border-radius:5px;background:#80aa72}
+.wide{grid-column:1/-1}
+.hero{grid-column:1/-1;display:grid;grid-template-columns:1fr 210px;align-items:center;padding:8px 0 16px}
+.eyebrow{font-size:11px;letter-spacing:2px;color:var(--green);font-weight:700}
+.hero h1{font-size:clamp(27px,3vw,38px);letter-spacing:-1px;line-height:1.35;margin:12px 0}
+.hero p{color:var(--muted);max-width:600px;margin:0;font-size:14px}
+.hero-art{width:200px;height:135px;background:none}
+.metrics{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.metric{background:#eaf0e8;border:1px solid #dce6d7;border-radius:12px;padding:17px 21px}
+.metric strong{font-size:20px;display:block;color:#234f3e}
+.metric span{font-size:12px;color:#627c6a}
+.hint{color:var(--muted);font-size:12px}
+.section-number{font-size:11px;font-weight:400;color:var(--muted);margin-left:auto}
+label{display:block;font-size:12px;font-weight:600;color:#4e685d;margin:13px 0 6px}
+input,select{border:1px solid #d6e1d9;border-radius:8px;padding:11px 12px;width:100%;max-width:100%;color:#243f35;background:#fbfcfa;min-width:0}
+input:focus,select:focus{border-color:#519a77}
+button{margin-top:12px}
+.row{display:flex;gap:10px;align-items:center}
+.row>*{flex:1;min-width:0}
+.row button{flex:0 0 auto}
+.answer{white-space:pre-wrap;background:#f1f7ef;border:1px solid #dae9d5;border-radius:10px;padding:18px;margin:18px 0;color:#365442;min-height:80px}
+.answer:empty{display:none}
+pre{white-space:pre-wrap;word-break:break-word;max-height:340px;overflow:auto;font:12px/1.7 Consolas,monospace;background:#f5f7f4;border:1px solid #e7ece5;border-radius:9px;padding:15px;color:#4a6257}
+details{margin-top:15px}
+summary{cursor:pointer;color:#537563;font-size:12px;padding:6px 0}
+svg#network{width:100%;height:300px;background:#f7faf5;border:1px solid #e3ebe0;border-radius:10px;margin-top:16px}
+#notice{grid-column:1/-1;background:#faf5e8;border:1px solid #eee4c9;padding:12px 16px;border-radius:9px;color:#877044;font-size:12px}
+#identity{white-space:pre-wrap}
+.error{color:#ae4037}
+.feedback{padding:10px 13px;border-radius:8px;background:#fff1ed;color:#a43d32;margin-top:12px;font-size:13px}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0 15px}
+.chips button{background:#f5f7f2;border:1px solid #e1e8dc;color:#59714f;font-size:12px;padding:5px 11px;margin:0}
+.route-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.route-card{padding:18px;border:1px solid #dbe7da;border-radius:11px;background:#f9fcf7}
+.route-card h3{font-size:14px;margin:0 0 10px}
+.route-card .counts{font-size:24px;color:var(--green);font-weight:700}
+.route-card .counts small{font-size:12px;font-weight:400;color:var(--muted)}
+.journey{list-style:none;padding:0 0 0 7px;margin:17px 0}
+.journey li{border-left:2px solid #bed5b8;padding:0 0 14px 18px;position:relative;font-size:13px}
+.journey li:last-child{border:0;padding-bottom:0}
+.journey li:before{content:'';position:absolute;left:-5px;top:7px;width:8px;height:8px;border-radius:50%;background:#fff;border:2px solid #54845f}
+.journey li small{display:block;color:#7c8f7b;font-size:11px}
+.results-table{overflow:auto;margin-top:15px}
+.results-table table{border-collapse:collapse;width:100%;font-size:12px}
+.results-table td,.results-table th{text-align:left;border-bottom:1px solid #e4ece1;padding:10px;vertical-align:top}
+.results-table th{background:#f2f6ef;white-space:nowrap}
+.results-table td{min-width:110px;max-width:300px;overflow-wrap:anywhere}
+.chat-turn{border-bottom:1px solid var(--border);padding:14px 0;white-space:pre-wrap;font-size:13px}
+.chat-turn strong{display:block;color:var(--green);margin-bottom:5px}
+.empty{padding:22px 12px;text-align:center;color:#7b8c7e;font-size:13px}
+.footer{grid-column:1/-1;text-align:center;color:#849488;font-size:11px;padding:15px}
+.login-layout{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.login-layout label{margin-top:0}
+#statusResult{min-height:85px}
+#editProperties{font-family:Consolas,monospace}
+@media(min-width:1050px){#planner{grid-column:1/-1}
+#planner>label{display:inline-block;width:8%;margin-right:1%}
+#planner>select{width:37%;margin-right:3%}
+#planner>button{margin-top:20px}
+}
+@media(max-width:1050px){.sidebar{width:180px;padding:25px 15px}
+.workspace{margin-left:180px}
+main{padding:24px;gap:16px}
+.topbar{padding:0 24px}
+.row{flex-wrap:wrap}
+.row input,.row select{flex-basis:180px}
+.route-cards{grid-template-columns:1fr}
+}
+@media(max-width:720px){.sidebar{position:static;width:auto;padding:15px 18px}
+.brand{font-size:19px}
+.brand small,.side-foot{display:none}
+.sidebar nav{display:flex;overflow:auto;margin-top:15px;gap:5px}
+.sidebar nav a{white-space:nowrap;padding:7px 10px;font-size:12px}
+.nav-index{display:none}
+.workspace{margin-left:0}
+.topbar{height:50px;padding:0 18px;font-size:11px}
+main{padding:20px 16px;grid-template-columns:minmax(0,1fr)}
+.wide,.hero,.metrics{grid-column:1}
+.hero{grid-template-columns:1fr}
+.hero-art{display:none}
+.hero h1{font-size:28px}
+.metrics{gap:8px}
+.metric{padding:12px}
+.metric strong{font-size:16px}
+.metric span{font-size:10px}
+section{padding:20px}
+.login-layout{grid-template-columns:1fr}
+.row>*{flex-basis:100%}
+.row button{flex:1 1 auto}
+.route-cards{grid-template-columns:1fr}
+svg#network{height:240px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+button{transition:none}
+}
+
+</style></head><body><aside class="sidebar"><div class="brand"><span class="rail-icon">↟</span>港铁 · 智行<small>MTR GRAPH EXPLORER</small></div><nav aria-label="工作台导航"><a href="#planner" class="active"><span class="nav-index">01</span>出行规划</a><a href="#assistant"><span class="nav-index">02</span>智能问答</a><a href="#accessibility"><span class="nav-index">03</span>票价与无障碍</a><a href="#knowledge"><span class="nav-index">04</span>交通知识图谱</a><a href="#account"><span class="nav-index">05</span>账号与连接</a><a href="#maintenance"><span class="nav-index">06</span>知识维护</a></nav><div class="side-foot">专业综合实践 · 作业 04<br>TuGraph × GraphRAG<br>以官方数据为依据的出行探索</div></aside><div class="workspace"><div class="topbar"><span>城市轨道交通 / <strong>出行工作台</strong></span><span class="pill" id="sessionBadge">尚未登录</span></div><main><div class="hero"><div><div class="eyebrow">EXPLORE THE CITY, WITH EVIDENCE</div><h1>让每一程，都有据可循。</h1><p>探索港铁线路，比较换乘方案，查询票价与无障碍设施。<br>从真实交通网络出发，查看答案背后的图谱与来源。</p></div><svg class="hero-art" viewBox="0 0 210 140" aria-hidden="true"><path d="M15 115H80V30H180M35 20V75H150V120H195" fill="none" stroke="#b9cfa7" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 115H80V30H180" fill="none" stroke="#39765b" stroke-width="4"/><!-- 装饰性线路示意，不代表真实拓扑 --><g fill="#f3f6f3" stroke="#39765b" stroke-width="3"><circle cx="80" cy="75" r="8"/><circle cx="150" cy="75" r="8"/><circle cx="80" cy="30" r="5"/><circle cx="35" cy="20" r="5"/><circle cx="180" cy="30" r="5"/></g></svg></div><div class="metrics"><div class="metric"><strong>官方开放数据</strong><span>港铁路线、票价及无障碍设施</span></div><div class="metric"><strong>两种规划目标</strong><span>最少站间数 · 最少换乘</span></div><div class="metric"><strong>可追溯的答案</strong><span>查询语句 · 数据记录 · 来源</span></div></div><div id="notice">数据为官方 CSV 静态快照，不包含可靠运行时间；设施配置不代表实时可用，也不能保证全程无障碍。</div>
+<section id="planner"><h2>路径规划与比较</h2><label for="source">起点</label><select id="source"></select><label for="target">终点</label><select id="target"></select><button id="swapStations" class="alt" type="button" aria-label="交换起点与终点">⇄ 交换起终点</button> <button id="loadStations" class="alt">加载数据库站点</button> <button id="route">比较最少站数 / 最少换乘</button><div id="routeCards" class="route-cards" aria-live="polite"><div class="empty">登录后加载站点，选择起终点以比较路线。</div></div><details><summary>查看路径查询与原始记录</summary><pre id="routeResult"></pre></details></section>
+<section id="accessibility"><h2>票价与无障碍</h2><p class="hint">使用上方起终点查询完整OD票价。所有金额为港币，各支付及乘客字段分别保留。</p><button id="fares">查起终点票价</button> <button id="facilities" class="alt">查起点设施</button><div id="fareCards" aria-live="polite"><div class="empty">选择起终点查询票价，或查看起点的设施。</div></div><details><summary>查看原始票价 / 设施证据</summary><pre id="fareResult"></pre></details></section>
+<section id="connection"><h2>数据连接</h2><button id="status">检查实际数据库状态</button><pre id="statusResult">等待检查；页面打开不代表数据库连接成功。</pre></section>
+<section class="wide" id="assistant"><h2>自然语言查询</h2><div class="row"><input id="question" aria-label="出行问题" placeholder="例如：香港站有哪些无障碍设施？"><select id="mode" aria-label="问答模式"><option value="baseline">规则检索（不调用模型）</option><option value="full">Schema感知 + GraphRAG（需免费额度）</option></select></div><div class="row"><input id="conversation" title="仅支持英文字母、数字、下划线和连字符；更换编号可切换会话" value="default" aria-label="会话编号"><button id="ask">发送</button><button id="history" class="alt">读取当前会话</button></div><div class="chips" aria-label="示例问题"><button type="button" data-question="香港站有哪些无障碍设施？">香港站的无障碍设施</button><button type="button" data-question="从香港站到机场怎么走？">香港站到机场怎么走</button><button type="button" data-question="现在列车还有几分钟到？">试试证据不足的问题</button></div><p class="hint">规则模式不调用模型；路线建议请使用上方路径规划。GraphRAG 模式可能消耗模型额度，仅在账户已确认免费额度后使用。</p><div id="answer" class="answer">答案、执行查询和来源将展示在这里。</div><details><summary>实际Cypher、记录与来源</summary><div id="historyCards"></div><pre id="chatResult"></pre></details></section>
+<section class="wide" id="knowledge"><h2>起点邻域子图</h2><button id="graph">读取真实邻接关系</button><svg id="network" viewBox="0 0 1000 260" aria-label="车站邻域关系图"></svg><p id="graphHint" class="hint" aria-live="polite">选择起点后读取邻域。此图仅展示相邻车站，并非全网地理地图。</p><details><summary>查看邻接关系记录</summary><pre id="graphResult"></pre></details></section>
+<section id="account"><h2>账号与会话</h2><label for="username">用户名</label><input id="username" autocomplete="username"><label for="password">密码（至少12位）</label><input id="password" type="password" autocomplete="current-password"><div class="row"><button id="login">登录</button><button id="register" class="alt">注册普通用户</button><button id="logout" class="alt">退出</button></div><p id="identity" class="hint">尚未登录</p></section>
+<section class="wide" id="maintenance"><h2>管理员知识维护</h2><p class="hint">仅管理员可用。修改前查看版本；停用为可恢复的逻辑操作，不会物理删除节点。关系增量维护及账号管理可使用 <a href="/docs" target="_blank">交互式API页面</a>。</p><div class="row"><select id="editLabel"><option>Station</option><option>Line</option><option>Fare</option><option>Facility</option></select><select id="editAction"><option value="update">更新</option><option value="create">新增</option><option value="retire">停用</option><option value="restore">恢复</option></select><input id="editId" placeholder="完整主键，例如 MTR:44"><input id="editVersion" type="number" min="0" value="1" aria-label="预期版本"></div><label>属性JSON（停用/恢复填 {}）</label><input id="editProperties" value="{}"><label>来源与修改说明</label><input id="editNote" placeholder="说明证据来源及修改理由"><button id="editSubmit">提交结构化维护请求</button> <button id="versions" class="alt">查看版本审计</button><pre id="editResult"></pre></section>
+<div class="footer">香港港铁开放数据 · TuGraph 独立图 mtr_transport_homework4 · 本系统不提供实时运营承诺</div></main></div><script>
+const $=id=>document.getElementById(id);
+function show(id,value){$(id).textContent=typeof value==='string'?value:JSON.stringify(value,null,2);renderResult(id,value);}
 async function api(path,body){const response=await fetch(path,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json'}:{},body:body?JSON.stringify(body):undefined});const data=await response.json();if(!response.ok)throw Error(typeof data.detail==='string'?data.detail:JSON.stringify(data));return data;}
-function action(id,fn){$(id).onclick=async()=>{try{$(id).disabled=true;await fn();}catch(e){show('identity',e.message);}finally{$(id).disabled=false;}}}
-action('login',async()=>{await api('/api/login',{username:$('username').value,password:$('password').value});$('password').value='';show('identity',await api('/api/me'));});
+function action(id,fn){$(id).onclick=async()=>{const button=$(id),section=button.closest('section'),label=button.textContent;section.querySelectorAll('.feedback').forEach(e=>e.remove());try{button.disabled=true;button.textContent='正在查询…';section.setAttribute('aria-busy','true');await fn();}catch(e){const notice=document.createElement('div');notice.className='feedback';notice.setAttribute('role','alert');notice.textContent=e.message;section.append(notice);}finally{button.disabled=false;button.textContent=label;section.removeAttribute('aria-busy');}};}
+action('login',async()=>{await api('/api/login',{username:$('username').value,password:$('password').value});$('password').value='';show('identity',await api('/api/me'));await $('loadStations').onclick();});
 action('register',async()=>{await api('/api/register',{username:$('username').value,password:$('password').value});show('identity','注册成功，请登录');});
-action('logout',async()=>{await api('/api/logout',{});show('identity','已退出');});
+action('logout',async()=>{await api('/api/logout',{});show('identity','已退出');clearPrivateResults();});
 action('status',async()=>show('statusResult',await api('/api/status')));
 action('ask',async()=>{const d=await api('/api/chat',{question:$('question').value,conversation:$('conversation').value,mode:$('mode').value});show('answer',d.answer);show('chatResult',d);});
 action('history',async()=>show('chatResult',await api('/api/history?conversation='+encodeURIComponent($('conversation').value))));
-action('loadStations',async()=>{const stations=await api('/api/stations');for(const id of ['source','target']){$(id).replaceChildren();for(const s of stations){const o=document.createElement('option');o.value=s.id;o.textContent=`${s.name_zh} / ${s.name_en} (${s.id})`;$(id).append(o);}}});
-function od(){return 'source='+encodeURIComponent($('source').value)+'&target='+encodeURIComponent($('target').value);}
-action('route',async()=>{const stops=await api('/api/route?'+od()+'&objective=stops');const transfers=await api('/api/route?'+od()+'&objective=transfers');show('routeResult',{最少站数:stops,最少换乘:transfers});});
+action('loadStations',async()=>{const stations=await api('/api/stations');for(const id of ['source','target']){$(id).replaceChildren();for(const s of stations){const o=document.createElement('option');o.value=s.id;o.textContent=`${s.name_zh} / ${s.name_en} (${s.id})`;$(id).append(o);}}clearRouteResults();});
+function od(){if(!$('source').value||!$('target').value)throw Error('请先登录并加载数据库站点。');return 'source='+encodeURIComponent($('source').value)+'&target='+encodeURIComponent($('target').value);}
+action('route',async()=>{$('routeCards').replaceChildren(node('p','正在查询两种路线，请稍候…','empty'));const stops=await api('/api/route?'+od()+'&objective=stops');const transfers=await api('/api/route?'+od()+'&objective=transfers');show('routeResult',{最少站数:stops,最少换乘:transfers});});
 action('fares',async()=>show('fareResult',await api('/api/fares?'+od())));
-action('facilities',async()=>show('fareResult',await api('/api/facilities?station='+encodeURIComponent($('source').value))));
-action('graph',async()=>{const rows=await api('/api/graph?station='+encodeURIComponent($('source').value));show('graphResult',rows);const svg=$('network');svg.replaceChildren();const names=new Map();for(const r of rows){names.set(r.source,r.source_name);names.set(r.target,r.target_name);}const points=new Map();[...names].forEach(([id,name],i)=>{const angle=2*Math.PI*i/Math.max(names.size,1);points.set(id,[500+380*Math.cos(angle),130+90*Math.sin(angle)]);});function el(tag,attrs,text){const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v]of Object.entries(attrs))e.setAttribute(k,v);if(text)e.textContent=text;svg.append(e);return e;}for(const r of rows){const a=points.get(r.source),b=points.get(r.target);el('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:'#77a9bf','stroke-width':2});}for(const [id,name]of names){const[x,y]=points.get(id);el('circle',{cx:x,cy:y,r:10,fill:'#176681'});el('text',{x:x+14,y:y+5,'font-size':14},name);}});
+action('facilities',async()=>{od();show('fareResult',await api('/api/facilities?station='+encodeURIComponent($('source').value)));});
+action('graph',async()=>{od();const rows=await api('/api/graph?station='+encodeURIComponent($('source').value));show('graphResult',rows);$('graphHint').textContent=rows.length?'已读取 '+rows.length+' 条有向邻接记录；节点位置为示意布局。':'该站暂无邻接记录，无法展示子图。';const svg=$('network');svg.replaceChildren();const names=new Map();for(const r of rows){names.set(r.source,r.source_name);names.set(r.target,r.target_name);}const points=new Map();[...names].forEach(([id,name],i)=>{const angle=2*Math.PI*i/Math.max(names.size,1);points.set(id,[500+380*Math.cos(angle),130+90*Math.sin(angle)]);});function el(tag,attrs,text){const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v]of Object.entries(attrs))e.setAttribute(k,v);if(text)e.textContent=text;svg.append(e);return e;}for(const r of rows){const a=points.get(r.source),b=points.get(r.target);el('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:'#77a9bf','stroke-width':2});}for(const [id,name]of names){const[x,y]=points.get(id);el('circle',{cx:x,cy:y,r:10,fill:'#176681'});el('text',{x:x+14,y:y+5,'font-size':14},name);}});
 action('editSubmit',async()=>show('editResult',await api('/api/admin/knowledge',{action:$('editAction').value,label:$('editLabel').value,id:$('editId').value,properties:JSON.parse($('editProperties').value),expected_version:Number($('editVersion').value),note:$('editNote').value})));
 action('versions',async()=>show('editResult',await api('/api/admin/versions')));
+
+function node(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
+function stationName(id){return [...$('source').options].find(o=>o.value===id)?.textContent.split(' / ')[0]||id;}
+function parseValue(value){if(typeof value!=='string')return value;try{return JSON.parse(value);}catch{return value;}}
+function renderResult(id,value){
+ if(id==='identity'){$('sessionBadge').textContent=typeof value==='object'?value.username+' · '+(value.role==='admin'?'管理员':'普通用户'):value;if(typeof value==='object')$('identity').textContent='已登录：'+value.username+' / '+(value.role==='admin'?'管理员':'普通用户');}
+ if(id==='routeResult'){$('routeCards').replaceChildren();for(const [title,r]of Object.entries(value)){const card=node('article',undefined,'route-card');card.append(node('h3',title));if(r.status!=='ok'){card.append(node('p',r.reason==='no_directed_rail_path'?'图谱未找到可行铁路路径，可能缺少站外步行或换乘连接。':'该站不在可用于规划的拓扑中。','hint'));}else{const counts=node('div',undefined,'counts');counts.append(node('span',String(r.stops)),node('small',' 站间 · '),node('span',String(r.transfers)),node('small',' 次换乘'));card.append(counts);const list=node('ol',undefined,'journey');r.stations.forEach((s,i)=>{const item=node('li',stationName(s));item.append(node('small',i<r.lines.length?'乘坐 '+r.lines[i]:'到达目的地'));if(r.transfer_stations.includes(s)&&i>0&&i<r.stations.length-1)item.append(node('small','换乘站'));list.append(item);});card.append(list,node('p','无运行时间数据；票价请单独查询。','hint'));}$('routeCards').append(card);}}
+ if(id==='fareResult'){const box=$('fareCards');box.replaceChildren();const rows=value.rows||[];if(!rows.length){box.append(node('p','图谱未返回相关记录；不能据此推断零票价或没有设施。','empty'));return;}const facility='facility' in rows[0];const wrap=node('div',undefined,'results-table'),table=node('table'),head=node('tr');for(const title of facility?['设施','类别','位置','配置记录']:['票价方案 / 原始字段','金额（港币）'])head.append(node('th',title));const thead=node('thead');thead.append(head);table.append(thead);const body=node('tbody');for(const row of rows){if(facility){const tr=node('tr');for(const key of ['facility','category','location','availability'])tr.append(node('td',row[key]||'未提供'));body.append(tr);}else{const amounts=parseValue(row.amounts);if(amounts&&typeof amounts==='object'){for(const [key,amount]of Object.entries(amounts)){const tr=node('tr');tr.append(node('td',key),node('td',amount===null||amount===''?'未提供':String(amount)));body.append(tr);}}}}table.append(body);wrap.append(table);box.append(wrap,node('p',facility?'设施配置不代表实时可用，也不保证全程无障碍。':'保留官方支付方式与乘客类别字段；空值不表示免费。','hint'));}
+ if(id==='chatResult'){const box=$('historyCards');box.replaceChildren();if(Array.isArray(value)){if(!value.length)box.append(node('p','当前会话尚无历史记录。','empty'));for(const turn of value){const item=node('div',undefined,'chat-turn');item.append(node('strong',turn.question),node('div',turn.response?.answer||'没有可展示的答案'));box.append(item);}}else if(value.sources?.length){box.append(node('p','本次回答包含 '+value.sources.length+' 条来源；文件、记录编号及哈希见下方原始结果。','hint'));}}
+}
+for(const button of document.querySelectorAll('[data-question]'))button.onclick=()=>{$('question').value=button.dataset.question;$('question').focus();};
+$('question').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&!$('ask').disabled)$('ask').click();});
+for(const link of document.querySelectorAll('.sidebar nav a'))link.addEventListener('click',()=>{document.querySelectorAll('.sidebar nav a').forEach(a=>a.classList.remove('active'));link.classList.add('active');});
+$('source').setAttribute('aria-label','起点车站');$('target').setAttribute('aria-label','终点车站');
+
+function clearRouteResults(){
+ $('routeCards').replaceChildren(node('p','站点选择已更新，请重新比较路线。','empty'));
+ $('routeResult').textContent='';$('fareCards').replaceChildren(node('p','请按当前站点重新查询票价或设施。','empty'));$('fareResult').textContent='';
+ $('network').replaceChildren();$('graphResult').textContent='';$('graphHint').textContent='请按当前起点重新读取邻域。';
+}
+function clearPrivateResults(){
+ for(const id of ['source','target'])$(id).replaceChildren();
+ clearRouteResults();$('chatResult').textContent='';$('historyCards').replaceChildren();$('answer').textContent='请登录后查询。';$('statusResult').textContent='请登录后检查数据库状态。';$('editResult').textContent='';
+}
+$('swapStations').onclick=()=>{const source=$('source').value;$('source').value=$('target').value;$('target').value=source;clearRouteResults();};
+for(const id of ['source','target'])$(id).addEventListener('change',clearRouteResults);
+
+// Restore session identity only. Never issue model requests automatically.
+api('/api/me').then(user=>show('identity',user)).catch(()=>{});
 </script></body></html>
