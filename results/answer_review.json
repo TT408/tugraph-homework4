@@ -1,0 +1,308 @@
+{
+  "total": 50,
+  "correct": 44,
+  "accuracy": 0.88,
+  "limitations": "Assistant review, not independent human evaluation; query correctness and answer correctness are separate.",
+  "records": [
+    {
+      "id": "T001",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T002",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T003",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T004",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T005",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T006",
+      "correct": false,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Mistook official numeric station identity for unsupported code and unnecessarily refused."
+    },
+    {
+      "id": "T007",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T008",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T009",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T010",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T011",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T012",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T013",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T014",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T015",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T016",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T017",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T018",
+      "correct": false,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Added electronic-payment equivalence and generic-fare claim not supported by the retrieved OD row."
+    },
+    {
+      "id": "T019",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T020",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T021",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T022",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T023",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T024",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T025",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T026",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T027",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T028",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T029",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T030",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T031",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T032",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T033",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T034",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T035",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T036",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T037",
+      "correct": false,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Did not clearly enumerate the return-to-origin two-hop result."
+    },
+    {
+      "id": "T038",
+      "correct": false,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answered one-hop neighbors rather than the requested two-hop paths."
+    },
+    {
+      "id": "T039",
+      "correct": false,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Questioned supported direction and failed to clearly enumerate all two-hop paths."
+    },
+    {
+      "id": "T040",
+      "correct": false,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Omitted the via MTR:46 return-to-origin path."
+    },
+    {
+      "id": "T041",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T042",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T043",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "T044",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "M045",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "M046",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "M047",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "M048",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "M049",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    },
+    {
+      "id": "M050",
+      "correct": true,
+      "reviewer": "AI assistant inspection of saved answer against actual query rows; not user human annotation",
+      "reason": "Answer agrees with retrieved facts or appropriately refuses; name-only Hong Kong/Kowloon questions accept both documented station IDs."
+    }
+  ]
+}

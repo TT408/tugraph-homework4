@@ -1,0 +1,493 @@
+[
+  {
+    "request": {
+      "action": "create",
+      "label": "Station",
+      "id": "MTR:44",
+      "properties": {
+        "system": "MTR",
+        "code": "HOK",
+        "name_zh": "香港",
+        "name_en": "Hong Kong"
+      },
+      "expected_version": 0,
+      "note": "Actual duplicate-primary-key validation; no new business record"
+    },
+    "http_status": 409,
+    "result": {
+      "detail": "Duplicate primary ID"
+    }
+  },
+  {
+    "request": {
+      "action": "update",
+      "label": "Station",
+      "id": "MTR:44",
+      "properties": {},
+      "expected_version": 101,
+      "note": "Actual stale-version rejection"
+    },
+    "http_status": 409,
+    "result": {
+      "detail": "Missing record or stale version; reload before editing"
+    }
+  },
+  {
+    "request": {
+      "action": "update",
+      "label": "Station",
+      "id": "MTR:44",
+      "properties": {
+        "system": "MTR",
+        "code": "HOK",
+        "name_zh": "香港",
+        "name_en": "Hong Kong"
+      },
+      "expected_version": 1,
+      "note": "Integration check: preserve original values and test version audit"
+    },
+    "http_status": 200,
+    "result": {
+      "change_id": 1,
+      "status": "applied",
+      "after": {
+        "version": 2,
+        "system": "MTR",
+        "code": "HOK",
+        "name_zh": "香港",
+        "name_en": "Hong Kong",
+        "evidence": "[{\"file\": \"local_user_update\", \"csv_record\": 1, \"sha256\": \"a1dea566b6e63f75e13eab766f4725b751adb0a1514fc045ca6bbda0ca759849\", \"source_type\": \"user_update\", \"note\": \"Integration check: preserve original values and test version audit\", \"official_fact\": false}]",
+        "id": "MTR:44",
+        "active": "true"
+      },
+      "limitation": "Retirement is logical; original records remain in the version audit. New standalone nodes require explicitly sourced relationships before routing."
+    }
+  },
+  {
+    "request": {
+      "action": "retire",
+      "label": "Station",
+      "id": "MTR:44",
+      "properties": {},
+      "expected_version": 2,
+      "note": "Reversible retirement check; restore immediately"
+    },
+    "http_status": 200,
+    "result": {
+      "change_id": 2,
+      "status": "applied",
+      "after": {
+        "version": 3,
+        "system": "MTR",
+        "code": "HOK",
+        "name_zh": "香港",
+        "name_en": "Hong Kong",
+        "evidence": "[{\"file\": \"local_user_update\", \"csv_record\": 2, \"sha256\": \"2fccbff8a0d3649aa53d1434cd83d734feb30b2bb94a1b3f9657457b3099e52d\", \"source_type\": \"user_update\", \"note\": \"Reversible retirement check; restore immediately\", \"official_fact\": false}]",
+        "id": "MTR:44",
+        "active": "false"
+      },
+      "limitation": "Retirement is logical; original records remain in the version audit. New standalone nodes require explicitly sourced relationships before routing."
+    }
+  },
+  {
+    "request": {
+      "action": "restore",
+      "label": "Station",
+      "id": "MTR:44",
+      "properties": {},
+      "expected_version": 3,
+      "note": "Restore after reversible integration check"
+    },
+    "http_status": 200,
+    "result": {
+      "change_id": 3,
+      "status": "applied",
+      "after": {
+        "version": 4,
+        "system": "MTR",
+        "code": "HOK",
+        "name_zh": "香港",
+        "name_en": "Hong Kong",
+        "evidence": "[{\"file\": \"local_user_update\", \"csv_record\": 3, \"sha256\": \"87cb715b6d0198923f1319abff8a640489142aa8e968b421ee333f4bb97b2e58\", \"source_type\": \"user_update\", \"note\": \"Restore after reversible integration check\", \"official_fact\": false}]",
+        "id": "MTR:44",
+        "active": "true"
+      },
+      "limitation": "Retirement is logical; original records remain in the version audit. New standalone nodes require explicitly sourced relationships before routing."
+    }
+  },
+  {
+    "request": {
+      "action": "create",
+      "label": "Line",
+      "id": "MTR:AEL",
+      "properties": {
+        "system": "MTR",
+        "code": "AEL"
+      },
+      "expected_version": 0,
+      "note": "Actual duplicate-primary-key validation; no new business record"
+    },
+    "http_status": 409,
+    "result": {
+      "detail": "Duplicate primary ID"
+    }
+  },
+  {
+    "request": {
+      "action": "update",
+      "label": "Line",
+      "id": "MTR:AEL",
+      "properties": {},
+      "expected_version": 101,
+      "note": "Actual stale-version rejection"
+    },
+    "http_status": 409,
+    "result": {
+      "detail": "Missing record or stale version; reload before editing"
+    }
+  },
+  {
+    "request": {
+      "action": "update",
+      "label": "Line",
+      "id": "MTR:AEL",
+      "properties": {
+        "system": "MTR",
+        "code": "AEL"
+      },
+      "expected_version": 1,
+      "note": "Integration check: preserve original values and test version audit"
+    },
+    "http_status": 200,
+    "result": {
+      "change_id": 4,
+      "status": "applied",
+      "after": {
+        "version": 2,
+        "system": "MTR",
+        "code": "AEL",
+        "evidence": "[{\"file\": \"local_user_update\", \"csv_record\": 4, \"sha256\": \"75f4cc70bad18d460b5cb6c3aa218aabd6a6548f9d7f6b7dedc529878d76adfb\", \"source_type\": \"user_update\", \"note\": \"Integration check: preserve original values and test version audit\", \"official_fact\": false}]",
+        "id": "MTR:AEL",
+        "active": "true"
+      },
+      "limitation": "Retirement is logical; original records remain in the version audit. New standalone nodes require explicitly sourced relationships before routing."
+    }
+  },
+  {
+    "request": {
+      "action": "retire",
+      "label": "Line",
+      "id": "MTR:AEL",
+      "properties": {},
+      "expected_version": 2,
+      "note": "Reversible retirement check; restore immediately"
+    },
+    "http_status": 200,
+    "result": {
+      "change_id": 5,
+      "status": "applied",
+      "after": {
+        "version": 3,
+        "system": "MTR",
+        "code": "AEL",
+        "evidence": "[{\"file\": \"local_user_update\", \"csv_record\": 5, \"sha256\": \"86d9f0f6cd39ac98c556d0f70f529a42c6a226f71012f6876d1922b96dfcab6a\", \"source_type\": \"user_update\", \"note\": \"Reversible retirement check; restore immediately\", \"official_fact\": false}]",
+        "id": "MTR:AEL",
+        "active": "false"
+      },
+      "limitation": "Retirement is logical; original records remain in the version audit. New standalone nodes require explicitly sourced relationships before routing."
+    }
+  },
+  {
+    "request": {
+      "action": "restore",
+      "label": "Line",
+      "id": "MTR:AEL",
+      "properties": {},
+      "expected_version": 3,
+      "note": "Restore after reversible integration check"
+    },
+    "http_status": 200,
+    "result": {
+      "change_id": 6,
+      "status": "applied",
+      "after": {
+        "version": 4,
+        "system": "MTR",
+        "code": "AEL",
+        "evidence": "[{\"file\": \"local_user_update\", \"csv_record\": 6, \"sha256\": \"8e79d408c77a4b46235068957a24756b92f889e3c327c50ff84e67aeded48e88\", \"source_type\": \"user_update\", \"note\": \"Restore after reversible integration check\", \"official_fact\": false}]",
+        "id": "MTR:AEL",
+        "active": "true"
+      },
+      "limitation": "Retirement is logical; original records remain in the version audit. New standalone nodes require explicitly sourced relationships before routing."
+    }
+  },
+  {
+    "request": {
+      "action": "create",
+      "label": "Fare",
+      "id": "airport_express_fares:44:47",
+      "properties": {
+        "currency": "HKD",
+        "amounts": {
+          "OCT_ADT_FARE": "120",
+          "OCT_CHD_FARE": "60",
+          "SINGLE_ADT_FARE": "130",
+          "SINGLE_CHD_FARE": "65"
+        },
+        "source_table": "airport_express_fares.csv"
+      },
+      "expected_version": 0,
+      "note": "Actual duplicate-primary-key validation; no new business record"
+    },
+    "http_status": 409,
+    "result": {
+      "detail": "Duplicate primary ID"
+    }
+  },
+  {
+    "request": {
+      "action": "update",
+      "label": "Fare",
+      "id": "airport_express_fares:44:47",
+      "properties": {},
+      "expected_version": 101,
+      "note": "Actual stale-version rejection"
+    },
+    "http_status": 409,
+    "result": {
+      "detail": "Missing record or stale version; reload before editing"
+    }
+  },
+  {
+    "request": {
+      "action": "update",
+      "label": "Fare",
+      "id": "airport_express_fares:44:47",
+      "properties": {
+        "currency": "HKD",
+        "amounts": {
+          "OCT_ADT_FARE": "120",
+          "OCT_CHD_FARE": "60",
+          "SINGLE_ADT_FARE": "130",
+          "SINGLE_CHD_FARE": "65"
+        },
+        "source_table": "airport_express_fares.csv"
+      },
+      "expected_version": 1,
+      "note": "Integration check: preserve original values and test version audit"
+    },
+    "http_status": 200,
+    "result": {
+      "change_id": 7,
+      "status": "applied",
+      "after": {
+        "version": 2,
+        "currency": "HKD",
+        "amounts": "{\"OCT_ADT_FARE\": \"120\", \"OCT_CHD_FARE\": \"60\", \"SINGLE_ADT_FARE\": \"130\", \"SINGLE_CHD_FARE\": \"65\"}",
+        "source_table": "airport_express_fares.csv",
+        "evidence": "[{\"file\": \"local_user_update\", \"csv_record\": 7, \"sha256\": \"22c67fdb00a5cf503a346583c068669ddd0926f3915e077bd60eacddcb08f621\", \"source_type\": \"user_update\", \"note\": \"Integration check: preserve original values and test version audit\", \"official_fact\": false}]",
+        "id": "airport_express_fares:44:47",
+        "active": "true"
+      },
+      "limitation": "Retirement is logical; original records remain in the version audit. New standalone nodes require explicitly sourced relationships before routing."
+    }
+  },
+  {
+    "request": {
+      "action": "retire",
+      "label": "Fare",
+      "id": "airport_express_fares:44:47",
+      "properties": {},
+      "expected_version": 2,
+      "note": "Reversible retirement check; restore immediately"
+    },
+    "http_status": 200,
+    "result": {
+      "change_id": 8,
+      "status": "applied",
+      "after": {
+        "version": 3,
+        "currency": "HKD",
+        "amounts": "{\"OCT_ADT_FARE\": \"120\", \"OCT_CHD_FARE\": \"60\", \"SINGLE_ADT_FARE\": \"130\", \"SINGLE_CHD_FARE\": \"65\"}",
+        "source_table": "airport_express_fares.csv",
+        "evidence": "[{\"file\": \"local_user_update\", \"csv_record\": 8, \"sha256\": \"e8da0e79bfe44bc3edc2ff8171b59ca6247ad1e4713f1bf062d93f5f1fed838c\", \"source_type\": \"user_update\", \"note\": \"Reversible retirement check; restore immediately\", \"official_fact\": false}]",
+        "id": "airport_express_fares:44:47",
+        "active": "false"
+      },
+      "limitation": "Retirement is logical; original records remain in the version audit. New standalone nodes require explicitly sourced relationships before routing."
+    }
+  },
+  {
+    "request": {
+      "action": "restore",
+      "label": "Fare",
+      "id": "airport_express_fares:44:47",
+      "properties": {},
+      "expected_version": 3,
+      "note": "Restore after reversible integration check"
+    },
+    "http_status": 200,
+    "result": {
+      "change_id": 9,
+      "status": "applied",
+      "after": {
+        "version": 4,
+        "currency": "HKD",
+        "amounts": "{\"OCT_ADT_FARE\": \"120\", \"OCT_CHD_FARE\": \"60\", \"SINGLE_ADT_FARE\": \"130\", \"SINGLE_CHD_FARE\": \"65\"}",
+        "source_table": "airport_express_fares.csv",
+        "evidence": "[{\"file\": \"local_user_update\", \"csv_record\": 9, \"sha256\": \"944f2677d134cebd17371328ceae756629bff8a762c47eba6bd4904197a4c23f\", \"source_type\": \"user_update\", \"note\": \"Restore after reversible integration check\", \"official_fact\": false}]",
+        "id": "airport_express_fares:44:47",
+        "active": "true"
+      },
+      "limitation": "Retirement is logical; original records remain in the version audit. New standalone nodes require explicitly sourced relationships before routing."
+    }
+  },
+  {
+    "request": {
+      "action": "create",
+      "label": "Facility",
+      "id": "VJ1",
+      "properties": {
+        "name_zh": "失明人士引導徑",
+        "name_en": "Tactile Guide Paths"
+      },
+      "expected_version": 0,
+      "note": "Actual duplicate-primary-key validation; no new business record"
+    },
+    "http_status": 409,
+    "result": {
+      "detail": "Duplicate primary ID"
+    }
+  },
+  {
+    "request": {
+      "action": "update",
+      "label": "Facility",
+      "id": "VJ1",
+      "properties": {},
+      "expected_version": 101,
+      "note": "Actual stale-version rejection"
+    },
+    "http_status": 409,
+    "result": {
+      "detail": "Missing record or stale version; reload before editing"
+    }
+  },
+  {
+    "request": {
+      "action": "update",
+      "label": "Facility",
+      "id": "VJ1",
+      "properties": {
+        "name_zh": "失明人士引導徑",
+        "name_en": "Tactile Guide Paths"
+      },
+      "expected_version": 1,
+      "note": "Integration check: preserve original values and test version audit"
+    },
+    "http_status": 200,
+    "result": {
+      "change_id": 10,
+      "status": "applied",
+      "after": {
+        "version": 2,
+        "name_zh": "失明人士引導徑",
+        "name_en": "Tactile Guide Paths",
+        "evidence": "[{\"file\": \"local_user_update\", \"csv_record\": 10, \"sha256\": \"fef9551c2eda50e4181a36fa06cdf30669e5b7a525678866ab24487cbfd0ab80\", \"source_type\": \"user_update\", \"note\": \"Integration check: preserve original values and test version audit\", \"official_fact\": false}]",
+        "id": "VJ1",
+        "active": "true"
+      },
+      "limitation": "Retirement is logical; original records remain in the version audit. New standalone nodes require explicitly sourced relationships before routing."
+    }
+  },
+  {
+    "request": {
+      "action": "retire",
+      "label": "Facility",
+      "id": "VJ1",
+      "properties": {},
+      "expected_version": 2,
+      "note": "Reversible retirement check; restore immediately"
+    },
+    "http_status": 200,
+    "result": {
+      "change_id": 11,
+      "status": "applied",
+      "after": {
+        "version": 3,
+        "name_zh": "失明人士引導徑",
+        "name_en": "Tactile Guide Paths",
+        "evidence": "[{\"file\": \"local_user_update\", \"csv_record\": 11, \"sha256\": \"9ff692a91a1e7f5e6f7d5610325d96015c032c67b0e7b3e13062c8f8f5ab4150\", \"source_type\": \"user_update\", \"note\": \"Reversible retirement check; restore immediately\", \"official_fact\": false}]",
+        "id": "VJ1",
+        "active": "false"
+      },
+      "limitation": "Retirement is logical; original records remain in the version audit. New standalone nodes require explicitly sourced relationships before routing."
+    }
+  },
+  {
+    "request": {
+      "action": "restore",
+      "label": "Facility",
+      "id": "VJ1",
+      "properties": {},
+      "expected_version": 3,
+      "note": "Restore after reversible integration check"
+    },
+    "http_status": 200,
+    "result": {
+      "change_id": 12,
+      "status": "applied",
+      "after": {
+        "version": 4,
+        "name_zh": "失明人士引導徑",
+        "name_en": "Tactile Guide Paths",
+        "evidence": "[{\"file\": \"local_user_update\", \"csv_record\": 12, \"sha256\": \"a0d2fb1c1fdc663e85f581292c61b31e510d6924fa597f477f1dede5fccbdbb6\", \"source_type\": \"user_update\", \"note\": \"Restore after reversible integration check\", \"official_fact\": false}]",
+        "id": "VJ1",
+        "active": "true"
+      },
+      "limitation": "Retirement is logical; original records remain in the version audit. New standalone nodes require explicitly sourced relationships before routing."
+    }
+  },
+  {
+    "request": {
+      "action": "update",
+      "label": "Fare",
+      "id": "airport_express_fares:44:47",
+      "properties": {
+        "amounts": {
+          "OCT_ADT_FARE": "-1"
+        }
+      },
+      "expected_version": 4,
+      "note": "Reject negative fare"
+    },
+    "http_status": 409,
+    "result": {
+      "detail": "Fare must be finite and nonnegative"
+    }
+  },
+  {
+    "cleanup": "Original business values, active state and official evidence restored; version increased",
+    "label": "Station",
+    "id": "MTR:44",
+    "version": 5
+  },
+  {
+    "cleanup": "Original business values, active state and official evidence restored; version increased",
+    "label": "Line",
+    "id": "MTR:AEL",
+    "version": 5
+  },
+  {
+    "cleanup": "Original business values, active state and official evidence restored; version increased",
+    "label": "Fare",
+    "id": "airport_express_fares:44:47",
+    "version": 5
+  },
+  {
+    "cleanup": "Original business values, active state and official evidence restored; version increased",
+    "label": "Facility",
+    "id": "VJ1",
+    "version": 5
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "rail_topology": "MATCH (s:Station)-[r:NEXT_TO]->(t:Station),(l:Line) WHERE l.id=r.line_id AND l.active='true' AND s.active='true' AND t.active='true' RETURN s.id AS source,t.id AS target,r.line_id AS line_id,r.evidence AS evidence LIMIT 5000",
+  "station_search": "MATCH (s:Station) WHERE s.active='true' AND (s.id=$id OR s.name_zh=$name OR s.name_en=$name) RETURN s.id AS id,s.name_zh AS name_zh,s.name_en AS name_en,s.evidence AS evidence LIMIT 20",
+  "line_stations": "MATCH (l:Line)-[:CONTAINS]->(s:Station) WHERE l.id=$line AND l.active='true' AND s.active='true' RETURN s.id AS id,s.name_zh AS name_zh,s.evidence AS evidence LIMIT 200",
+  "fare": "MATCH (s:Station)-[:HAS_FARE]->(f:Fare)-[:TO_STATION]->(t:Station) WHERE s.id=$source AND t.id=$target AND s.active='true' AND t.active='true' AND f.active='true' RETURN f.id AS id,f.amounts AS amounts,f.source_table AS source_table,f.evidence AS evidence LIMIT 10",
+  "facilities": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+  "bus_stops": "MATCH (b:BusRoute)-[r:SERVES]->(s:BusStop) WHERE b.id=$route RETURN s.id AS id,s.STATION_NAME_CHI AS name,r.direction AS direction,r.sequence AS sequence,r.evidence AS evidence ORDER BY direction,sequence LIMIT 300",
+  "station_degree": "MATCH (s:Station)-[:NEXT_TO]->(t:Station) WHERE s.active='true' AND t.active='true' RETURN s.id AS id,count(DISTINCT t.id) AS outgoing_neighbors ORDER BY outgoing_neighbors DESC LIMIT 20",
+  "interchanges": "MATCH (l:Line)-[:CONTAINS]->(s:Station) WHERE l.active='true' AND s.active='true' RETURN s.id AS id,s.name_zh AS station,count(DISTINCT l.id) AS line_count ORDER BY line_count DESC LIMIT 30",
+  "two_hops": "MATCH (s:Station)-[a:NEXT_TO]->(m:Station)-[b:NEXT_TO]->(t:Station) WHERE s.id=$source AND s.active='true' AND m.active='true' AND t.active='true' RETURN DISTINCT m.id AS via,t.id AS destination,a.evidence AS evidence,b.evidence AS entity_evidence LIMIT 100",
+  "line_connections": "MATCH (a:Line)-[:CONTAINS]->(s:Station)<-[:CONTAINS]-(b:Line) WHERE a.id<>b.id AND a.active='true' AND b.active='true' AND s.active='true' RETURN DISTINCT a.id AS line_a,b.id AS line_b,s.id AS interchange LIMIT 1000"
+}

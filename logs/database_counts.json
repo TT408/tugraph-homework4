@@ -1,0 +1,62 @@
+{
+  "movie_homework": {
+    "nodes": [
+      {
+        "count": 13
+      }
+    ],
+    "edges": [
+      {
+        "count": 12
+      }
+    ]
+  },
+  "gnutella_homework2": {
+    "nodes": [
+      {
+        "count": 6301
+      }
+    ],
+    "edges": [
+      {
+        "count": 20777
+      }
+    ]
+  },
+  "medical_course_homework3": {
+    "nodes": [
+      {
+        "count": 8
+      }
+    ],
+    "edges": [
+      {
+        "count": 6
+      }
+    ]
+  },
+  "medical_homework3": {
+    "nodes": [
+      {
+        "count": 151
+      }
+    ],
+    "edges": [
+      {
+        "count": 30
+      }
+    ]
+  },
+  "mtr_transport_homework4": {
+    "nodes": [
+      {
+        "count": 14649
+      }
+    ],
+    "edges": [
+      {
+        "count": 32016
+      }
+    ]
+  }
+}

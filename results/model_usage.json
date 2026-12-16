@@ -1,0 +1,7 @@
+{
+  "requests_recorded": 127,
+  "prompt_tokens": 350602,
+  "completion_tokens": 8095,
+  "total_tokens": 358697,
+  "billing_status": "User authorized calls without quota confirmation. Actual billed cost is not available from chat responses."
+}

@@ -1,0 +1,6219 @@
+[
+  {
+    "reason": "consecutive_identical_rail_stop",
+    "evidence": {
+      "file": "light_rail_routes_and_stops.csv",
+      "csv_record": 48,
+      "sha256": "f2fec60de38b72f38d3478fcdeecea4e3332b300b73c23bf41b22d412a2c2066"
+    }
+  },
+  {
+    "reason": "consecutive_identical_rail_stop",
+    "evidence": {
+      "file": "light_rail_routes_and_stops.csv",
+      "csv_record": 331,
+      "sha256": "f2fec60de38b72f38d3478fcdeecea4e3332b300b73c23bf41b22d412a2c2066"
+    }
+  },
+  {
+    "reason": "consecutive_identical_rail_stop",
+    "evidence": {
+      "file": "light_rail_routes_and_stops.csv",
+      "csv_record": 382,
+      "sha256": "f2fec60de38b72f38d3478fcdeecea4e3332b300b73c23bf41b22d412a2c2066"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:1"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 58,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Central",
+      "SRC_STATION_ID": "1",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:2"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 153,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Admiralty",
+      "SRC_STATION_ID": "2",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:3"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 248,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tsim Sha Tsui",
+      "SRC_STATION_ID": "3",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "17.50",
+      "OCT_STD_FARE": "8.60",
+      "OCT_JOYYOU_SIXTY_FARE": "17.50",
+      "SINGLE_ADT_FARE": "18.50",
+      "OCT_CON_CHILD_FARE": "8.60",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "9.50",
+      "SINGLE_CON_ELDERLY_FARE": "9.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:4"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 343,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Jordan",
+      "SRC_STATION_ID": "4",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "17.50",
+      "OCT_STD_FARE": "9.10",
+      "OCT_JOYYOU_SIXTY_FARE": "17.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.10",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:5"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 438,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Yau Ma Tei",
+      "SRC_STATION_ID": "5",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "17.50",
+      "OCT_STD_FARE": "9.10",
+      "OCT_JOYYOU_SIXTY_FARE": "17.50",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.10",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:6"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 533,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Mong Kok",
+      "SRC_STATION_ID": "6",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "17.50",
+      "OCT_STD_FARE": "9.10",
+      "OCT_JOYYOU_SIXTY_FARE": "17.50",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.10",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:7"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 628,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Shek Kip Mei",
+      "SRC_STATION_ID": "7",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "17.10",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "17.10",
+      "SINGLE_ADT_FARE": "19.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.40",
+      "OCT_CON_PWD_FARE": "3.40",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:8"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 723,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Kowloon Tong",
+      "SRC_STATION_ID": "8",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "15.10",
+      "OCT_STD_FARE": "7.60",
+      "OCT_JOYYOU_SIXTY_FARE": "15.10",
+      "SINGLE_ADT_FARE": "16.00",
+      "OCT_CON_CHILD_FARE": "7.60",
+      "OCT_CON_ELDERLY_FARE": "3.00",
+      "OCT_CON_PWD_FARE": "3.00",
+      "SINGLE_CON_CHILD_FARE": "8.00",
+      "SINGLE_CON_ELDERLY_FARE": "8.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:9"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 818,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Lok Fu",
+      "SRC_STATION_ID": "9",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "17.10",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "17.10",
+      "SINGLE_ADT_FARE": "19.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.40",
+      "OCT_CON_PWD_FARE": "3.40",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:10"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 913,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Wong Tai Sin",
+      "SRC_STATION_ID": "10",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "17.10",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "17.10",
+      "SINGLE_ADT_FARE": "19.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.40",
+      "OCT_CON_PWD_FARE": "3.40",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:11"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 1008,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Diamond Hill",
+      "SRC_STATION_ID": "11",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:12"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 1103,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Choi Hung",
+      "SRC_STATION_ID": "12",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:13"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 1198,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Kowloon Bay",
+      "SRC_STATION_ID": "13",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "19.50",
+      "OCT_STD_FARE": "9.90",
+      "OCT_JOYYOU_SIXTY_FARE": "19.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.90",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:14"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 1293,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Ngau Tau Kok",
+      "SRC_STATION_ID": "14",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "19.50",
+      "OCT_STD_FARE": "9.90",
+      "OCT_JOYYOU_SIXTY_FARE": "19.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.90",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:15"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 1388,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Kwun Tong",
+      "SRC_STATION_ID": "15",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "19.50",
+      "OCT_STD_FARE": "9.90",
+      "OCT_JOYYOU_SIXTY_FARE": "19.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.90",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:16"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 1483,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Prince Edward",
+      "SRC_STATION_ID": "16",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "17.10",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "17.10",
+      "SINGLE_ADT_FARE": "19.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.40",
+      "OCT_CON_PWD_FARE": "3.40",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:17"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 1578,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Sham Shui Po",
+      "SRC_STATION_ID": "17",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "17.10",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "17.10",
+      "SINGLE_ADT_FARE": "19.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.40",
+      "OCT_CON_PWD_FARE": "3.40",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:18"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 1673,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Cheung Sha Wan",
+      "SRC_STATION_ID": "18",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:19"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 1768,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Lai Chi Kok",
+      "SRC_STATION_ID": "19",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:20"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 1863,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Mei Foo",
+      "SRC_STATION_ID": "20",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "19.50",
+      "OCT_STD_FARE": "9.90",
+      "OCT_JOYYOU_SIXTY_FARE": "19.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.90",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:21"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 1958,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Lai King",
+      "SRC_STATION_ID": "21",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "19.50",
+      "OCT_STD_FARE": "9.90",
+      "OCT_JOYYOU_SIXTY_FARE": "19.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.90",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:22"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 2053,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Kwai Fong",
+      "SRC_STATION_ID": "22",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:23"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 2148,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Kwai Hing",
+      "SRC_STATION_ID": "23",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:24"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 2243,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tai Wo Hau",
+      "SRC_STATION_ID": "24",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:25"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 2338,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tsuen Wan",
+      "SRC_STATION_ID": "25",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:26"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 2433,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Sheung Wan",
+      "SRC_STATION_ID": "26",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:27"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 2528,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Wan Chai",
+      "SRC_STATION_ID": "27",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:28"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 2623,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Causeway Bay",
+      "SRC_STATION_ID": "28",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:29"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 2718,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tin Hau",
+      "SRC_STATION_ID": "29",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:30"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 2813,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Fortress Hill",
+      "SRC_STATION_ID": "30",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:31"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 2908,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "North Point",
+      "SRC_STATION_ID": "31",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:32"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 3003,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Quarry Bay",
+      "SRC_STATION_ID": "32",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:33"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 3098,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tai Koo",
+      "SRC_STATION_ID": "33",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:34"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 3193,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Sai Wan Ho",
+      "SRC_STATION_ID": "34",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:35"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 3288,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Shau Kei Wan",
+      "SRC_STATION_ID": "35",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:36"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 3383,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Heng Fa Chuen",
+      "SRC_STATION_ID": "36",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:37"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 3478,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Chai Wan",
+      "SRC_STATION_ID": "37",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:38"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 3573,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Lam Tin",
+      "SRC_STATION_ID": "38",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:39"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 3668,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Hong Kong",
+      "SRC_STATION_ID": "39",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:40"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 3763,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Kowloon",
+      "SRC_STATION_ID": "40",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "19.50",
+      "OCT_STD_FARE": "9.90",
+      "OCT_JOYYOU_SIXTY_FARE": "19.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.90",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:41"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 3858,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Olympic",
+      "SRC_STATION_ID": "41",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:42"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 3953,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tsing Yi",
+      "SRC_STATION_ID": "42",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:43"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 4048,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tung Chung",
+      "SRC_STATION_ID": "43",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "31.40",
+      "OCT_STD_FARE": "16.60",
+      "OCT_JOYYOU_SIXTY_FARE": "31.40",
+      "SINGLE_ADT_FARE": "35.00",
+      "OCT_CON_CHILD_FARE": "16.60",
+      "OCT_CON_ELDERLY_FARE": "6.30",
+      "OCT_CON_PWD_FARE": "6.30",
+      "SINGLE_CON_CHILD_FARE": "18.50",
+      "SINGLE_CON_ELDERLY_FARE": "18.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:48"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 4143,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Yau Tong",
+      "SRC_STATION_ID": "48",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:49"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 4238,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tiu Keng Leng",
+      "SRC_STATION_ID": "49",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:50"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 4333,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tseung Kwan O",
+      "SRC_STATION_ID": "50",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "23.60",
+      "OCT_STD_FARE": "11.60",
+      "OCT_JOYYOU_SIXTY_FARE": "23.60",
+      "SINGLE_ADT_FARE": "27.00",
+      "OCT_CON_CHILD_FARE": "11.60",
+      "OCT_CON_ELDERLY_FARE": "4.70",
+      "OCT_CON_PWD_FARE": "4.70",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:51"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 4428,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Hang Hau",
+      "SRC_STATION_ID": "51",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "23.60",
+      "OCT_STD_FARE": "11.60",
+      "OCT_JOYYOU_SIXTY_FARE": "23.60",
+      "SINGLE_ADT_FARE": "27.00",
+      "OCT_CON_CHILD_FARE": "11.60",
+      "OCT_CON_ELDERLY_FARE": "4.70",
+      "OCT_CON_PWD_FARE": "4.70",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:52"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 4523,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Po Lam",
+      "SRC_STATION_ID": "52",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "23.60",
+      "OCT_STD_FARE": "11.60",
+      "OCT_JOYYOU_SIXTY_FARE": "23.60",
+      "SINGLE_ADT_FARE": "27.00",
+      "OCT_CON_CHILD_FARE": "11.60",
+      "OCT_CON_ELDERLY_FARE": "4.70",
+      "OCT_CON_PWD_FARE": "4.70",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:53"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 4618,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Nam Cheong",
+      "SRC_STATION_ID": "53",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "17.30",
+      "OCT_STD_FARE": "9.30",
+      "OCT_JOYYOU_SIXTY_FARE": "17.30",
+      "SINGLE_ADT_FARE": "19.00",
+      "OCT_CON_CHILD_FARE": "9.30",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:54"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 4713,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Sunny Bay",
+      "SRC_STATION_ID": "54",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "28.90",
+      "OCT_STD_FARE": "15.00",
+      "OCT_JOYYOU_SIXTY_FARE": "28.90",
+      "SINGLE_ADT_FARE": "31.50",
+      "OCT_CON_CHILD_FARE": "15.00",
+      "OCT_CON_ELDERLY_FARE": "5.80",
+      "OCT_CON_PWD_FARE": "5.80",
+      "SINGLE_CON_CHILD_FARE": "16.50",
+      "SINGLE_CON_ELDERLY_FARE": "16.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:55"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 4808,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Disneyland Resort",
+      "SRC_STATION_ID": "55",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "34.60",
+      "OCT_STD_FARE": "18.40",
+      "OCT_JOYYOU_SIXTY_FARE": "34.60",
+      "SINGLE_ADT_FARE": "37.50",
+      "OCT_CON_CHILD_FARE": "18.40",
+      "OCT_CON_ELDERLY_FARE": "6.90",
+      "OCT_CON_PWD_FARE": "6.90",
+      "SINGLE_CON_CHILD_FARE": "19.50",
+      "SINGLE_CON_ELDERLY_FARE": "19.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:57"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 4903,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "LOHAS Park",
+      "SRC_STATION_ID": "57",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "23.60",
+      "OCT_STD_FARE": "11.60",
+      "OCT_JOYYOU_SIXTY_FARE": "23.60",
+      "SINGLE_ADT_FARE": "27.00",
+      "OCT_CON_CHILD_FARE": "11.60",
+      "OCT_CON_ELDERLY_FARE": "4.70",
+      "OCT_CON_PWD_FARE": "4.70",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:64"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 4998,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Hung Hom",
+      "SRC_STATION_ID": "64",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "15.60",
+      "OCT_STD_FARE": "7.80",
+      "OCT_JOYYOU_SIXTY_FARE": "15.60",
+      "SINGLE_ADT_FARE": "16.00",
+      "OCT_CON_CHILD_FARE": "7.80",
+      "OCT_CON_ELDERLY_FARE": "3.10",
+      "OCT_CON_PWD_FARE": "3.10",
+      "SINGLE_CON_CHILD_FARE": "8.00",
+      "SINGLE_CON_ELDERLY_FARE": "8.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:65"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5093,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Mong Kok East",
+      "SRC_STATION_ID": "65",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "15.10",
+      "OCT_STD_FARE": "7.60",
+      "OCT_JOYYOU_SIXTY_FARE": "15.10",
+      "SINGLE_ADT_FARE": "16.00",
+      "OCT_CON_CHILD_FARE": "7.60",
+      "OCT_CON_ELDERLY_FARE": "3.00",
+      "OCT_CON_PWD_FARE": "3.00",
+      "SINGLE_CON_CHILD_FARE": "8.00",
+      "SINGLE_CON_ELDERLY_FARE": "8.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:67"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5188,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tai Wai",
+      "SRC_STATION_ID": "67",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "8.00",
+      "OCT_STD_FARE": "3.90",
+      "OCT_JOYYOU_SIXTY_FARE": "8.00",
+      "SINGLE_ADT_FARE": "8.00",
+      "OCT_CON_CHILD_FARE": "3.90",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "4.00",
+      "SINGLE_CON_ELDERLY_FARE": "4.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:68"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5283,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Sha Tin",
+      "SRC_STATION_ID": "68",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "8.00",
+      "OCT_STD_FARE": "3.90",
+      "OCT_JOYYOU_SIXTY_FARE": "8.00",
+      "SINGLE_ADT_FARE": "8.00",
+      "OCT_CON_CHILD_FARE": "3.90",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "4.00",
+      "SINGLE_CON_ELDERLY_FARE": "4.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:69"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5378,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Fo Tan",
+      "SRC_STATION_ID": "69",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "7.70",
+      "OCT_STD_FARE": "3.80",
+      "OCT_JOYYOU_SIXTY_FARE": "7.70",
+      "SINGLE_ADT_FARE": "8.00",
+      "OCT_CON_CHILD_FARE": "3.80",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "4.00",
+      "SINGLE_CON_ELDERLY_FARE": "4.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:1"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5416,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Central",
+      "DEST_STATION_ID": "1",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:2"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5417,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Admiralty",
+      "DEST_STATION_ID": "2",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:3"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5418,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tsim Sha Tsui",
+      "DEST_STATION_ID": "3",
+      "OCT_ADT_FARE": "17.50",
+      "OCT_STD_FARE": "8.60",
+      "OCT_JOYYOU_SIXTY_FARE": "17.50",
+      "SINGLE_ADT_FARE": "18.50",
+      "OCT_CON_CHILD_FARE": "8.60",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "9.50",
+      "SINGLE_CON_ELDERLY_FARE": "9.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:4"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5419,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Jordan",
+      "DEST_STATION_ID": "4",
+      "OCT_ADT_FARE": "17.50",
+      "OCT_STD_FARE": "9.10",
+      "OCT_JOYYOU_SIXTY_FARE": "17.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.10",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:5"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5420,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Yau Ma Tei",
+      "DEST_STATION_ID": "5",
+      "OCT_ADT_FARE": "17.50",
+      "OCT_STD_FARE": "9.10",
+      "OCT_JOYYOU_SIXTY_FARE": "17.50",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.10",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:6"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5421,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Mong Kok",
+      "DEST_STATION_ID": "6",
+      "OCT_ADT_FARE": "17.50",
+      "OCT_STD_FARE": "9.10",
+      "OCT_JOYYOU_SIXTY_FARE": "17.50",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.10",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:7"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5422,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Shek Kip Mei",
+      "DEST_STATION_ID": "7",
+      "OCT_ADT_FARE": "17.10",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "17.10",
+      "SINGLE_ADT_FARE": "19.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.40",
+      "OCT_CON_PWD_FARE": "3.40",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:8"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5423,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Kowloon Tong",
+      "DEST_STATION_ID": "8",
+      "OCT_ADT_FARE": "15.10",
+      "OCT_STD_FARE": "7.60",
+      "OCT_JOYYOU_SIXTY_FARE": "15.10",
+      "SINGLE_ADT_FARE": "16.00",
+      "OCT_CON_CHILD_FARE": "7.60",
+      "OCT_CON_ELDERLY_FARE": "3.00",
+      "OCT_CON_PWD_FARE": "3.00",
+      "SINGLE_CON_CHILD_FARE": "8.00",
+      "SINGLE_CON_ELDERLY_FARE": "8.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:9"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5424,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Lok Fu",
+      "DEST_STATION_ID": "9",
+      "OCT_ADT_FARE": "17.10",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "17.10",
+      "SINGLE_ADT_FARE": "19.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.40",
+      "OCT_CON_PWD_FARE": "3.40",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:10"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5425,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Wong Tai Sin",
+      "DEST_STATION_ID": "10",
+      "OCT_ADT_FARE": "17.10",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "17.10",
+      "SINGLE_ADT_FARE": "19.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.40",
+      "OCT_CON_PWD_FARE": "3.40",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:11"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5426,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Diamond Hill",
+      "DEST_STATION_ID": "11",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:12"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5427,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Choi Hung",
+      "DEST_STATION_ID": "12",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:13"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5428,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Kowloon Bay",
+      "DEST_STATION_ID": "13",
+      "OCT_ADT_FARE": "19.50",
+      "OCT_STD_FARE": "9.90",
+      "OCT_JOYYOU_SIXTY_FARE": "19.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.90",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:14"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5429,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Ngau Tau Kok",
+      "DEST_STATION_ID": "14",
+      "OCT_ADT_FARE": "19.50",
+      "OCT_STD_FARE": "9.90",
+      "OCT_JOYYOU_SIXTY_FARE": "19.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.90",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:15"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5430,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Kwun Tong",
+      "DEST_STATION_ID": "15",
+      "OCT_ADT_FARE": "19.50",
+      "OCT_STD_FARE": "9.90",
+      "OCT_JOYYOU_SIXTY_FARE": "19.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.90",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:16"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5431,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Prince Edward",
+      "DEST_STATION_ID": "16",
+      "OCT_ADT_FARE": "17.10",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "17.10",
+      "SINGLE_ADT_FARE": "19.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.40",
+      "OCT_CON_PWD_FARE": "3.40",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:17"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5432,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Sham Shui Po",
+      "DEST_STATION_ID": "17",
+      "OCT_ADT_FARE": "17.10",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "17.10",
+      "SINGLE_ADT_FARE": "19.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.40",
+      "OCT_CON_PWD_FARE": "3.40",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:18"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5433,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Cheung Sha Wan",
+      "DEST_STATION_ID": "18",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:19"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5434,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Lai Chi Kok",
+      "DEST_STATION_ID": "19",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:20"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5435,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Mei Foo",
+      "DEST_STATION_ID": "20",
+      "OCT_ADT_FARE": "19.50",
+      "OCT_STD_FARE": "9.90",
+      "OCT_JOYYOU_SIXTY_FARE": "19.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.90",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:21"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5436,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Lai King",
+      "DEST_STATION_ID": "21",
+      "OCT_ADT_FARE": "19.50",
+      "OCT_STD_FARE": "9.90",
+      "OCT_JOYYOU_SIXTY_FARE": "19.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.90",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:22"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5437,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Kwai Fong",
+      "DEST_STATION_ID": "22",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:23"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5438,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Kwai Hing",
+      "DEST_STATION_ID": "23",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:24"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5439,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tai Wo Hau",
+      "DEST_STATION_ID": "24",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:25"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5440,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tsuen Wan",
+      "DEST_STATION_ID": "25",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:26"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5441,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Sheung Wan",
+      "DEST_STATION_ID": "26",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:27"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5442,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Wan Chai",
+      "DEST_STATION_ID": "27",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:28"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5443,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Causeway Bay",
+      "DEST_STATION_ID": "28",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:29"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5444,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tin Hau",
+      "DEST_STATION_ID": "29",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:30"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5445,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Fortress Hill",
+      "DEST_STATION_ID": "30",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:31"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5446,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "North Point",
+      "DEST_STATION_ID": "31",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:32"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5447,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Quarry Bay",
+      "DEST_STATION_ID": "32",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:33"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5448,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tai Koo",
+      "DEST_STATION_ID": "33",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:34"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5449,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Sai Wan Ho",
+      "DEST_STATION_ID": "34",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:35"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5450,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Shau Kei Wan",
+      "DEST_STATION_ID": "35",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:36"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5451,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Heng Fa Chuen",
+      "DEST_STATION_ID": "36",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:37"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5452,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Chai Wan",
+      "DEST_STATION_ID": "37",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:38"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5453,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Lam Tin",
+      "DEST_STATION_ID": "38",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:39"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5454,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Hong Kong",
+      "DEST_STATION_ID": "39",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:40"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5455,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Kowloon",
+      "DEST_STATION_ID": "40",
+      "OCT_ADT_FARE": "19.50",
+      "OCT_STD_FARE": "9.90",
+      "OCT_JOYYOU_SIXTY_FARE": "19.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.90",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:41"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5456,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Olympic",
+      "DEST_STATION_ID": "41",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:42"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5457,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tsing Yi",
+      "DEST_STATION_ID": "42",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:43"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5458,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tung Chung",
+      "DEST_STATION_ID": "43",
+      "OCT_ADT_FARE": "31.40",
+      "OCT_STD_FARE": "16.60",
+      "OCT_JOYYOU_SIXTY_FARE": "31.40",
+      "SINGLE_ADT_FARE": "35.00",
+      "OCT_CON_CHILD_FARE": "16.60",
+      "OCT_CON_ELDERLY_FARE": "6.30",
+      "OCT_CON_PWD_FARE": "6.30",
+      "SINGLE_CON_CHILD_FARE": "18.50",
+      "SINGLE_CON_ELDERLY_FARE": "18.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:48"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5459,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Yau Tong",
+      "DEST_STATION_ID": "48",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:49"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5460,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tiu Keng Leng",
+      "DEST_STATION_ID": "49",
+      "OCT_ADT_FARE": "21.80",
+      "OCT_STD_FARE": "11.00",
+      "OCT_JOYYOU_SIXTY_FARE": "21.80",
+      "SINGLE_ADT_FARE": "25.50",
+      "OCT_CON_CHILD_FARE": "11.00",
+      "OCT_CON_ELDERLY_FARE": "4.40",
+      "OCT_CON_PWD_FARE": "4.40",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:50"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5461,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tseung Kwan O",
+      "DEST_STATION_ID": "50",
+      "OCT_ADT_FARE": "23.60",
+      "OCT_STD_FARE": "11.60",
+      "OCT_JOYYOU_SIXTY_FARE": "23.60",
+      "SINGLE_ADT_FARE": "27.00",
+      "OCT_CON_CHILD_FARE": "11.60",
+      "OCT_CON_ELDERLY_FARE": "4.70",
+      "OCT_CON_PWD_FARE": "4.70",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:51"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5462,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Hang Hau",
+      "DEST_STATION_ID": "51",
+      "OCT_ADT_FARE": "23.60",
+      "OCT_STD_FARE": "11.60",
+      "OCT_JOYYOU_SIXTY_FARE": "23.60",
+      "SINGLE_ADT_FARE": "27.00",
+      "OCT_CON_CHILD_FARE": "11.60",
+      "OCT_CON_ELDERLY_FARE": "4.70",
+      "OCT_CON_PWD_FARE": "4.70",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:52"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5463,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Po Lam",
+      "DEST_STATION_ID": "52",
+      "OCT_ADT_FARE": "23.60",
+      "OCT_STD_FARE": "11.60",
+      "OCT_JOYYOU_SIXTY_FARE": "23.60",
+      "SINGLE_ADT_FARE": "27.00",
+      "OCT_CON_CHILD_FARE": "11.60",
+      "OCT_CON_ELDERLY_FARE": "4.70",
+      "OCT_CON_PWD_FARE": "4.70",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:53"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5464,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Nam Cheong",
+      "DEST_STATION_ID": "53",
+      "OCT_ADT_FARE": "17.30",
+      "OCT_STD_FARE": "9.30",
+      "OCT_JOYYOU_SIXTY_FARE": "17.30",
+      "SINGLE_ADT_FARE": "19.00",
+      "OCT_CON_CHILD_FARE": "9.30",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:54"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5465,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Sunny Bay",
+      "DEST_STATION_ID": "54",
+      "OCT_ADT_FARE": "28.90",
+      "OCT_STD_FARE": "15.00",
+      "OCT_JOYYOU_SIXTY_FARE": "28.90",
+      "SINGLE_ADT_FARE": "31.50",
+      "OCT_CON_CHILD_FARE": "15.00",
+      "OCT_CON_ELDERLY_FARE": "5.80",
+      "OCT_CON_PWD_FARE": "5.80",
+      "SINGLE_CON_CHILD_FARE": "16.50",
+      "SINGLE_CON_ELDERLY_FARE": "16.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:55"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5466,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Disneyland Resort",
+      "DEST_STATION_ID": "55",
+      "OCT_ADT_FARE": "34.60",
+      "OCT_STD_FARE": "18.40",
+      "OCT_JOYYOU_SIXTY_FARE": "34.60",
+      "SINGLE_ADT_FARE": "37.50",
+      "OCT_CON_CHILD_FARE": "18.40",
+      "OCT_CON_ELDERLY_FARE": "6.90",
+      "OCT_CON_PWD_FARE": "6.90",
+      "SINGLE_CON_CHILD_FARE": "19.50",
+      "SINGLE_CON_ELDERLY_FARE": "19.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:57"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5467,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "LOHAS Park",
+      "DEST_STATION_ID": "57",
+      "OCT_ADT_FARE": "23.60",
+      "OCT_STD_FARE": "11.60",
+      "OCT_JOYYOU_SIXTY_FARE": "23.60",
+      "SINGLE_ADT_FARE": "27.00",
+      "OCT_CON_CHILD_FARE": "11.60",
+      "OCT_CON_ELDERLY_FARE": "4.70",
+      "OCT_CON_PWD_FARE": "4.70",
+      "SINGLE_CON_CHILD_FARE": "13.50",
+      "SINGLE_CON_ELDERLY_FARE": "13.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:64"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5468,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Hung Hom",
+      "DEST_STATION_ID": "64",
+      "OCT_ADT_FARE": "15.60",
+      "OCT_STD_FARE": "7.80",
+      "OCT_JOYYOU_SIXTY_FARE": "15.60",
+      "SINGLE_ADT_FARE": "16.00",
+      "OCT_CON_CHILD_FARE": "7.80",
+      "OCT_CON_ELDERLY_FARE": "3.10",
+      "OCT_CON_PWD_FARE": "3.10",
+      "SINGLE_CON_CHILD_FARE": "8.00",
+      "SINGLE_CON_ELDERLY_FARE": "8.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:65"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5469,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Mong Kok East",
+      "DEST_STATION_ID": "65",
+      "OCT_ADT_FARE": "15.10",
+      "OCT_STD_FARE": "7.60",
+      "OCT_JOYYOU_SIXTY_FARE": "15.10",
+      "SINGLE_ADT_FARE": "16.00",
+      "OCT_CON_CHILD_FARE": "7.60",
+      "OCT_CON_ELDERLY_FARE": "3.00",
+      "OCT_CON_PWD_FARE": "3.00",
+      "SINGLE_CON_CHILD_FARE": "8.00",
+      "SINGLE_CON_ELDERLY_FARE": "8.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:67"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5470,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tai Wai",
+      "DEST_STATION_ID": "67",
+      "OCT_ADT_FARE": "8.00",
+      "OCT_STD_FARE": "3.90",
+      "OCT_JOYYOU_SIXTY_FARE": "8.00",
+      "SINGLE_ADT_FARE": "8.00",
+      "OCT_CON_CHILD_FARE": "3.90",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "4.00",
+      "SINGLE_CON_ELDERLY_FARE": "4.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:68"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5471,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Sha Tin",
+      "DEST_STATION_ID": "68",
+      "OCT_ADT_FARE": "8.00",
+      "OCT_STD_FARE": "3.90",
+      "OCT_JOYYOU_SIXTY_FARE": "8.00",
+      "SINGLE_ADT_FARE": "8.00",
+      "OCT_CON_CHILD_FARE": "3.90",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "4.00",
+      "SINGLE_CON_ELDERLY_FARE": "4.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:69"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5472,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Fo Tan",
+      "DEST_STATION_ID": "69",
+      "OCT_ADT_FARE": "7.70",
+      "OCT_STD_FARE": "3.80",
+      "OCT_JOYYOU_SIXTY_FARE": "7.70",
+      "SINGLE_ADT_FARE": "8.00",
+      "OCT_CON_CHILD_FARE": "3.80",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "4.00",
+      "SINGLE_CON_ELDERLY_FARE": "4.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5473,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "0.00",
+      "OCT_STD_FARE": "0.00",
+      "OCT_JOYYOU_SIXTY_FARE": "0.00",
+      "SINGLE_ADT_FARE": "0.00",
+      "OCT_CON_CHILD_FARE": "0.00",
+      "OCT_CON_ELDERLY_FARE": "0.00",
+      "OCT_CON_PWD_FARE": "0.00",
+      "SINGLE_CON_CHILD_FARE": "0.00",
+      "SINGLE_CON_ELDERLY_FARE": "0.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:71"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5474,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "University",
+      "DEST_STATION_ID": "71",
+      "OCT_ADT_FARE": "7.70",
+      "OCT_STD_FARE": "3.80",
+      "OCT_JOYYOU_SIXTY_FARE": "7.70",
+      "SINGLE_ADT_FARE": "8.00",
+      "OCT_CON_CHILD_FARE": "3.80",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "4.00",
+      "SINGLE_CON_ELDERLY_FARE": "4.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:72"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5475,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tai Po Market",
+      "DEST_STATION_ID": "72",
+      "OCT_ADT_FARE": "8.30",
+      "OCT_STD_FARE": "4.00",
+      "OCT_JOYYOU_SIXTY_FARE": "8.30",
+      "SINGLE_ADT_FARE": "10.00",
+      "OCT_CON_CHILD_FARE": "4.00",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "4.00",
+      "SINGLE_CON_ELDERLY_FARE": "4.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:73"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5476,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tai Wo",
+      "DEST_STATION_ID": "73",
+      "OCT_ADT_FARE": "8.30",
+      "OCT_STD_FARE": "4.00",
+      "OCT_JOYYOU_SIXTY_FARE": "8.30",
+      "SINGLE_ADT_FARE": "10.00",
+      "OCT_CON_CHILD_FARE": "4.00",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "4.00",
+      "SINGLE_CON_ELDERLY_FARE": "4.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:74"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5477,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Fanling",
+      "DEST_STATION_ID": "74",
+      "OCT_ADT_FARE": "12.30",
+      "OCT_STD_FARE": "5.90",
+      "OCT_JOYYOU_SIXTY_FARE": "12.30",
+      "SINGLE_ADT_FARE": "14.00",
+      "OCT_CON_CHILD_FARE": "5.90",
+      "OCT_CON_ELDERLY_FARE": "2.50",
+      "OCT_CON_PWD_FARE": "2.50",
+      "SINGLE_CON_CHILD_FARE": "6.00",
+      "SINGLE_CON_ELDERLY_FARE": "6.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:75"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5478,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Sheung Shui",
+      "DEST_STATION_ID": "75",
+      "OCT_ADT_FARE": "12.30",
+      "OCT_STD_FARE": "5.90",
+      "OCT_JOYYOU_SIXTY_FARE": "12.30",
+      "SINGLE_ADT_FARE": "14.00",
+      "OCT_CON_CHILD_FARE": "5.90",
+      "OCT_CON_ELDERLY_FARE": "2.50",
+      "OCT_CON_PWD_FARE": "2.50",
+      "SINGLE_CON_CHILD_FARE": "6.00",
+      "SINGLE_CON_ELDERLY_FARE": "6.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:76"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5479,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Lo Wu",
+      "DEST_STATION_ID": "76",
+      "OCT_ADT_FARE": "28.20",
+      "OCT_STD_FARE": "28.20",
+      "OCT_JOYYOU_SIXTY_FARE": "28.20",
+      "SINGLE_ADT_FARE": "30.00",
+      "OCT_CON_CHILD_FARE": "14.00",
+      "OCT_CON_ELDERLY_FARE": "14.00",
+      "OCT_CON_PWD_FARE": "14.00",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:78"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5480,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Lok Ma Chau",
+      "DEST_STATION_ID": "78",
+      "OCT_ADT_FARE": "28.20",
+      "OCT_STD_FARE": "28.20",
+      "OCT_JOYYOU_SIXTY_FARE": "28.20",
+      "SINGLE_ADT_FARE": "30.00",
+      "OCT_CON_CHILD_FARE": "14.00",
+      "OCT_CON_ELDERLY_FARE": "14.00",
+      "OCT_CON_PWD_FARE": "14.00",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:80"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5481,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "East Tsim Sha Tsui",
+      "DEST_STATION_ID": "80",
+      "OCT_ADT_FARE": "17.50",
+      "OCT_STD_FARE": "8.60",
+      "OCT_JOYYOU_SIXTY_FARE": "17.50",
+      "SINGLE_ADT_FARE": "18.50",
+      "OCT_CON_CHILD_FARE": "8.60",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "9.50",
+      "SINGLE_CON_ELDERLY_FARE": "9.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:96"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5482,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Che Kung Temple",
+      "DEST_STATION_ID": "96",
+      "OCT_ADT_FARE": "9.90",
+      "OCT_STD_FARE": "5.10",
+      "OCT_JOYYOU_SIXTY_FARE": "9.90",
+      "SINGLE_ADT_FARE": "12.00",
+      "OCT_CON_CHILD_FARE": "5.10",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:97"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5483,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Sha Tin Wai",
+      "DEST_STATION_ID": "97",
+      "OCT_ADT_FARE": "9.90",
+      "OCT_STD_FARE": "5.10",
+      "OCT_JOYYOU_SIXTY_FARE": "9.90",
+      "SINGLE_ADT_FARE": "12.00",
+      "OCT_CON_CHILD_FARE": "5.10",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:98"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5484,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "City One",
+      "DEST_STATION_ID": "98",
+      "OCT_ADT_FARE": "9.90",
+      "OCT_STD_FARE": "5.10",
+      "OCT_JOYYOU_SIXTY_FARE": "9.90",
+      "SINGLE_ADT_FARE": "12.00",
+      "OCT_CON_CHILD_FARE": "5.10",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:99"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5485,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Shek Mun",
+      "DEST_STATION_ID": "99",
+      "OCT_ADT_FARE": "9.90",
+      "OCT_STD_FARE": "5.10",
+      "OCT_JOYYOU_SIXTY_FARE": "9.90",
+      "SINGLE_ADT_FARE": "12.00",
+      "OCT_CON_CHILD_FARE": "5.10",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:100"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5486,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tai Shui Hang",
+      "DEST_STATION_ID": "100",
+      "OCT_ADT_FARE": "11.10",
+      "OCT_STD_FARE": "5.40",
+      "OCT_JOYYOU_SIXTY_FARE": "11.10",
+      "SINGLE_ADT_FARE": "13.00",
+      "OCT_CON_CHILD_FARE": "5.40",
+      "OCT_CON_ELDERLY_FARE": "2.20",
+      "OCT_CON_PWD_FARE": "2.20",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:101"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5487,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Heng On",
+      "DEST_STATION_ID": "101",
+      "OCT_ADT_FARE": "11.10",
+      "OCT_STD_FARE": "5.40",
+      "OCT_JOYYOU_SIXTY_FARE": "11.10",
+      "SINGLE_ADT_FARE": "13.00",
+      "OCT_CON_CHILD_FARE": "5.40",
+      "OCT_CON_ELDERLY_FARE": "2.20",
+      "OCT_CON_PWD_FARE": "2.20",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:102"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5488,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Ma On Shan",
+      "DEST_STATION_ID": "102",
+      "OCT_ADT_FARE": "11.10",
+      "OCT_STD_FARE": "5.40",
+      "OCT_JOYYOU_SIXTY_FARE": "11.10",
+      "SINGLE_ADT_FARE": "13.00",
+      "OCT_CON_CHILD_FARE": "5.40",
+      "OCT_CON_ELDERLY_FARE": "2.20",
+      "OCT_CON_PWD_FARE": "2.20",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:103"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5489,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Wu Kai Sha",
+      "DEST_STATION_ID": "103",
+      "OCT_ADT_FARE": "11.10",
+      "OCT_STD_FARE": "5.40",
+      "OCT_JOYYOU_SIXTY_FARE": "11.10",
+      "SINGLE_ADT_FARE": "13.00",
+      "OCT_CON_CHILD_FARE": "5.40",
+      "OCT_CON_ELDERLY_FARE": "2.20",
+      "OCT_CON_PWD_FARE": "2.20",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:111"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5490,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Austin",
+      "DEST_STATION_ID": "111",
+      "OCT_ADT_FARE": "19.60",
+      "OCT_STD_FARE": "10.00",
+      "OCT_JOYYOU_SIXTY_FARE": "19.60",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "10.00",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:114"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5491,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tsuen Wan West",
+      "DEST_STATION_ID": "114",
+      "OCT_ADT_FARE": "19.60",
+      "OCT_STD_FARE": "10.40",
+      "OCT_JOYYOU_SIXTY_FARE": "19.60",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "10.40",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:115"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5492,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Kam Sheung Road",
+      "DEST_STATION_ID": "115",
+      "OCT_ADT_FARE": "27.70",
+      "OCT_STD_FARE": "15.00",
+      "OCT_JOYYOU_SIXTY_FARE": "27.70",
+      "SINGLE_ADT_FARE": "30.00",
+      "OCT_CON_CHILD_FARE": "15.00",
+      "OCT_CON_ELDERLY_FARE": "5.50",
+      "OCT_CON_PWD_FARE": "5.50",
+      "SINGLE_CON_CHILD_FARE": "16.50",
+      "SINGLE_CON_ELDERLY_FARE": "16.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:116"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5493,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Yuen Long",
+      "DEST_STATION_ID": "116",
+      "OCT_ADT_FARE": "28.70",
+      "OCT_STD_FARE": "15.90",
+      "OCT_JOYYOU_SIXTY_FARE": "28.70",
+      "SINGLE_ADT_FARE": "31.00",
+      "OCT_CON_CHILD_FARE": "15.90",
+      "OCT_CON_ELDERLY_FARE": "5.70",
+      "OCT_CON_PWD_FARE": "5.70",
+      "SINGLE_CON_CHILD_FARE": "17.00",
+      "SINGLE_CON_ELDERLY_FARE": "17.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:117"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5494,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Long Ping",
+      "DEST_STATION_ID": "117",
+      "OCT_ADT_FARE": "28.70",
+      "OCT_STD_FARE": "15.90",
+      "OCT_JOYYOU_SIXTY_FARE": "28.70",
+      "SINGLE_ADT_FARE": "31.00",
+      "OCT_CON_CHILD_FARE": "15.90",
+      "OCT_CON_ELDERLY_FARE": "5.70",
+      "OCT_CON_PWD_FARE": "5.70",
+      "SINGLE_CON_CHILD_FARE": "17.00",
+      "SINGLE_CON_ELDERLY_FARE": "17.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:118"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5495,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tin Shui Wai",
+      "DEST_STATION_ID": "118",
+      "OCT_ADT_FARE": "28.70",
+      "OCT_STD_FARE": "15.90",
+      "OCT_JOYYOU_SIXTY_FARE": "28.70",
+      "SINGLE_ADT_FARE": "31.00",
+      "OCT_CON_CHILD_FARE": "15.90",
+      "OCT_CON_ELDERLY_FARE": "5.70",
+      "OCT_CON_PWD_FARE": "5.70",
+      "SINGLE_CON_CHILD_FARE": "17.00",
+      "SINGLE_CON_ELDERLY_FARE": "17.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:119"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5496,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Siu Hong",
+      "DEST_STATION_ID": "119",
+      "OCT_ADT_FARE": "28.70",
+      "OCT_STD_FARE": "15.90",
+      "OCT_JOYYOU_SIXTY_FARE": "28.70",
+      "SINGLE_ADT_FARE": "31.00",
+      "OCT_CON_CHILD_FARE": "15.90",
+      "OCT_CON_ELDERLY_FARE": "5.70",
+      "OCT_CON_PWD_FARE": "5.70",
+      "SINGLE_CON_CHILD_FARE": "17.00",
+      "SINGLE_CON_ELDERLY_FARE": "17.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:120"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5497,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Tuen Mun",
+      "DEST_STATION_ID": "120",
+      "OCT_ADT_FARE": "28.70",
+      "OCT_STD_FARE": "15.90",
+      "OCT_JOYYOU_SIXTY_FARE": "28.70",
+      "SINGLE_ADT_FARE": "31.00",
+      "OCT_CON_CHILD_FARE": "15.90",
+      "OCT_CON_ELDERLY_FARE": "5.70",
+      "OCT_CON_PWD_FARE": "5.70",
+      "SINGLE_CON_CHILD_FARE": "17.00",
+      "SINGLE_CON_ELDERLY_FARE": "17.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:81"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5498,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Sai Ying Pun",
+      "DEST_STATION_ID": "81",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:82"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5499,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "HKU",
+      "DEST_STATION_ID": "82",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:83"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5500,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Kennedy Town",
+      "DEST_STATION_ID": "83",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:84"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5501,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Ho Man Tin",
+      "DEST_STATION_ID": "84",
+      "OCT_ADT_FARE": "17.50",
+      "OCT_STD_FARE": "9.10",
+      "OCT_JOYYOU_SIXTY_FARE": "17.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.10",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:85"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5502,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Whampoa",
+      "DEST_STATION_ID": "85",
+      "OCT_ADT_FARE": "17.50",
+      "OCT_STD_FARE": "9.10",
+      "OCT_JOYYOU_SIXTY_FARE": "17.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.10",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:86"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5503,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Ocean Park",
+      "DEST_STATION_ID": "86",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:87"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5504,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Wong Chuk Hang",
+      "DEST_STATION_ID": "87",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:88"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5505,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Lei Tung",
+      "DEST_STATION_ID": "88",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:89"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5506,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "South Horizons",
+      "DEST_STATION_ID": "89",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:90"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5507,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Hin Keng",
+      "DEST_STATION_ID": "90",
+      "OCT_ADT_FARE": "9.90",
+      "OCT_STD_FARE": "5.10",
+      "OCT_JOYYOU_SIXTY_FARE": "9.90",
+      "SINGLE_ADT_FARE": "12.00",
+      "OCT_CON_CHILD_FARE": "5.10",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:91"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5508,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Kai Tak",
+      "DEST_STATION_ID": "91",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:92"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5509,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Sung Wong Toi",
+      "DEST_STATION_ID": "92",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:93"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5510,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "To Kwa Wan",
+      "DEST_STATION_ID": "93",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:71"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5568,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "University",
+      "SRC_STATION_ID": "71",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "7.70",
+      "OCT_STD_FARE": "3.80",
+      "OCT_JOYYOU_SIXTY_FARE": "7.70",
+      "SINGLE_ADT_FARE": "8.00",
+      "OCT_CON_CHILD_FARE": "3.80",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "4.00",
+      "SINGLE_CON_ELDERLY_FARE": "4.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:72"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5663,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tai Po Market",
+      "SRC_STATION_ID": "72",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "8.30",
+      "OCT_STD_FARE": "4.00",
+      "OCT_JOYYOU_SIXTY_FARE": "8.30",
+      "SINGLE_ADT_FARE": "10.00",
+      "OCT_CON_CHILD_FARE": "4.00",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "4.00",
+      "SINGLE_CON_ELDERLY_FARE": "4.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:73"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5758,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tai Wo",
+      "SRC_STATION_ID": "73",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "8.30",
+      "OCT_STD_FARE": "4.00",
+      "OCT_JOYYOU_SIXTY_FARE": "8.30",
+      "SINGLE_ADT_FARE": "10.00",
+      "OCT_CON_CHILD_FARE": "4.00",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "4.00",
+      "SINGLE_CON_ELDERLY_FARE": "4.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:74"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5853,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Fanling",
+      "SRC_STATION_ID": "74",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "12.30",
+      "OCT_STD_FARE": "5.90",
+      "OCT_JOYYOU_SIXTY_FARE": "12.30",
+      "SINGLE_ADT_FARE": "14.00",
+      "OCT_CON_CHILD_FARE": "5.90",
+      "OCT_CON_ELDERLY_FARE": "2.50",
+      "OCT_CON_PWD_FARE": "2.50",
+      "SINGLE_CON_CHILD_FARE": "6.00",
+      "SINGLE_CON_ELDERLY_FARE": "6.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:75"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 5948,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Sheung Shui",
+      "SRC_STATION_ID": "75",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "12.30",
+      "OCT_STD_FARE": "5.90",
+      "OCT_JOYYOU_SIXTY_FARE": "12.30",
+      "SINGLE_ADT_FARE": "14.00",
+      "OCT_CON_CHILD_FARE": "5.90",
+      "OCT_CON_ELDERLY_FARE": "2.50",
+      "OCT_CON_PWD_FARE": "2.50",
+      "SINGLE_CON_CHILD_FARE": "6.00",
+      "SINGLE_CON_ELDERLY_FARE": "6.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:76"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 6043,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Lo Wu",
+      "SRC_STATION_ID": "76",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "28.20",
+      "OCT_STD_FARE": "28.20",
+      "OCT_JOYYOU_SIXTY_FARE": "28.20",
+      "SINGLE_ADT_FARE": "30.00",
+      "OCT_CON_CHILD_FARE": "14.00",
+      "OCT_CON_ELDERLY_FARE": "14.00",
+      "OCT_CON_PWD_FARE": "14.00",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:78"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 6138,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Lok Ma Chau",
+      "SRC_STATION_ID": "78",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "28.20",
+      "OCT_STD_FARE": "28.20",
+      "OCT_JOYYOU_SIXTY_FARE": "28.20",
+      "SINGLE_ADT_FARE": "30.00",
+      "OCT_CON_CHILD_FARE": "14.00",
+      "OCT_CON_ELDERLY_FARE": "14.00",
+      "OCT_CON_PWD_FARE": "14.00",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:80"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 6233,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "East Tsim Sha Tsui",
+      "SRC_STATION_ID": "80",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "17.50",
+      "OCT_STD_FARE": "8.60",
+      "OCT_JOYYOU_SIXTY_FARE": "17.50",
+      "SINGLE_ADT_FARE": "18.50",
+      "OCT_CON_CHILD_FARE": "8.60",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "9.50",
+      "SINGLE_CON_ELDERLY_FARE": "9.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:96"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 6328,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Che Kung Temple",
+      "SRC_STATION_ID": "96",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "9.90",
+      "OCT_STD_FARE": "5.10",
+      "OCT_JOYYOU_SIXTY_FARE": "9.90",
+      "SINGLE_ADT_FARE": "12.00",
+      "OCT_CON_CHILD_FARE": "5.10",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:97"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 6423,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Sha Tin Wai",
+      "SRC_STATION_ID": "97",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "9.90",
+      "OCT_STD_FARE": "5.10",
+      "OCT_JOYYOU_SIXTY_FARE": "9.90",
+      "SINGLE_ADT_FARE": "12.00",
+      "OCT_CON_CHILD_FARE": "5.10",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:98"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 6518,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "City One",
+      "SRC_STATION_ID": "98",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "9.90",
+      "OCT_STD_FARE": "5.10",
+      "OCT_JOYYOU_SIXTY_FARE": "9.90",
+      "SINGLE_ADT_FARE": "12.00",
+      "OCT_CON_CHILD_FARE": "5.10",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:99"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 6613,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Shek Mun",
+      "SRC_STATION_ID": "99",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "9.90",
+      "OCT_STD_FARE": "5.10",
+      "OCT_JOYYOU_SIXTY_FARE": "9.90",
+      "SINGLE_ADT_FARE": "12.00",
+      "OCT_CON_CHILD_FARE": "5.10",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:100"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 6708,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tai Shui Hang",
+      "SRC_STATION_ID": "100",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "11.10",
+      "OCT_STD_FARE": "5.40",
+      "OCT_JOYYOU_SIXTY_FARE": "11.10",
+      "SINGLE_ADT_FARE": "13.00",
+      "OCT_CON_CHILD_FARE": "5.40",
+      "OCT_CON_ELDERLY_FARE": "2.20",
+      "OCT_CON_PWD_FARE": "2.20",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:101"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 6803,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Heng On",
+      "SRC_STATION_ID": "101",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "11.10",
+      "OCT_STD_FARE": "5.40",
+      "OCT_JOYYOU_SIXTY_FARE": "11.10",
+      "SINGLE_ADT_FARE": "13.00",
+      "OCT_CON_CHILD_FARE": "5.40",
+      "OCT_CON_ELDERLY_FARE": "2.20",
+      "OCT_CON_PWD_FARE": "2.20",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:102"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 6898,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Ma On Shan",
+      "SRC_STATION_ID": "102",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "11.10",
+      "OCT_STD_FARE": "5.40",
+      "OCT_JOYYOU_SIXTY_FARE": "11.10",
+      "SINGLE_ADT_FARE": "13.00",
+      "OCT_CON_CHILD_FARE": "5.40",
+      "OCT_CON_ELDERLY_FARE": "2.20",
+      "OCT_CON_PWD_FARE": "2.20",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:103"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 6993,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Wu Kai Sha",
+      "SRC_STATION_ID": "103",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "11.10",
+      "OCT_STD_FARE": "5.40",
+      "OCT_JOYYOU_SIXTY_FARE": "11.10",
+      "SINGLE_ADT_FARE": "13.00",
+      "OCT_CON_CHILD_FARE": "5.40",
+      "OCT_CON_ELDERLY_FARE": "2.20",
+      "OCT_CON_PWD_FARE": "2.20",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:111"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 7088,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Austin",
+      "SRC_STATION_ID": "111",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "19.60",
+      "OCT_STD_FARE": "10.00",
+      "OCT_JOYYOU_SIXTY_FARE": "19.60",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "10.00",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:114"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 7183,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tsuen Wan West",
+      "SRC_STATION_ID": "114",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "19.60",
+      "OCT_STD_FARE": "10.40",
+      "OCT_JOYYOU_SIXTY_FARE": "19.60",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "10.40",
+      "OCT_CON_ELDERLY_FARE": "3.90",
+      "OCT_CON_PWD_FARE": "3.90",
+      "SINGLE_CON_CHILD_FARE": "12.00",
+      "SINGLE_CON_ELDERLY_FARE": "12.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:115"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 7278,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Kam Sheung Road",
+      "SRC_STATION_ID": "115",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.70",
+      "OCT_STD_FARE": "15.00",
+      "OCT_JOYYOU_SIXTY_FARE": "27.70",
+      "SINGLE_ADT_FARE": "30.00",
+      "OCT_CON_CHILD_FARE": "15.00",
+      "OCT_CON_ELDERLY_FARE": "5.50",
+      "OCT_CON_PWD_FARE": "5.50",
+      "SINGLE_CON_CHILD_FARE": "16.50",
+      "SINGLE_CON_ELDERLY_FARE": "16.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:116"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 7373,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Yuen Long",
+      "SRC_STATION_ID": "116",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "28.70",
+      "OCT_STD_FARE": "15.90",
+      "OCT_JOYYOU_SIXTY_FARE": "28.70",
+      "SINGLE_ADT_FARE": "31.00",
+      "OCT_CON_CHILD_FARE": "15.90",
+      "OCT_CON_ELDERLY_FARE": "5.70",
+      "OCT_CON_PWD_FARE": "5.70",
+      "SINGLE_CON_CHILD_FARE": "17.00",
+      "SINGLE_CON_ELDERLY_FARE": "17.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:117"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 7468,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Long Ping",
+      "SRC_STATION_ID": "117",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "28.70",
+      "OCT_STD_FARE": "15.90",
+      "OCT_JOYYOU_SIXTY_FARE": "28.70",
+      "SINGLE_ADT_FARE": "31.00",
+      "OCT_CON_CHILD_FARE": "15.90",
+      "OCT_CON_ELDERLY_FARE": "5.70",
+      "OCT_CON_PWD_FARE": "5.70",
+      "SINGLE_CON_CHILD_FARE": "17.00",
+      "SINGLE_CON_ELDERLY_FARE": "17.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:118"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 7563,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tin Shui Wai",
+      "SRC_STATION_ID": "118",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "28.70",
+      "OCT_STD_FARE": "15.90",
+      "OCT_JOYYOU_SIXTY_FARE": "28.70",
+      "SINGLE_ADT_FARE": "31.00",
+      "OCT_CON_CHILD_FARE": "15.90",
+      "OCT_CON_ELDERLY_FARE": "5.70",
+      "OCT_CON_PWD_FARE": "5.70",
+      "SINGLE_CON_CHILD_FARE": "17.00",
+      "SINGLE_CON_ELDERLY_FARE": "17.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:119"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 7658,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Siu Hong",
+      "SRC_STATION_ID": "119",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "28.70",
+      "OCT_STD_FARE": "15.90",
+      "OCT_JOYYOU_SIXTY_FARE": "28.70",
+      "SINGLE_ADT_FARE": "31.00",
+      "OCT_CON_CHILD_FARE": "15.90",
+      "OCT_CON_ELDERLY_FARE": "5.70",
+      "OCT_CON_PWD_FARE": "5.70",
+      "SINGLE_CON_CHILD_FARE": "17.00",
+      "SINGLE_CON_ELDERLY_FARE": "17.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:120"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 7753,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Tuen Mun",
+      "SRC_STATION_ID": "120",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "28.70",
+      "OCT_STD_FARE": "15.90",
+      "OCT_JOYYOU_SIXTY_FARE": "28.70",
+      "SINGLE_ADT_FARE": "31.00",
+      "OCT_CON_CHILD_FARE": "15.90",
+      "OCT_CON_ELDERLY_FARE": "5.70",
+      "OCT_CON_PWD_FARE": "5.70",
+      "SINGLE_CON_CHILD_FARE": "17.00",
+      "SINGLE_CON_ELDERLY_FARE": "17.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:81"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 7848,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Sai Ying Pun",
+      "SRC_STATION_ID": "81",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:82"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 7943,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "HKU",
+      "SRC_STATION_ID": "82",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:83"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 8038,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Kennedy Town",
+      "SRC_STATION_ID": "83",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:84"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 8133,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Ho Man Tin",
+      "SRC_STATION_ID": "84",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "17.50",
+      "OCT_STD_FARE": "9.10",
+      "OCT_JOYYOU_SIXTY_FARE": "17.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.10",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:85"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 8228,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Whampoa",
+      "SRC_STATION_ID": "85",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "17.50",
+      "OCT_STD_FARE": "9.10",
+      "OCT_JOYYOU_SIXTY_FARE": "17.50",
+      "SINGLE_ADT_FARE": "21.50",
+      "OCT_CON_CHILD_FARE": "9.10",
+      "OCT_CON_ELDERLY_FARE": "3.50",
+      "OCT_CON_PWD_FARE": "3.50",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:86"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 8323,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Ocean Park",
+      "SRC_STATION_ID": "86",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:87"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 8418,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Wong Chuk Hang",
+      "SRC_STATION_ID": "87",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:88"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 8513,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Lei Tung",
+      "SRC_STATION_ID": "88",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:89"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 8608,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "South Horizons",
+      "SRC_STATION_ID": "89",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "27.90",
+      "OCT_STD_FARE": "13.90",
+      "OCT_JOYYOU_SIXTY_FARE": "27.90",
+      "SINGLE_ADT_FARE": "30.50",
+      "OCT_CON_CHILD_FARE": "13.90",
+      "OCT_CON_ELDERLY_FARE": "5.60",
+      "OCT_CON_PWD_FARE": "5.60",
+      "SINGLE_CON_CHILD_FARE": "15.50",
+      "SINGLE_CON_ELDERLY_FARE": "15.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:90"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 8703,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Hin Keng",
+      "SRC_STATION_ID": "90",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "9.90",
+      "OCT_STD_FARE": "5.10",
+      "OCT_JOYYOU_SIXTY_FARE": "9.90",
+      "SINGLE_ADT_FARE": "12.00",
+      "OCT_CON_CHILD_FARE": "5.10",
+      "OCT_CON_ELDERLY_FARE": "2.00",
+      "OCT_CON_PWD_FARE": "2.00",
+      "SINGLE_CON_CHILD_FARE": "5.50",
+      "SINGLE_CON_ELDERLY_FARE": "5.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:91"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 8798,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Kai Tak",
+      "SRC_STATION_ID": "91",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:92"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 8893,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Sung Wong Toi",
+      "SRC_STATION_ID": "92",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:93"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 8988,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "To Kwa Wan",
+      "SRC_STATION_ID": "93",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "18.30",
+      "OCT_STD_FARE": "9.20",
+      "OCT_JOYYOU_SIXTY_FARE": "18.30",
+      "SINGLE_ADT_FARE": "20.00",
+      "OCT_CON_CHILD_FARE": "9.20",
+      "OCT_CON_ELDERLY_FARE": "3.70",
+      "OCT_CON_PWD_FARE": "3.70",
+      "SINGLE_CON_CHILD_FARE": "10.50",
+      "SINGLE_CON_ELDERLY_FARE": "10.50"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:94"
+    ],
+    "target": [
+      "Station",
+      "MTR:70"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 9083,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Exhibition Centre",
+      "SRC_STATION_ID": "94",
+      "DEST_STATION_NAME": "Racecourse",
+      "DEST_STATION_ID": "70",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "fare_id_unresolved",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Station",
+      "MTR:94"
+    ],
+    "evidence": {
+      "file": "mtr_lines_fares.csv",
+      "csv_record": 9178,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    },
+    "raw": {
+      "SRC_STATION_NAME": "Racecourse",
+      "SRC_STATION_ID": "70",
+      "DEST_STATION_NAME": "Exhibition Centre",
+      "DEST_STATION_ID": "94",
+      "OCT_ADT_FARE": "25.70",
+      "OCT_STD_FARE": "13.40",
+      "OCT_JOYYOU_SIXTY_FARE": "25.70",
+      "SINGLE_ADT_FARE": "28.50",
+      "OCT_CON_CHILD_FARE": "13.40",
+      "OCT_CON_ELDERLY_FARE": "5.10",
+      "OCT_CON_PWD_FARE": "5.10",
+      "SINGLE_CON_CHILD_FARE": "15.00",
+      "SINGLE_CON_ELDERLY_FARE": "15.00"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "AJ5"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2201,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "HIn1"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2206,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "HJ1"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2207,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "HJ2"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2208,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "HJ4"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2210,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "HJ7"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2213,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "MJ1"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2215,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "MJ2"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2216,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "MJ3"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2217,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "VIn2"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2224,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "VJ1"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2225,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "VJ2"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2226,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "VJ3"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2227,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "VJ6"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2230,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "VJ7"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2231,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  },
+  {
+    "reason": "missing_endpoint",
+    "type": "HAS_FACILITY",
+    "source": [
+      "Station",
+      "MTR:70"
+    ],
+    "target": [
+      "Facility",
+      "VJ8"
+    ],
+    "evidence": {
+      "file": "barrier_free_facilities.csv",
+      "csv_record": 2232,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    }
+  }
+]

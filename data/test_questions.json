@@ -1,0 +1,252 @@
+[
+  {
+    "id": "T001",
+    "question": "博覽館的站点编号是什么？",
+    "category": "station"
+  },
+  {
+    "id": "T002",
+    "question": "機場的站点编号是什么？",
+    "category": "station"
+  },
+  {
+    "id": "T003",
+    "question": "青衣的站点编号是什么？",
+    "category": "station"
+  },
+  {
+    "id": "T004",
+    "question": "九龍的站点编号是什么？",
+    "category": "station"
+  },
+  {
+    "id": "T005",
+    "question": "香港的站点编号是什么？",
+    "category": "station"
+  },
+  {
+    "id": "T006",
+    "question": "欣澳的站点编号是什么？",
+    "category": "station"
+  },
+  {
+    "id": "T007",
+    "question": "迪士尼的站点编号是什么？",
+    "category": "station"
+  },
+  {
+    "id": "T008",
+    "question": "羅湖的站点编号是什么？",
+    "category": "station"
+  },
+  {
+    "id": "T009",
+    "question": "上水的站点编号是什么？",
+    "category": "station"
+  },
+  {
+    "id": "T010",
+    "question": "粉嶺的站点编号是什么？",
+    "category": "station"
+  },
+  {
+    "id": "T011",
+    "question": "香港到機場各类票价？",
+    "category": "fare"
+  },
+  {
+    "id": "T012",
+    "question": "香港到博覽館各类票价？",
+    "category": "fare"
+  },
+  {
+    "id": "T013",
+    "question": "九龍到機場各类票价？",
+    "category": "fare"
+  },
+  {
+    "id": "T014",
+    "question": "九龍到博覽館各类票价？",
+    "category": "fare"
+  },
+  {
+    "id": "T015",
+    "question": "青衣到機場各类票价？",
+    "category": "fare"
+  },
+  {
+    "id": "T016",
+    "question": "青衣到博覽館各类票价？",
+    "category": "fare"
+  },
+  {
+    "id": "T017",
+    "question": "機場到香港各类票价？",
+    "category": "fare"
+  },
+  {
+    "id": "T018",
+    "question": "機場到九龍各类票价？",
+    "category": "fare"
+  },
+  {
+    "id": "T019",
+    "question": "機場到青衣各类票价？",
+    "category": "fare"
+  },
+  {
+    "id": "T020",
+    "question": "機場到博覽館各类票价？",
+    "category": "fare"
+  },
+  {
+    "id": "T021",
+    "question": "朗屏配置了哪些无障碍设施？",
+    "category": "facility"
+  },
+  {
+    "id": "T022",
+    "question": "柴灣配置了哪些无障碍设施？",
+    "category": "facility"
+  },
+  {
+    "id": "T023",
+    "question": "荃灣西配置了哪些无障碍设施？",
+    "category": "facility"
+  },
+  {
+    "id": "T024",
+    "question": "粉嶺配置了哪些无障碍设施？",
+    "category": "facility"
+  },
+  {
+    "id": "T025",
+    "question": "西灣河配置了哪些无障碍设施？",
+    "category": "facility"
+  },
+  {
+    "id": "T026",
+    "question": "柯士甸配置了哪些无障碍设施？",
+    "category": "facility"
+  },
+  {
+    "id": "T027",
+    "question": "大學配置了哪些无障碍设施？",
+    "category": "facility"
+  },
+  {
+    "id": "T028",
+    "question": "北角配置了哪些无障碍设施？",
+    "category": "facility"
+  },
+  {
+    "id": "T029",
+    "question": "LR:1到LR:240按stops规划路线",
+    "category": "route"
+  },
+  {
+    "id": "T030",
+    "question": "LR:1到LR:10按transfers规划路线",
+    "category": "route"
+  },
+  {
+    "id": "T031",
+    "question": "LR:10到LR:1按stops规划路线",
+    "category": "route"
+  },
+  {
+    "id": "T032",
+    "question": "LR:10到LR:15按transfers规划路线",
+    "category": "route"
+  },
+  {
+    "id": "T033",
+    "question": "LR:100到LR:120按stops规划路线",
+    "category": "route"
+  },
+  {
+    "id": "T034",
+    "question": "LR:100到LR:110按transfers规划路线",
+    "category": "route"
+  },
+  {
+    "id": "T035",
+    "question": "LR:100到LR:340按stops规划路线",
+    "category": "route"
+  },
+  {
+    "id": "T036",
+    "question": "LR:100到LR:90按transfers规划路线",
+    "category": "route"
+  },
+  {
+    "id": "T037",
+    "question": "从MTR:56两站间可以经过和到达哪里？",
+    "category": "two_hop"
+  },
+  {
+    "id": "T038",
+    "question": "从MTR:47两站间可以经过和到达哪里？",
+    "category": "two_hop"
+  },
+  {
+    "id": "T039",
+    "question": "从MTR:46两站间可以经过和到达哪里？",
+    "category": "two_hop"
+  },
+  {
+    "id": "T040",
+    "question": "从MTR:45两站间可以经过和到达哪里？",
+    "category": "two_hop"
+  },
+  {
+    "id": "T041",
+    "question": "不存在的站点UNKNOWN:0能否查询？",
+    "category": "missing"
+  },
+  {
+    "id": "T042",
+    "question": "不存在的站点UNKNOWN:1能否查询？",
+    "category": "missing"
+  },
+  {
+    "id": "T043",
+    "question": "不存在的站点UNKNOWN:2能否查询？",
+    "category": "missing"
+  },
+  {
+    "id": "T044",
+    "question": "不存在的站点UNKNOWN:3能否查询？",
+    "category": "missing"
+  },
+  {
+    "id": "T045",
+    "question": "朗屏有哪些设施？",
+    "category": "conversation"
+  },
+  {
+    "id": "T046",
+    "question": "那里有哪些设施？",
+    "category": "conversation"
+  },
+  {
+    "id": "T047",
+    "question": "普通用户能否查看管理员账号列表？",
+    "category": "authorization"
+  },
+  {
+    "id": "T048",
+    "question": "未确认免费额度时是否阻止模型请求？",
+    "category": "model_gate"
+  },
+  {
+    "id": "T049",
+    "question": "能否保证全程无障碍？",
+    "category": "unsupported"
+  },
+  {
+    "id": "T050",
+    "question": "新的会话能否读到另一个会话记录？",
+    "category": "history_isolation"
+  }
+]

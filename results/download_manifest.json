@@ -1,0 +1,660 @@
+{
+  "official_dataset": "https://data.gov.hk/sc-data/dataset/mtr-data-routes-fares-barrier-free-facilities",
+  "files": [
+    {
+      "file": "DataDictionary.zip",
+      "url": "https://opendata.mtr.com.hk/doc/DataDictionary.zip",
+      "downloaded_utc": "2026-12-16T06:41:08.694506+00:00",
+      "bytes": 668588,
+      "sha256": "0bf65d9456b6a30f07c9147a408923c784c023692ec86baadcee562bf7f12772"
+    },
+    {
+      "file": "airport_express_fares.csv",
+      "url": "https://opendata.mtr.com.hk/data/airport_express_fares.csv",
+      "downloaded_utc": "2026-12-16T06:41:04.864763+00:00",
+      "bytes": 691,
+      "sha256": "9d797ac7f64655d64d1f3b58b853c65bb88d235ed9b6dde162b585da33f107f5",
+      "encoding": "utf-8-sig",
+      "columns": [
+        "ST_FROM",
+        "ST_FROM_ID",
+        "ST_TO",
+        "ST_TO_ID",
+        "OCT_ADT_FARE",
+        "OCT_CHD_FARE",
+        "SINGLE_ADT_FARE",
+        "SINGLE_CHD_FARE"
+      ],
+      "records": 14,
+      "row_widths": [
+        8
+      ],
+      "missing": {
+        "ST_FROM": 0,
+        "ST_FROM_ID": 0,
+        "ST_TO": 0,
+        "ST_TO_ID": 0,
+        "OCT_ADT_FARE": 0,
+        "OCT_CHD_FARE": 0,
+        "SINGLE_ADT_FARE": 0,
+        "SINGLE_CHD_FARE": 0
+      },
+      "exact_duplicate_rows": 0,
+      "preview": [
+        [
+          "HongKong",
+          "44",
+          "Airport",
+          "47",
+          "120",
+          "60",
+          "130",
+          "65"
+        ],
+        [
+          "HongKong",
+          "44",
+          "AsiaWorld-Expo",
+          "56",
+          "120",
+          "60",
+          "130",
+          "65"
+        ]
+      ]
+    },
+    {
+      "file": "barrier_free_facilities.csv",
+      "url": "https://opendata.mtr.com.hk/data/barrier_free_facilities.csv",
+      "downloaded_utc": "2026-12-16T06:41:06.660191+00:00",
+      "bytes": 93709,
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf",
+      "encoding": "utf-8-sig",
+      "columns": [
+        "Station_No",
+        "Key",
+        "Value",
+        "AJTextEn",
+        "AJTextZh",
+        "Exit_Coordinate_X_Y"
+      ],
+      "records": 3564,
+      "row_widths": [
+        6
+      ],
+      "missing": {
+        "Station_No": 0,
+        "Key": 0,
+        "Value": 0,
+        "AJTextEn": 3399,
+        "AJTextZh": 3399,
+        "Exit_Coordinate_X_Y": 3564
+      },
+      "exact_duplicate_rows": 0,
+      "preview": [
+        [
+          "117",
+          "AJ1",
+          "N",
+          "",
+          "",
+          ""
+        ],
+        [
+          "117",
+          "AJ2",
+          "Y",
+          "Exit B2",
+          "B2 出口",
+          ""
+        ]
+      ]
+    },
+    {
+      "file": "barrier_free_facility_category.csv",
+      "url": "https://opendata.mtr.com.hk/data/barrier_free_facility_category.csv",
+      "downloaded_utc": "2026-12-16T06:41:06.233562+00:00",
+      "bytes": 4604,
+      "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963",
+      "encoding": "utf-8-sig",
+      "columns": [
+        "Item_Code",
+        "Category_Id",
+        "Category_En",
+        "Category_Zh",
+        "Facility_En",
+        "Facility_Zh",
+        "Sorting_Order"
+      ],
+      "records": 36,
+      "row_widths": [
+        7
+      ],
+      "missing": {
+        "Item_Code": 0,
+        "Category_Id": 0,
+        "Category_En": 0,
+        "Category_Zh": 0,
+        "Facility_En": 0,
+        "Facility_Zh": 0,
+        "Sorting_Order": 0
+      },
+      "exact_duplicate_rows": 0,
+      "preview": [
+        [
+          "VJ1",
+          "VJ",
+          "Facilities for Visually Impaired",
+          "視覺受損人士設施",
+          "Tactile Guide Paths",
+          "失明人士引導徑",
+          "1"
+        ],
+        [
+          "VJ2",
+          "VJ",
+          "Facilities for Visually Impaired",
+          "視覺受損人士設施",
+          "Escalator Audible Warning Signals",
+          "扶手電梯發聲提示器",
+          "2"
+        ]
+      ]
+    },
+    {
+      "file": "intercity_passenger_services.csv",
+      "url": "https://opendata.mtr.com.hk/data/intercity_passenger_services.csv",
+      "downloaded_utc": "2026-12-16T06:41:05.755141+00:00",
+      "bytes": 6220,
+      "sha256": "38aed94e511a044cc109f11a179eab7e6fd48af1d049555b697852b6aeec394f",
+      "encoding": "utf-8-sig",
+      "columns": [
+        "From_ENG",
+        "From_CHI",
+        "To_ENG",
+        "To_CHI",
+        "Type_ENG",
+        "Type_CHI",
+        "Adult Fare",
+        "Child Fare",
+        "Validity"
+      ],
+      "records": 44,
+      "row_widths": [
+        9
+      ],
+      "missing": {
+        "From_ENG": 0,
+        "From_CHI": 0,
+        "To_ENG": 0,
+        "To_CHI": 0,
+        "Type_ENG": 0,
+        "Type_CHI": 0,
+        "Adult Fare": 0,
+        "Child Fare": 0,
+        "Validity": 0
+      },
+      "exact_duplicate_rows": 0,
+      "preview": [
+        [
+          "Hung Hom ",
+          "紅磡",
+          "Beijing West",
+          "北京西",
+          "Upper Hard Sleeper",
+          "硬卧上鋪",
+          "$574",
+          "$366",
+          "12-17 Feb, 24 Feb - 5 Mar, 15 Jul - 31 Aug 2015"
+        ],
+        [
+          "Hung Hom ",
+          "紅磡",
+          "Beijing West",
+          "北京西",
+          "Middle Hard Sleeper ",
+          "硬卧中鋪",
+          "$587",
+          "$380",
+          "12-17 Feb, 24 Feb - 5 Mar, 15 Jul - 31 Aug 2015"
+        ]
+      ]
+    },
+    {
+      "file": "light_rail_fares.csv",
+      "url": "https://opendata.mtr.com.hk/data/light_rail_fares.csv",
+      "downloaded_utc": "2026-12-16T06:41:05.496249+00:00",
+      "bytes": 266638,
+      "sha256": "f5d229966a8ecfe73eb701c554113de0247a709fd746ff995bd3d0068230c6a8",
+      "encoding": "utf-8-sig",
+      "columns": [
+        "from_station_id",
+        "to_station_id",
+        "fare_octo_adult",
+        "fare_octo_child",
+        "fare_octo_elderly",
+        "fare_octo_pwd",
+        "fare_octo_student",
+        "fare_octo_joyyou_sixty",
+        "fare_single_adult",
+        "fare_single_child",
+        "fare_single_elderly"
+      ],
+      "records": 4624,
+      "row_widths": [
+        11
+      ],
+      "missing": {
+        "from_station_id": 0,
+        "to_station_id": 0,
+        "fare_octo_adult": 0,
+        "fare_octo_child": 0,
+        "fare_octo_elderly": 0,
+        "fare_octo_pwd": 0,
+        "fare_octo_student": 0,
+        "fare_octo_joyyou_sixty": 0,
+        "fare_single_adult": 0,
+        "fare_single_child": 0,
+        "fare_single_elderly": 0
+      },
+      "exact_duplicate_rows": 0,
+      "preview": [
+        [
+          "1",
+          "1",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00"
+        ],
+        [
+          "1",
+          "10",
+          "5.10",
+          "2.20",
+          "2.00",
+          "2.00",
+          "2.20",
+          "2.00",
+          "5.50",
+          "3.00",
+          "3.00"
+        ]
+      ]
+    },
+    {
+      "file": "light_rail_routes_and_stops.csv",
+      "url": "https://opendata.mtr.com.hk/data/light_rail_routes_and_stops.csv",
+      "downloaded_utc": "2026-12-16T06:41:06.446960+00:00",
+      "bytes": 14204,
+      "sha256": "f2fec60de38b72f38d3478fcdeecea4e3332b300b73c23bf41b22d412a2c2066",
+      "encoding": "utf-8-sig",
+      "columns": [
+        "Line Code",
+        "Direction",
+        "Stop Code",
+        "Stop ID",
+        "Chinese Name",
+        "English Name",
+        "Sequence"
+      ],
+      "records": 382,
+      "row_widths": [
+        7
+      ],
+      "missing": {
+        "Line Code": 0,
+        "Direction": 0,
+        "Stop Code": 0,
+        "Stop ID": 0,
+        "Chinese Name": 0,
+        "English Name": 0,
+        "Sequence": 0
+      },
+      "exact_duplicate_rows": 0,
+      "preview": [
+        [
+          "505",
+          "1",
+          "SAS",
+          "920",
+          "三聖",
+          "Sam Shing",
+          "1"
+        ],
+        [
+          "505",
+          "1",
+          "SIL",
+          "265",
+          "兆麟",
+          "Siu Lun",
+          "2"
+        ]
+      ]
+    },
+    {
+      "file": "mtr_bus_fares.csv",
+      "url": "https://opendata.mtr.com.hk/data/mtr_bus_fares.csv",
+      "downloaded_utc": "2026-12-16T06:41:05.559471+00:00",
+      "bytes": 2128,
+      "sha256": "371f810971e10db3d539e877004384d3ee667f88aca47096ac4f01511c55d309",
+      "encoding": "utf-8-sig",
+      "columns": [
+        "ROUTE_ID",
+        "FARE_OCTO_ADULT",
+        "FARE_OCTO_CHILD",
+        "FARE_OCTO_ELDERLY",
+        "FARE_OCTO_JOYU",
+        "FARE_OCTO_PWD",
+        "FARE_OCTO_STUDENT",
+        "FARE_SINGLE_ADULT",
+        "FARE_SINGLE_CHILD",
+        "FARE_SINGLE_ELDERLY",
+        "FARE_SINGLE_JOYU",
+        "FARE_SINGLE_PWD",
+        "FARE_SINGLE_STUDENT",
+        "REFERENCE_ID"
+      ],
+      "records": 41,
+      "row_widths": [
+        14
+      ],
+      "missing": {
+        "ROUTE_ID": 0,
+        "FARE_OCTO_ADULT": 0,
+        "FARE_OCTO_CHILD": 0,
+        "FARE_OCTO_ELDERLY": 0,
+        "FARE_OCTO_JOYU": 0,
+        "FARE_OCTO_PWD": 0,
+        "FARE_OCTO_STUDENT": 0,
+        "FARE_SINGLE_ADULT": 0,
+        "FARE_SINGLE_CHILD": 0,
+        "FARE_SINGLE_ELDERLY": 0,
+        "FARE_SINGLE_JOYU": 0,
+        "FARE_SINGLE_PWD": 0,
+        "FARE_SINGLE_STUDENT": 0,
+        "REFERENCE_ID": 0
+      },
+      "exact_duplicate_rows": 0,
+      "preview": [
+        [
+          "K12",
+          "4.8",
+          "2.4",
+          "2",
+          "2",
+          "2",
+          "4.8",
+          "4.8",
+          "2.4",
+          "2.4",
+          "-",
+          "-",
+          "-",
+          "K12"
+        ],
+        [
+          "K14",
+          "4.8",
+          "2.4",
+          "2",
+          "2",
+          "2",
+          "4.8",
+          "4.8",
+          "2.4",
+          "2.4",
+          "-",
+          "-",
+          "-",
+          "K14"
+        ]
+      ]
+    },
+    {
+      "file": "mtr_bus_routes.csv",
+      "url": "https://opendata.mtr.com.hk/data/mtr_bus_routes.csv",
+      "downloaded_utc": "2026-12-16T06:41:06.553559+00:00",
+      "bytes": 3994,
+      "sha256": "4ec827f81e96a2a992b8671043410be0dba9b3d5d0a62832ebe829ddd0236508",
+      "encoding": "utf-8-sig",
+      "columns": [
+        "ROUTE_ID",
+        "ROUTE_NAME_CHI",
+        "ROUTE_NAME_ENG",
+        "IS_CIRCULAR",
+        "LINE_UP",
+        "LINE_DOWN",
+        "REFERENCE_ID"
+      ],
+      "records": 41,
+      "row_widths": [
+        7
+      ],
+      "missing": {
+        "ROUTE_ID": 0,
+        "ROUTE_NAME_CHI": 0,
+        "ROUTE_NAME_ENG": 0,
+        "IS_CIRCULAR": 0,
+        "LINE_UP": 0,
+        "LINE_DOWN": 26,
+        "REFERENCE_ID": 0
+      },
+      "exact_duplicate_rows": 0,
+      "preview": [
+        [
+          "506",
+          "屯門碼頭至兆麟",
+          "Tuen Mun Ferry Pier to Siu Lun",
+          "0",
+          "506_SL",
+          "506_TMFP",
+          "506"
+        ],
+        [
+          "506",
+          "富健花園至屯門站",
+          "Glorious Garden to Tuen Mun Station",
+          "0",
+          "506_GG_TMS",
+          "",
+          "506-1"
+        ]
+      ]
+    },
+    {
+      "file": "mtr_bus_stops.csv",
+      "url": "https://opendata.mtr.com.hk/data/mtr_bus_stops.csv",
+      "downloaded_utc": "2026-12-16T06:41:07.186835+00:00",
+      "bytes": 69924,
+      "sha256": "e30021b8e9816f646c10c812645667f476a27ebdea6ec4d796bc2a2c50a84a71",
+      "encoding": "utf-8-sig",
+      "columns": [
+        "ROUTE_ID",
+        "DIRECTION",
+        "STATION_SEQNO",
+        "STATION_ID",
+        "STATION_LATITUDE",
+        "STATION_LONGITUDE",
+        "STATION_NAME_CHI",
+        "STATION_NAME_ENG",
+        "REFERENCE_ID"
+      ],
+      "records": 855,
+      "row_widths": [
+        9
+      ],
+      "missing": {
+        "ROUTE_ID": 0,
+        "DIRECTION": 0,
+        "STATION_SEQNO": 0,
+        "STATION_ID": 0,
+        "STATION_LATITUDE": 0,
+        "STATION_LONGITUDE": 0,
+        "STATION_NAME_CHI": 0,
+        "STATION_NAME_ENG": 0,
+        "REFERENCE_ID": 0
+      },
+      "exact_duplicate_rows": 0,
+      "preview": [
+        [
+          "K12",
+          "O",
+          "1",
+          "K12-U010",
+          "22.444414",
+          "114.169471",
+          "大埔墟站",
+          "Tai Po Market Station",
+          "K12"
+        ],
+        [
+          "K12",
+          "O",
+          "2",
+          "K12-U020",
+          "22.450971",
+          "114.169957",
+          "大埔超級城",
+          "Tai Po Mega Mall",
+          "K12"
+        ]
+      ]
+    },
+    {
+      "file": "mtr_lines_and_stations.csv",
+      "url": "https://opendata.mtr.com.hk/data/mtr_lines_and_stations.csv",
+      "downloaded_utc": "2026-12-16T06:41:04.904775+00:00",
+      "bytes": 14161,
+      "sha256": "e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3",
+      "encoding": "utf-8-sig",
+      "columns": [
+        "Line Code",
+        "Direction",
+        "Station Code",
+        "Station ID",
+        "Chinese Name",
+        "English Name",
+        "Sequence"
+      ],
+      "records": 270,
+      "row_widths": [
+        7
+      ],
+      "missing": {
+        "Line Code": 0,
+        "Direction": 0,
+        "Station Code": 0,
+        "Station ID": 0,
+        "Chinese Name": 0,
+        "English Name": 0,
+        "Sequence": 0
+      },
+      "exact_duplicate_rows": 0,
+      "preview": [
+        [
+          "AEL",
+          "DT",
+          "AWE",
+          "56",
+          "博覽館",
+          "AsiaWorld-Expo",
+          "1.00"
+        ],
+        [
+          "AEL",
+          "DT",
+          "AIR",
+          "47",
+          "機場",
+          "Airport",
+          "2.00"
+        ]
+      ]
+    },
+    {
+      "file": "mtr_lines_fares.csv",
+      "url": "https://opendata.mtr.com.hk/data/mtr_lines_fares.csv",
+      "downloaded_utc": "2026-12-16T06:41:05.974554+00:00",
+      "bytes": 743938,
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075",
+      "encoding": "utf-8-sig",
+      "columns": [
+        "SRC_STATION_NAME",
+        "SRC_STATION_ID",
+        "DEST_STATION_NAME",
+        "DEST_STATION_ID",
+        "OCT_ADT_FARE",
+        "OCT_STD_FARE",
+        "OCT_JOYYOU_SIXTY_FARE",
+        "SINGLE_ADT_FARE",
+        "OCT_CON_CHILD_FARE",
+        "OCT_CON_ELDERLY_FARE",
+        "OCT_CON_PWD_FARE",
+        "SINGLE_CON_CHILD_FARE",
+        "SINGLE_CON_ELDERLY_FARE"
+      ],
+      "records": 9216,
+      "row_widths": [
+        13
+      ],
+      "missing": {
+        "SRC_STATION_NAME": 0,
+        "SRC_STATION_ID": 0,
+        "DEST_STATION_NAME": 0,
+        "DEST_STATION_ID": 0,
+        "OCT_ADT_FARE": 0,
+        "OCT_STD_FARE": 0,
+        "OCT_JOYYOU_SIXTY_FARE": 0,
+        "SINGLE_ADT_FARE": 0,
+        "OCT_CON_CHILD_FARE": 0,
+        "OCT_CON_ELDERLY_FARE": 0,
+        "OCT_CON_PWD_FARE": 0,
+        "SINGLE_CON_CHILD_FARE": 0,
+        "SINGLE_CON_ELDERLY_FARE": 0
+      },
+      "exact_duplicate_rows": 0,
+      "preview": [
+        [
+          "Central",
+          "1",
+          "Central",
+          "1",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00"
+        ],
+        [
+          "Central",
+          "1",
+          "Admiralty",
+          "2",
+          "4.90",
+          "3.20",
+          "2.00",
+          "5.00",
+          "3.20",
+          "2.00",
+          "2.00",
+          "3.50",
+          "3.50"
+        ]
+      ]
+    }
+  ],
+  "errors": [],
+  "total_csv_records": 19087,
+  "csv_files_downloaded": 11
+}

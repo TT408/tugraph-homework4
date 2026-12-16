@@ -1,0 +1,3349 @@
+{
+  "station_degree": {
+    "cypher": "MATCH (s:Station)-[:NEXT_TO]->(t:Station) WHERE s.active='true' AND t.active='true' RETURN s.id AS id,count(DISTINCT t.id) AS outgoing_neighbors ORDER BY outgoing_neighbors DESC LIMIT 20",
+    "parameters": {},
+    "rows": [
+      {
+        "id": "LR:100",
+        "outgoing_neighbors": 5
+      },
+      {
+        "id": "MTR:2",
+        "outgoing_neighbors": 5
+      },
+      {
+        "id": "MTR:53",
+        "outgoing_neighbors": 4
+      },
+      {
+        "id": "MTR:84",
+        "outgoing_neighbors": 4
+      },
+      {
+        "id": "LR:280",
+        "outgoing_neighbors": 4
+      },
+      {
+        "id": "MTR:20",
+        "outgoing_neighbors": 4
+      },
+      {
+        "id": "MTR:64",
+        "outgoing_neighbors": 4
+      },
+      {
+        "id": "MTR:8",
+        "outgoing_neighbors": 4
+      },
+      {
+        "id": "LR:425",
+        "outgoing_neighbors": 4
+      },
+      {
+        "id": "MTR:11",
+        "outgoing_neighbors": 4
+      },
+      {
+        "id": "MTR:67",
+        "outgoing_neighbors": 4
+      },
+      {
+        "id": "MTR:21",
+        "outgoing_neighbors": 4
+      },
+      {
+        "id": "LR:212",
+        "outgoing_neighbors": 3
+      },
+      {
+        "id": "LR:160",
+        "outgoing_neighbors": 3
+      },
+      {
+        "id": "LR:230",
+        "outgoing_neighbors": 3
+      },
+      {
+        "id": "LR:390",
+        "outgoing_neighbors": 3
+      },
+      {
+        "id": "LR:80",
+        "outgoing_neighbors": 3
+      },
+      {
+        "id": "LR:380",
+        "outgoing_neighbors": 3
+      },
+      {
+        "id": "MTR:5",
+        "outgoing_neighbors": 3
+      },
+      {
+        "id": "LR:445",
+        "outgoing_neighbors": 3
+      }
+    ]
+  },
+  "interchanges": {
+    "cypher": "MATCH (l:Line)-[:CONTAINS]->(s:Station) WHERE l.active='true' AND s.active='true' RETURN s.id AS id,s.name_zh AS station,count(DISTINCT l.id) AS line_count ORDER BY line_count DESC LIMIT 30",
+    "parameters": {},
+    "rows": [
+      {
+        "id": "LR:100",
+        "station": "兆康",
+        "line_count": 7
+      },
+      {
+        "id": "LR:1",
+        "station": "屯門碼頭",
+        "line_count": 6
+      },
+      {
+        "id": "LR:270",
+        "station": "安定",
+        "line_count": 5
+      },
+      {
+        "id": "LR:280",
+        "station": "市中心",
+        "line_count": 5
+      },
+      {
+        "id": "LR:550",
+        "station": "天逸",
+        "line_count": 4
+      },
+      {
+        "id": "LR:600",
+        "station": "元朗",
+        "line_count": 4
+      },
+      {
+        "id": "LR:360",
+        "station": "泥圍",
+        "line_count": 4
+      },
+      {
+        "id": "LR:570",
+        "station": "豐年路",
+        "line_count": 4
+      },
+      {
+        "id": "LR:140",
+        "station": "田景",
+        "line_count": 4
+      },
+      {
+        "id": "LR:170",
+        "station": "石排",
+        "line_count": 4
+      },
+      {
+        "id": "LR:350",
+        "station": "藍地",
+        "line_count": 4
+      },
+      {
+        "id": "LR:265",
+        "station": "兆麟",
+        "line_count": 4
+      },
+      {
+        "id": "LR:468",
+        "station": "頌富",
+        "line_count": 4
+      },
+      {
+        "id": "LR:590",
+        "station": "大棠路",
+        "line_count": 4
+      },
+      {
+        "id": "LR:580",
+        "station": "康樂路",
+        "line_count": 4
+      },
+      {
+        "id": "LR:400",
+        "station": "屏山",
+        "line_count": 4
+      },
+      {
+        "id": "LR:370",
+        "station": "鍾屋村",
+        "line_count": 4
+      },
+      {
+        "id": "LR:480",
+        "station": "天富",
+        "line_count": 4
+      },
+      {
+        "id": "LR:380",
+        "station": "洪水橋",
+        "line_count": 4
+      },
+      {
+        "id": "LR:390",
+        "station": "塘坊村",
+        "line_count": 4
+      },
+      {
+        "id": "MTR:2",
+        "station": "金鐘",
+        "line_count": 4
+      },
+      {
+        "id": "LR:160",
+        "station": "新圍",
+        "line_count": 4
+      },
+      {
+        "id": "LR:200",
+        "station": "鳴琴",
+        "line_count": 4
+      },
+      {
+        "id": "LR:150",
+        "station": "良景",
+        "line_count": 4
+      },
+      {
+        "id": "LR:560",
+        "station": "水邊圍",
+        "line_count": 4
+      },
+      {
+        "id": "LR:30",
+        "station": "龍門",
+        "line_count": 3
+      },
+      {
+        "id": "LR:260",
+        "station": "豐景園",
+        "line_count": 3
+      },
+      {
+        "id": "LR:455",
+        "station": "銀座",
+        "line_count": 3
+      },
+      {
+        "id": "LR:450",
+        "station": "天湖",
+        "line_count": 3
+      },
+      {
+        "id": "LR:10",
+        "station": "美樂",
+        "line_count": 3
+      }
+    ]
+  },
+  "line_connections": {
+    "cypher": "MATCH (a:Line)-[:CONTAINS]->(s:Station)<-[:CONTAINS]-(b:Line) WHERE a.id<>b.id AND a.active='true' AND b.active='true' AND s.active='true' RETURN DISTINCT a.id AS line_a,b.id AS line_b,s.id AS interchange LIMIT 1000",
+    "parameters": {},
+    "rows": [
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:507",
+        "interchange": "LR:265"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:614P",
+        "interchange": "LR:265"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:614",
+        "interchange": "LR:265"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:507",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:614P",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:614",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:751",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:507",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:614P",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:614",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:751",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:507",
+        "interchange": "LR:295"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:751",
+        "interchange": "LR:295"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615P",
+        "interchange": "LR:170"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:610",
+        "interchange": "LR:170"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615",
+        "interchange": "LR:170"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:507",
+        "interchange": "LR:160"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615P",
+        "interchange": "LR:160"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615",
+        "interchange": "LR:160"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:507",
+        "interchange": "LR:150"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615P",
+        "interchange": "LR:150"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615",
+        "interchange": "LR:150"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:507",
+        "interchange": "LR:140"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615P",
+        "interchange": "LR:140"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615",
+        "interchange": "LR:140"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615P",
+        "interchange": "LR:130"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615",
+        "interchange": "LR:130"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615P",
+        "interchange": "LR:120"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615",
+        "interchange": "LR:120"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615P",
+        "interchange": "LR:110"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:614P",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615P",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:610",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:614",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:751",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615P",
+        "interchange": "LR:200"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:610",
+        "interchange": "LR:200"
+      },
+      {
+        "line_a": "LR:505",
+        "line_b": "LR:615",
+        "interchange": "LR:200"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:505",
+        "interchange": "LR:265"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:614P",
+        "interchange": "LR:265"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:614",
+        "interchange": "LR:265"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:505",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:614P",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:614",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:751",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:505",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:614P",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:614",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:751",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:505",
+        "interchange": "LR:295"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:751",
+        "interchange": "LR:295"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:505",
+        "interchange": "LR:160"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:615P",
+        "interchange": "LR:160"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:615",
+        "interchange": "LR:160"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:505",
+        "interchange": "LR:150"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:615P",
+        "interchange": "LR:150"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:615",
+        "interchange": "LR:150"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:505",
+        "interchange": "LR:140"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:615P",
+        "interchange": "LR:140"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:615",
+        "interchange": "LR:140"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:614P",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:615P",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:610",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:614",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:615",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:614P",
+        "interchange": "LR:240"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:614",
+        "interchange": "LR:240"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:614P",
+        "interchange": "LR:250"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:614",
+        "interchange": "LR:250"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:614P",
+        "interchange": "LR:260"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:614",
+        "interchange": "LR:260"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:751",
+        "interchange": "LR:70"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:751",
+        "interchange": "LR:75"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:610",
+        "interchange": "LR:230"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:610",
+        "interchange": "LR:220"
+      },
+      {
+        "line_a": "LR:507",
+        "line_b": "LR:610",
+        "interchange": "LR:212"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:505",
+        "interchange": "LR:170"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615P",
+        "interchange": "LR:170"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:170"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:505",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614P",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615P",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:751",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:505",
+        "interchange": "LR:200"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615P",
+        "interchange": "LR:200"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:200"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:507",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614P",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615P",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:507",
+        "interchange": "LR:230"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:507",
+        "interchange": "LR:220"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:507",
+        "interchange": "LR:212"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615P",
+        "interchange": "LR:50"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:50"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615P",
+        "interchange": "LR:40"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:40"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615P",
+        "interchange": "LR:30"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:30"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615P",
+        "interchange": "LR:20"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:20"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615P",
+        "interchange": "LR:15"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:15"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615P",
+        "interchange": "LR:10"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:10"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:751",
+        "interchange": "LR:80"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:751",
+        "interchange": "LR:90"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614",
+        "interchange": "LR:350"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:350"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:751",
+        "interchange": "LR:350"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614",
+        "interchange": "LR:360"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:360"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:751",
+        "interchange": "LR:360"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614",
+        "interchange": "LR:370"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:370"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:751",
+        "interchange": "LR:370"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614",
+        "interchange": "LR:380"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:380"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:751",
+        "interchange": "LR:380"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614",
+        "interchange": "LR:390"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:390"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:761P",
+        "interchange": "LR:390"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614",
+        "interchange": "LR:400"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:400"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:761P",
+        "interchange": "LR:400"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614",
+        "interchange": "LR:560"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:560"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:761P",
+        "interchange": "LR:560"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614",
+        "interchange": "LR:570"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:570"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:761P",
+        "interchange": "LR:570"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614",
+        "interchange": "LR:580"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:580"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:761P",
+        "interchange": "LR:580"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614",
+        "interchange": "LR:590"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:590"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:761P",
+        "interchange": "LR:590"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:614",
+        "interchange": "LR:600"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:615",
+        "interchange": "LR:600"
+      },
+      {
+        "line_a": "LR:610",
+        "line_b": "LR:761P",
+        "interchange": "LR:600"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:505",
+        "interchange": "LR:265"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:507",
+        "interchange": "LR:265"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:614P",
+        "interchange": "LR:265"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:505",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:507",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:614P",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:751",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:505",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:507",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:614P",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:751",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:505",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:614P",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615P",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:610",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:751",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:507",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:614P",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615P",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:610",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:507",
+        "interchange": "LR:240"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:614P",
+        "interchange": "LR:240"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:507",
+        "interchange": "LR:250"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:614P",
+        "interchange": "LR:250"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:507",
+        "interchange": "LR:260"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:614P",
+        "interchange": "LR:260"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:614P",
+        "interchange": "LR:300"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:614P",
+        "interchange": "LR:310"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:614P",
+        "interchange": "LR:320"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:614P",
+        "interchange": "LR:330"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:614P",
+        "interchange": "LR:340"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:610",
+        "interchange": "LR:350"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615",
+        "interchange": "LR:350"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:751",
+        "interchange": "LR:350"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:610",
+        "interchange": "LR:360"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615",
+        "interchange": "LR:360"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:751",
+        "interchange": "LR:360"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:610",
+        "interchange": "LR:370"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615",
+        "interchange": "LR:370"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:751",
+        "interchange": "LR:370"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:610",
+        "interchange": "LR:380"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615",
+        "interchange": "LR:380"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:751",
+        "interchange": "LR:380"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:610",
+        "interchange": "LR:390"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615",
+        "interchange": "LR:390"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:761P",
+        "interchange": "LR:390"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:610",
+        "interchange": "LR:400"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615",
+        "interchange": "LR:400"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:761P",
+        "interchange": "LR:400"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:610",
+        "interchange": "LR:560"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615",
+        "interchange": "LR:560"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:761P",
+        "interchange": "LR:560"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:610",
+        "interchange": "LR:570"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615",
+        "interchange": "LR:570"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:761P",
+        "interchange": "LR:570"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:610",
+        "interchange": "LR:580"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615",
+        "interchange": "LR:580"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:761P",
+        "interchange": "LR:580"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:610",
+        "interchange": "LR:590"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615",
+        "interchange": "LR:590"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:761P",
+        "interchange": "LR:590"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:610",
+        "interchange": "LR:600"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:615",
+        "interchange": "LR:600"
+      },
+      {
+        "line_a": "LR:614",
+        "line_b": "LR:761P",
+        "interchange": "LR:600"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:505",
+        "interchange": "LR:265"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:507",
+        "interchange": "LR:265"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:614",
+        "interchange": "LR:265"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:505",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:507",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:614",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:751",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:505",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:507",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:614",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:751",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:505",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:615P",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:610",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:614",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:615",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:751",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:507",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:615P",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:610",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:614",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:615",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:507",
+        "interchange": "LR:240"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:614",
+        "interchange": "LR:240"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:507",
+        "interchange": "LR:250"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:614",
+        "interchange": "LR:250"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:507",
+        "interchange": "LR:260"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:614",
+        "interchange": "LR:260"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:614",
+        "interchange": "LR:300"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:614",
+        "interchange": "LR:310"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:614",
+        "interchange": "LR:320"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:614",
+        "interchange": "LR:330"
+      },
+      {
+        "line_a": "LR:614P",
+        "line_b": "LR:614",
+        "interchange": "LR:340"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:505",
+        "interchange": "LR:170"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:170"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:170"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:505",
+        "interchange": "LR:160"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:507",
+        "interchange": "LR:160"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:160"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:505",
+        "interchange": "LR:150"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:507",
+        "interchange": "LR:150"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:150"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:505",
+        "interchange": "LR:140"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:507",
+        "interchange": "LR:140"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:140"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:505",
+        "interchange": "LR:130"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:130"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:505",
+        "interchange": "LR:120"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:120"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:505",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614P",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:751",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:505",
+        "interchange": "LR:200"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:200"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:200"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:507",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614P",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:50"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:50"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:40"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:40"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:30"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:30"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:20"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:20"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:15"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:15"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:615P",
+        "interchange": "LR:10"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:10"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:350"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614",
+        "interchange": "LR:350"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:751",
+        "interchange": "LR:350"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:360"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614",
+        "interchange": "LR:360"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:751",
+        "interchange": "LR:360"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:370"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614",
+        "interchange": "LR:370"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:751",
+        "interchange": "LR:370"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:380"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614",
+        "interchange": "LR:380"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:751",
+        "interchange": "LR:380"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:390"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614",
+        "interchange": "LR:390"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:761P",
+        "interchange": "LR:390"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:400"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614",
+        "interchange": "LR:400"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:761P",
+        "interchange": "LR:400"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:560"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614",
+        "interchange": "LR:560"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:761P",
+        "interchange": "LR:560"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:570"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614",
+        "interchange": "LR:570"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:761P",
+        "interchange": "LR:570"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:580"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614",
+        "interchange": "LR:580"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:761P",
+        "interchange": "LR:580"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:590"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614",
+        "interchange": "LR:590"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:761P",
+        "interchange": "LR:590"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:610",
+        "interchange": "LR:600"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:614",
+        "interchange": "LR:600"
+      },
+      {
+        "line_a": "LR:615",
+        "line_b": "LR:761P",
+        "interchange": "LR:600"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:505",
+        "interchange": "LR:170"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:610",
+        "interchange": "LR:170"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:170"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:505",
+        "interchange": "LR:160"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:507",
+        "interchange": "LR:160"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:160"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:505",
+        "interchange": "LR:150"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:507",
+        "interchange": "LR:150"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:150"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:505",
+        "interchange": "LR:140"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:507",
+        "interchange": "LR:140"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:140"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:505",
+        "interchange": "LR:130"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:130"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:505",
+        "interchange": "LR:120"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:120"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:505",
+        "interchange": "LR:110"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:505",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:614P",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:610",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:614",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:751",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:505",
+        "interchange": "LR:200"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:610",
+        "interchange": "LR:200"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:200"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:507",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:614P",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:610",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:614",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:1"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:610",
+        "interchange": "LR:50"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:50"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:610",
+        "interchange": "LR:40"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:40"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:610",
+        "interchange": "LR:30"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:30"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:610",
+        "interchange": "LR:20"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:20"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:610",
+        "interchange": "LR:15"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:15"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:610",
+        "interchange": "LR:10"
+      },
+      {
+        "line_a": "LR:615P",
+        "line_b": "LR:615",
+        "interchange": "LR:10"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:430"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:751",
+        "interchange": "LR:430"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:435"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:751",
+        "interchange": "LR:435"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:450"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:751",
+        "interchange": "LR:450"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:455"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:751",
+        "interchange": "LR:455"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:500"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:751",
+        "interchange": "LR:500"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:510"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:520"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:530"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:540"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:550"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:751",
+        "interchange": "LR:550"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:761P",
+        "interchange": "LR:550"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:480"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:751",
+        "interchange": "LR:480"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:761P",
+        "interchange": "LR:480"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:468"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:751",
+        "interchange": "LR:468"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:761P",
+        "interchange": "LR:468"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:460"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:761P",
+        "interchange": "LR:460"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:448"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:761P",
+        "interchange": "LR:448"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:706",
+        "interchange": "LR:445"
+      },
+      {
+        "line_a": "LR:705",
+        "line_b": "LR:761P",
+        "interchange": "LR:445"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:430"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:751",
+        "interchange": "LR:430"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:435"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:751",
+        "interchange": "LR:435"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:450"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:751",
+        "interchange": "LR:450"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:455"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:751",
+        "interchange": "LR:455"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:500"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:751",
+        "interchange": "LR:500"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:510"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:520"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:530"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:540"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:550"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:751",
+        "interchange": "LR:550"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:761P",
+        "interchange": "LR:550"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:480"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:751",
+        "interchange": "LR:480"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:761P",
+        "interchange": "LR:480"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:468"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:751",
+        "interchange": "LR:468"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:761P",
+        "interchange": "LR:468"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:460"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:761P",
+        "interchange": "LR:460"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:448"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:761P",
+        "interchange": "LR:448"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:705",
+        "interchange": "LR:445"
+      },
+      {
+        "line_a": "LR:706",
+        "line_b": "LR:761P",
+        "interchange": "LR:445"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:505",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:507",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:614P",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:614",
+        "interchange": "LR:270"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:505",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:507",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:614P",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:614",
+        "interchange": "LR:280"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:505",
+        "interchange": "LR:295"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:507",
+        "interchange": "LR:295"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:505",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:614P",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:615P",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:610",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:614",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:615",
+        "interchange": "LR:100"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:507",
+        "interchange": "LR:70"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:507",
+        "interchange": "LR:75"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:610",
+        "interchange": "LR:80"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:610",
+        "interchange": "LR:90"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:610",
+        "interchange": "LR:350"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:614",
+        "interchange": "LR:350"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:615",
+        "interchange": "LR:350"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:610",
+        "interchange": "LR:360"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:614",
+        "interchange": "LR:360"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:615",
+        "interchange": "LR:360"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:610",
+        "interchange": "LR:370"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:614",
+        "interchange": "LR:370"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:615",
+        "interchange": "LR:370"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:610",
+        "interchange": "LR:380"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:614",
+        "interchange": "LR:380"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:615",
+        "interchange": "LR:380"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:705",
+        "interchange": "LR:430"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:706",
+        "interchange": "LR:430"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:705",
+        "interchange": "LR:435"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:706",
+        "interchange": "LR:435"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:705",
+        "interchange": "LR:450"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:706",
+        "interchange": "LR:450"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:705",
+        "interchange": "LR:455"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:706",
+        "interchange": "LR:455"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:705",
+        "interchange": "LR:500"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:706",
+        "interchange": "LR:500"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:705",
+        "interchange": "LR:550"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:706",
+        "interchange": "LR:550"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:761P",
+        "interchange": "LR:550"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:705",
+        "interchange": "LR:480"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:706",
+        "interchange": "LR:480"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:761P",
+        "interchange": "LR:480"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:705",
+        "interchange": "LR:468"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:706",
+        "interchange": "LR:468"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:761P",
+        "interchange": "LR:468"
+      },
+      {
+        "line_a": "LR:751",
+        "line_b": "LR:761P",
+        "interchange": "LR:425"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:610",
+        "interchange": "LR:390"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:614",
+        "interchange": "LR:390"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:615",
+        "interchange": "LR:390"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:610",
+        "interchange": "LR:400"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:614",
+        "interchange": "LR:400"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:615",
+        "interchange": "LR:400"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:610",
+        "interchange": "LR:560"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:614",
+        "interchange": "LR:560"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:615",
+        "interchange": "LR:560"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:610",
+        "interchange": "LR:570"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:614",
+        "interchange": "LR:570"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:615",
+        "interchange": "LR:570"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:610",
+        "interchange": "LR:580"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:614",
+        "interchange": "LR:580"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:615",
+        "interchange": "LR:580"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:610",
+        "interchange": "LR:590"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:614",
+        "interchange": "LR:590"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:615",
+        "interchange": "LR:590"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:610",
+        "interchange": "LR:600"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:614",
+        "interchange": "LR:600"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:615",
+        "interchange": "LR:600"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:705",
+        "interchange": "LR:550"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:706",
+        "interchange": "LR:550"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:751",
+        "interchange": "LR:550"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:705",
+        "interchange": "LR:480"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:706",
+        "interchange": "LR:480"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:751",
+        "interchange": "LR:480"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:705",
+        "interchange": "LR:468"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:706",
+        "interchange": "LR:468"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:751",
+        "interchange": "LR:468"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:705",
+        "interchange": "LR:460"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:706",
+        "interchange": "LR:460"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:705",
+        "interchange": "LR:448"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:706",
+        "interchange": "LR:448"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:705",
+        "interchange": "LR:445"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:706",
+        "interchange": "LR:445"
+      },
+      {
+        "line_a": "LR:761P",
+        "line_b": "LR:751",
+        "interchange": "LR:425"
+      },
+      {
+        "line_a": "MTR:DRL",
+        "line_b": "MTR:TCL",
+        "interchange": "MTR:54"
+      },
+      {
+        "line_a": "MTR:EAL",
+        "line_b": "MTR:TML",
+        "interchange": "MTR:67"
+      },
+      {
+        "line_a": "MTR:EAL",
+        "line_b": "MTR:KTL",
+        "interchange": "MTR:8"
+      },
+      {
+        "line_a": "MTR:EAL",
+        "line_b": "MTR:TML",
+        "interchange": "MTR:64"
+      },
+      {
+        "line_a": "MTR:EAL",
+        "line_b": "MTR:ISL",
+        "interchange": "MTR:2"
+      },
+      {
+        "line_a": "MTR:EAL",
+        "line_b": "MTR:TWL",
+        "interchange": "MTR:2"
+      },
+      {
+        "line_a": "MTR:EAL",
+        "line_b": "MTR:SIL",
+        "interchange": "MTR:2"
+      },
+      {
+        "line_a": "MTR:ISL",
+        "line_b": "MTR:EAL",
+        "interchange": "MTR:2"
+      },
+      {
+        "line_a": "MTR:ISL",
+        "line_b": "MTR:TWL",
+        "interchange": "MTR:2"
+      },
+      {
+        "line_a": "MTR:ISL",
+        "line_b": "MTR:SIL",
+        "interchange": "MTR:2"
+      },
+      {
+        "line_a": "MTR:ISL",
+        "line_b": "MTR:TKL",
+        "interchange": "MTR:32"
+      },
+      {
+        "line_a": "MTR:ISL",
+        "line_b": "MTR:TKL",
+        "interchange": "MTR:31"
+      },
+      {
+        "line_a": "MTR:ISL",
+        "line_b": "MTR:TWL",
+        "interchange": "MTR:1"
+      },
+      {
+        "line_a": "MTR:KTL",
+        "line_b": "MTR:EAL",
+        "interchange": "MTR:8"
+      },
+      {
+        "line_a": "MTR:KTL",
+        "line_b": "MTR:TKL",
+        "interchange": "MTR:49"
+      },
+      {
+        "line_a": "MTR:KTL",
+        "line_b": "MTR:TKL",
+        "interchange": "MTR:48"
+      },
+      {
+        "line_a": "MTR:KTL",
+        "line_b": "MTR:TML",
+        "interchange": "MTR:11"
+      },
+      {
+        "line_a": "MTR:KTL",
+        "line_b": "MTR:TWL",
+        "interchange": "MTR:16"
+      },
+      {
+        "line_a": "MTR:KTL",
+        "line_b": "MTR:TWL",
+        "interchange": "MTR:6"
+      },
+      {
+        "line_a": "MTR:KTL",
+        "line_b": "MTR:TWL",
+        "interchange": "MTR:5"
+      },
+      {
+        "line_a": "MTR:KTL",
+        "line_b": "MTR:TML",
+        "interchange": "MTR:84"
+      },
+      {
+        "line_a": "MTR:SIL",
+        "line_b": "MTR:EAL",
+        "interchange": "MTR:2"
+      },
+      {
+        "line_a": "MTR:SIL",
+        "line_b": "MTR:ISL",
+        "interchange": "MTR:2"
+      },
+      {
+        "line_a": "MTR:SIL",
+        "line_b": "MTR:TWL",
+        "interchange": "MTR:2"
+      },
+      {
+        "line_a": "MTR:TCL",
+        "line_b": "MTR:DRL",
+        "interchange": "MTR:54"
+      },
+      {
+        "line_a": "MTR:TCL",
+        "line_b": "MTR:TML",
+        "interchange": "MTR:53"
+      },
+      {
+        "line_a": "MTR:TCL",
+        "line_b": "MTR:TWL",
+        "interchange": "MTR:21"
+      },
+      {
+        "line_a": "MTR:TKL",
+        "line_b": "MTR:ISL",
+        "interchange": "MTR:32"
+      },
+      {
+        "line_a": "MTR:TKL",
+        "line_b": "MTR:ISL",
+        "interchange": "MTR:31"
+      },
+      {
+        "line_a": "MTR:TKL",
+        "line_b": "MTR:KTL",
+        "interchange": "MTR:49"
+      },
+      {
+        "line_a": "MTR:TKL",
+        "line_b": "MTR:KTL",
+        "interchange": "MTR:48"
+      },
+      {
+        "line_a": "MTR:TML",
+        "line_b": "MTR:EAL",
+        "interchange": "MTR:67"
+      },
+      {
+        "line_a": "MTR:TML",
+        "line_b": "MTR:EAL",
+        "interchange": "MTR:64"
+      },
+      {
+        "line_a": "MTR:TML",
+        "line_b": "MTR:KTL",
+        "interchange": "MTR:11"
+      },
+      {
+        "line_a": "MTR:TML",
+        "line_b": "MTR:KTL",
+        "interchange": "MTR:84"
+      },
+      {
+        "line_a": "MTR:TML",
+        "line_b": "MTR:TCL",
+        "interchange": "MTR:53"
+      },
+      {
+        "line_a": "MTR:TML",
+        "line_b": "MTR:TWL",
+        "interchange": "MTR:20"
+      },
+      {
+        "line_a": "MTR:TWL",
+        "line_b": "MTR:EAL",
+        "interchange": "MTR:2"
+      },
+      {
+        "line_a": "MTR:TWL",
+        "line_b": "MTR:ISL",
+        "interchange": "MTR:2"
+      },
+      {
+        "line_a": "MTR:TWL",
+        "line_b": "MTR:SIL",
+        "interchange": "MTR:2"
+      },
+      {
+        "line_a": "MTR:TWL",
+        "line_b": "MTR:ISL",
+        "interchange": "MTR:1"
+      },
+      {
+        "line_a": "MTR:TWL",
+        "line_b": "MTR:KTL",
+        "interchange": "MTR:16"
+      },
+      {
+        "line_a": "MTR:TWL",
+        "line_b": "MTR:KTL",
+        "interchange": "MTR:6"
+      },
+      {
+        "line_a": "MTR:TWL",
+        "line_b": "MTR:KTL",
+        "interchange": "MTR:5"
+      },
+      {
+        "line_a": "MTR:TWL",
+        "line_b": "MTR:TML",
+        "interchange": "MTR:20"
+      },
+      {
+        "line_a": "MTR:TWL",
+        "line_b": "MTR:TCL",
+        "interchange": "MTR:21"
+      }
+    ]
+  },
+  "three_hops": {
+    "cypher": "MATCH (s:Station)-[a:NEXT_TO]->(x:Station)-[b:NEXT_TO]->(y:Station)-[c:NEXT_TO]->(t:Station)\nWHERE s.id=$source AND s.active='true' AND x.active='true' AND y.active='true' AND t.active='true'\nRETURN DISTINCT x.id AS first_stop,y.id AS second_stop,t.id AS destination,\na.evidence AS evidence,b.evidence AS middle_evidence,c.evidence AS last_evidence LIMIT 100\n",
+    "parameters": {
+      "source": "MTR:44"
+    },
+    "rows": [
+      {
+        "first_stop": "MTR:45",
+        "second_stop": "MTR:46",
+        "destination": "MTR:47",
+        "evidence": "[{\"csv_record\": 6, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+        "middle_evidence": "[{\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+        "last_evidence": "[{\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 9, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+      },
+      {
+        "first_stop": "MTR:45",
+        "second_stop": "MTR:46",
+        "destination": "MTR:45",
+        "evidence": "[{\"csv_record\": 6, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+        "middle_evidence": "[{\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+        "last_evidence": "[{\"csv_record\": 3, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 4, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+      }
+    ]
+  },
+  "route_objective_examples": [
+    {
+      "source": "MTR:1",
+      "target": "MTR:10",
+      "min_stops": {
+        "status": "ok",
+        "objective": "stops",
+        "stations": [
+          "MTR:1",
+          "MTR:2",
+          "MTR:94",
+          "MTR:64",
+          "MTR:65",
+          "MTR:8",
+          "MTR:9",
+          "MTR:10"
+        ],
+        "lines": [
+          "MTR:ISL",
+          "MTR:EAL",
+          "MTR:EAL",
+          "MTR:EAL",
+          "MTR:EAL",
+          "MTR:KTL",
+          "MTR:KTL"
+        ],
+        "stops": 7,
+        "transfer_stations": [
+          "MTR:2",
+          "MTR:8"
+        ],
+        "transfers": 2,
+        "fare": null,
+        "travel_minutes": null,
+        "limitation": "Static topology only; fare requires a separate OD lookup. No journey time available."
+      },
+      "min_transfers": {
+        "status": "ok",
+        "objective": "transfers",
+        "stations": [
+          "MTR:1",
+          "MTR:2",
+          "MTR:3",
+          "MTR:4",
+          "MTR:5",
+          "MTR:6",
+          "MTR:16",
+          "MTR:7",
+          "MTR:8",
+          "MTR:9",
+          "MTR:10"
+        ],
+        "lines": [
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:KTL",
+          "MTR:KTL",
+          "MTR:KTL",
+          "MTR:KTL"
+        ],
+        "stops": 10,
+        "transfer_stations": [
+          "MTR:16"
+        ],
+        "transfers": 1,
+        "fare": null,
+        "travel_minutes": null,
+        "limitation": "Static topology only; fare requires a separate OD lookup. No journey time available."
+      }
+    },
+    {
+      "source": "MTR:1",
+      "target": "MTR:100",
+      "min_stops": {
+        "status": "ok",
+        "objective": "stops",
+        "stations": [
+          "MTR:1",
+          "MTR:2",
+          "MTR:94",
+          "MTR:64",
+          "MTR:65",
+          "MTR:8",
+          "MTR:67",
+          "MTR:96",
+          "MTR:97",
+          "MTR:98",
+          "MTR:99",
+          "MTR:100"
+        ],
+        "lines": [
+          "MTR:ISL",
+          "MTR:EAL",
+          "MTR:EAL",
+          "MTR:EAL",
+          "MTR:EAL",
+          "MTR:EAL",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML"
+        ],
+        "stops": 11,
+        "transfer_stations": [
+          "MTR:2",
+          "MTR:67"
+        ],
+        "transfers": 2,
+        "fare": null,
+        "travel_minutes": null,
+        "limitation": "Static topology only; fare requires a separate OD lookup. No journey time available."
+      },
+      "min_transfers": {
+        "status": "ok",
+        "objective": "transfers",
+        "stations": [
+          "MTR:1",
+          "MTR:2",
+          "MTR:3",
+          "MTR:4",
+          "MTR:5",
+          "MTR:6",
+          "MTR:16",
+          "MTR:17",
+          "MTR:18",
+          "MTR:19",
+          "MTR:20",
+          "MTR:53",
+          "MTR:111",
+          "MTR:80",
+          "MTR:64",
+          "MTR:84",
+          "MTR:93",
+          "MTR:92",
+          "MTR:91",
+          "MTR:11",
+          "MTR:90",
+          "MTR:67",
+          "MTR:96",
+          "MTR:97",
+          "MTR:98",
+          "MTR:99",
+          "MTR:100"
+        ],
+        "lines": [
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML"
+        ],
+        "stops": 26,
+        "transfer_stations": [
+          "MTR:20"
+        ],
+        "transfers": 1,
+        "fare": null,
+        "travel_minutes": null,
+        "limitation": "Static topology only; fare requires a separate OD lookup. No journey time available."
+      }
+    },
+    {
+      "source": "MTR:1",
+      "target": "MTR:101",
+      "min_stops": {
+        "status": "ok",
+        "objective": "stops",
+        "stations": [
+          "MTR:1",
+          "MTR:2",
+          "MTR:94",
+          "MTR:64",
+          "MTR:65",
+          "MTR:8",
+          "MTR:67",
+          "MTR:96",
+          "MTR:97",
+          "MTR:98",
+          "MTR:99",
+          "MTR:100",
+          "MTR:101"
+        ],
+        "lines": [
+          "MTR:ISL",
+          "MTR:EAL",
+          "MTR:EAL",
+          "MTR:EAL",
+          "MTR:EAL",
+          "MTR:EAL",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML"
+        ],
+        "stops": 12,
+        "transfer_stations": [
+          "MTR:2",
+          "MTR:67"
+        ],
+        "transfers": 2,
+        "fare": null,
+        "travel_minutes": null,
+        "limitation": "Static topology only; fare requires a separate OD lookup. No journey time available."
+      },
+      "min_transfers": {
+        "status": "ok",
+        "objective": "transfers",
+        "stations": [
+          "MTR:1",
+          "MTR:2",
+          "MTR:3",
+          "MTR:4",
+          "MTR:5",
+          "MTR:6",
+          "MTR:16",
+          "MTR:17",
+          "MTR:18",
+          "MTR:19",
+          "MTR:20",
+          "MTR:53",
+          "MTR:111",
+          "MTR:80",
+          "MTR:64",
+          "MTR:84",
+          "MTR:93",
+          "MTR:92",
+          "MTR:91",
+          "MTR:11",
+          "MTR:90",
+          "MTR:67",
+          "MTR:96",
+          "MTR:97",
+          "MTR:98",
+          "MTR:99",
+          "MTR:100",
+          "MTR:101"
+        ],
+        "lines": [
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TWL",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML",
+          "MTR:TML"
+        ],
+        "stops": 27,
+        "transfer_stations": [
+          "MTR:20"
+        ],
+        "transfers": 1,
+        "fare": null,
+        "travel_minutes": null,
+        "limitation": "Static topology only; fare requires a separate OD lookup. No journey time available."
+      }
+    }
+  ]
+}

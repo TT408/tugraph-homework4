@@ -1,0 +1,939 @@
+{
+  "status": {
+    "model_enabled": true,
+    "graph": "mtr_transport_homework4",
+    "database_counts": [
+      {
+        "vertices": 14649
+      }
+    ],
+    "limitations": [
+      "静态数据不反映列车运行及设施维修状态",
+      "未推断站外步行连接",
+      "没有可靠行程时间字段"
+    ]
+  },
+  "openapi_http": 200,
+  "duplicate": {
+    "detail": "Relationship already exists; review original evidence rather than creating a duplicate"
+  },
+  "constraint": {
+    "detail": "Relationship endpoint labels violate actual graph schema"
+  },
+  "model_multi_turn": [
+    {
+      "question": "朗屏配置了哪些无障碍设施？",
+      "response": {
+        "cypher": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+        "parameters": {
+          "station": "MTR:117"
+        },
+        "rows": [
+          {
+            "facility": "失明人士引導徑",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 29, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 1, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "扶手電梯發聲提示器",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 30, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 2, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "發聲器",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 32, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 4, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "點字板",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 33, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 5, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "色彩分明的扶手桿",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 34, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 6, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "蜂鳴聲",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 35, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 7, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "色彩鮮明的欄障",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 36, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 8, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "觸覺車站佈置圖",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 27, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 9, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "改裝障礙物",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 28, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 10, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "闊閘機",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 19, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 11, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "手攜式或活動摺板",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 20, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 12, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "多用途空間",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 21, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 13, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "無障礙洗手間 (已付車費區域)",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 23, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 15, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "感應環迴系統",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 11, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 19, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "乘客資訊顯示系統",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 12, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 20, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "動感行車路綫圖",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 14, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 22, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "港鐵車廂電視屏幕",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 17, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 25, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "諮詢卡",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 10, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 26, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "斜道",
+            "category": "出入口設施",
+            "location": "B2 出口",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 29, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "升降機 - 閘外區域",
+            "category": "出入口設施",
+            "location": "A 出口",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 3, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 30, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "升降機 - 已付車費區域",
+            "category": "出入口設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 8, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 35, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "S1",
+            "csv_record": 29,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S2",
+            "csv_record": 1,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S3",
+            "csv_record": 30,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S4",
+            "csv_record": 2,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S5",
+            "csv_record": 32,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S6",
+            "csv_record": 4,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S7",
+            "csv_record": 33,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S8",
+            "csv_record": 5,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S9",
+            "csv_record": 34,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S10",
+            "csv_record": 6,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S11",
+            "csv_record": 35,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S12",
+            "csv_record": 7,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S13",
+            "csv_record": 36,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S14",
+            "csv_record": 8,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S15",
+            "csv_record": 27,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S16",
+            "csv_record": 9,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S17",
+            "csv_record": 28,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S18",
+            "csv_record": 10,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S19",
+            "csv_record": 19,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S20",
+            "csv_record": 11,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S21",
+            "csv_record": 20,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S22",
+            "csv_record": 12,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S23",
+            "csv_record": 21,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S24",
+            "csv_record": 13,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S25",
+            "csv_record": 23,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S26",
+            "csv_record": 15,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S27",
+            "csv_record": 11,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S28",
+            "csv_record": 19,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S29",
+            "csv_record": 12,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S30",
+            "csv_record": 20,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S31",
+            "csv_record": 14,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S32",
+            "csv_record": 22,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S33",
+            "csv_record": 17,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S34",
+            "csv_record": 25,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S35",
+            "csv_record": 10,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S36",
+            "csv_record": 26,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S37",
+            "csv_record": 2,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S38",
+            "csv_record": 29,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S39",
+            "csv_record": 3,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S40",
+            "csv_record": 30,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S41",
+            "csv_record": 8,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S42",
+            "csv_record": 35,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          }
+        ],
+        "generation": "qwen",
+        "status": "ok",
+        "answer": "朗屏站配置的无障碍设施如下：\n\n**视觉受损人士设施：**\n*   失明人士引導徑 [S1]\n*   扶手電梯發聲提示器 [S3]\n*   發聲器 [S5]\n*   點字板 [S7]\n*   色彩分明的扶手桿 [S9]\n*   蜂鳴聲 [S11]\n*   色彩鮮明的欄障 [S13]\n*   觸覺車站佈置圖 [S15]\n*   改裝障礙物 [S17]\n\n**行動不便人士設施：**\n*   闊閘機 [S19]\n*   手攜式或活動摺板 [S21]\n*   多用途空間 [S23]\n*   無障礙洗手間 (已付車費區域) [S25]\n\n**聽覺受損人士設施：**\n*   感應環迴系統 [S27]\n*   乘客資訊顯示系統 [S29]\n*   動感行車路綫圖 [S31]\n*   港鐵車廂電視屏幕 [S33]\n*   諮詢卡 [S35]\n\n**出入口設施：**\n*   斜道 (B2 出口) [S37]\n*   升降機 - 閘外區域 (A 出口) [S39]\n*   升降機 - 已付車費區域 [S41]",
+        "model": "qwen3.8-flash",
+        "usage": {
+          "prompt_tokens": 8169,
+          "completion_tokens": 339,
+          "total_tokens": 8508,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "text_tokens": 8169
+          },
+          "completion_tokens_details": {
+            "text_tokens": 339
+          }
+        },
+        "cache_hit": true,
+        "validation": "Citation IDs checked; factual entailment still requires evaluation.",
+        "context": {
+          "station_ids": [
+            "MTR:117"
+          ]
+        }
+      }
+    },
+    {
+      "question": "那里有哪些设施？",
+      "response": {
+        "cypher": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+        "parameters": {
+          "station": "MTR:117"
+        },
+        "rows": [
+          {
+            "facility": "失明人士引導徑",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 29, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 1, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "扶手電梯發聲提示器",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 30, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 2, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "發聲器",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 32, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 4, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "點字板",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 33, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 5, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "色彩分明的扶手桿",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 34, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 6, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "蜂鳴聲",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 35, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 7, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "色彩鮮明的欄障",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 36, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 8, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "觸覺車站佈置圖",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 27, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 9, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "改裝障礙物",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 28, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 10, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "闊閘機",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 19, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 11, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "手攜式或活動摺板",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 20, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 12, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "多用途空間",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 21, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 13, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "無障礙洗手間 (已付車費區域)",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 23, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 15, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "感應環迴系統",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 11, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 19, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "乘客資訊顯示系統",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 12, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 20, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "動感行車路綫圖",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 14, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 22, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "港鐵車廂電視屏幕",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 17, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 25, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "諮詢卡",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 10, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 26, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "斜道",
+            "category": "出入口設施",
+            "location": "B2 出口",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 29, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "升降機 - 閘外區域",
+            "category": "出入口設施",
+            "location": "A 出口",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 3, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 30, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          },
+          {
+            "facility": "升降機 - 已付車費區域",
+            "category": "出入口設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 8, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 35, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]"
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "S1",
+            "csv_record": 29,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S2",
+            "csv_record": 1,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S3",
+            "csv_record": 30,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S4",
+            "csv_record": 2,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S5",
+            "csv_record": 32,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S6",
+            "csv_record": 4,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S7",
+            "csv_record": 33,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S8",
+            "csv_record": 5,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S9",
+            "csv_record": 34,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S10",
+            "csv_record": 6,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S11",
+            "csv_record": 35,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S12",
+            "csv_record": 7,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S13",
+            "csv_record": 36,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S14",
+            "csv_record": 8,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S15",
+            "csv_record": 27,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S16",
+            "csv_record": 9,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S17",
+            "csv_record": 28,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S18",
+            "csv_record": 10,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S19",
+            "csv_record": 19,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S20",
+            "csv_record": 11,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S21",
+            "csv_record": 20,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S22",
+            "csv_record": 12,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S23",
+            "csv_record": 21,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S24",
+            "csv_record": 13,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S25",
+            "csv_record": 23,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S26",
+            "csv_record": 15,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S27",
+            "csv_record": 11,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S28",
+            "csv_record": 19,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S29",
+            "csv_record": 12,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S30",
+            "csv_record": 20,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S31",
+            "csv_record": 14,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S32",
+            "csv_record": 22,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S33",
+            "csv_record": 17,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S34",
+            "csv_record": 25,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S35",
+            "csv_record": 10,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S36",
+            "csv_record": 26,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S37",
+            "csv_record": 2,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S38",
+            "csv_record": 29,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S39",
+            "csv_record": 3,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S40",
+            "csv_record": 30,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S41",
+            "csv_record": 8,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S42",
+            "csv_record": 35,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          }
+        ],
+        "generation": "qwen",
+        "status": "ok",
+        "answer": "根据提供的数据库记录，该处设有以下无障碍设施（均为静态提供）：\n\n**视觉受损人士设施：**\n*   失明人士引導徑 [S1]\n*   扶手電梯發聲提示器 [S3]\n*   發聲器 [S5]\n*   點字板 [S7]\n*   色彩分明的扶手桿 [S9]\n*   蜂鳴聲 [S11]\n*   色彩鮮明的欄障 [S13]\n*   觸覺車站佈置圖 [S15]\n*   改裝障礙物 [S17]\n\n**行動不便人士設施：**\n*   闊閘機 [S19]\n*   手攜式或活動摺板 [S21]\n*   多用途空間 [S23]\n*   無障礙洗手間 (已付車費區域) [S25]\n\n**聽覺受損人士設施：**\n*   感應環迴系統 [S27]\n*   乘客資訊顯示系統 [S29]\n*   動感行車路綫圖 [S31]\n*   港鐵車廂電視屏幕 [S33]\n*   諮詢卡 [S35]\n\n**出入口設施：**\n*   斜道 (B2 出口) [S37]\n*   升降機 - 閘外區域 (A 出口) [S39]\n*   升降機 - 已付車費區域 [S41]",
+        "model": "qwen3.8-flash",
+        "usage": {
+          "prompt_tokens": 8165,
+          "completion_tokens": 348,
+          "total_tokens": 8513,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "text_tokens": 8165
+          },
+          "completion_tokens_details": {
+            "text_tokens": 348
+          }
+        },
+        "cache_hit": false,
+        "validation": "Citation IDs checked; factual entailment still requires evaluation.",
+        "context": {
+          "station_ids": [
+            "MTR:117"
+          ]
+        }
+      }
+    }
+  ],
+  "home_http": 200,
+  "counts_unchanged": true
+}

@@ -1,0 +1,9 @@
+{
+  "total": 50,
+  "passed": 26,
+  "not_run": 0,
+  "mean_seconds": 2.9308260679978413,
+  "metric": "Automatic retrieval agreement plus generation/citation validity, not human-rated answer accuracy",
+  "model": "qwen3.8-flash",
+  "stop_on_error": false
+}

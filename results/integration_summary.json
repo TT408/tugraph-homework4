@@ -1,0 +1,7 @@
+{
+  "total": 50,
+  "passed": 50,
+  "model_calls": 0,
+  "scope": "Controlled query/rule integration checks against local processed records, not an LLM accuracy experiment",
+  "mean_seconds": 0.13716820999863558
+}

@@ -1,0 +1,342 @@
+{
+  "files": {
+    "airport_express_fares.csv": {
+      "records": 14,
+      "columns": [
+        "ST_FROM",
+        "ST_FROM_ID",
+        "ST_TO",
+        "ST_TO_ID",
+        "OCT_ADT_FARE",
+        "OCT_CHD_FARE",
+        "SINGLE_ADT_FARE",
+        "SINGLE_CHD_FARE"
+      ],
+      "empty_records_removed": 0,
+      "duplicates": 0,
+      "missing_or_unavailable": {
+        "ST_FROM": 0,
+        "ST_FROM_ID": 0,
+        "ST_TO": 0,
+        "ST_TO_ID": 0,
+        "OCT_ADT_FARE": 0,
+        "OCT_CHD_FARE": 0,
+        "SINGLE_ADT_FARE": 0,
+        "SINGLE_CHD_FARE": 0
+      },
+      "sha256": "9d797ac7f64655d64d1f3b58b853c65bb88d235ed9b6dde162b585da33f107f5"
+    },
+    "barrier_free_facilities.csv": {
+      "records": 3564,
+      "columns": [
+        "Station_No",
+        "Key",
+        "Value",
+        "AJTextEn",
+        "AJTextZh",
+        "Exit_Coordinate_X_Y"
+      ],
+      "empty_records_removed": 0,
+      "duplicates": 0,
+      "missing_or_unavailable": {
+        "Station_No": 0,
+        "Key": 0,
+        "Value": 0,
+        "AJTextEn": 3399,
+        "AJTextZh": 3399,
+        "Exit_Coordinate_X_Y": 3564
+      },
+      "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+    },
+    "barrier_free_facility_category.csv": {
+      "records": 36,
+      "columns": [
+        "Item_Code",
+        "Category_Id",
+        "Category_En",
+        "Category_Zh",
+        "Facility_En",
+        "Facility_Zh",
+        "Sorting_Order"
+      ],
+      "empty_records_removed": 0,
+      "duplicates": 0,
+      "missing_or_unavailable": {
+        "Item_Code": 0,
+        "Category_Id": 0,
+        "Category_En": 0,
+        "Category_Zh": 0,
+        "Facility_En": 0,
+        "Facility_Zh": 0,
+        "Sorting_Order": 0
+      },
+      "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+    },
+    "intercity_passenger_services.csv": {
+      "records": 44,
+      "columns": [
+        "From_ENG",
+        "From_CHI",
+        "To_ENG",
+        "To_CHI",
+        "Type_ENG",
+        "Type_CHI",
+        "Adult Fare",
+        "Child Fare",
+        "Validity"
+      ],
+      "empty_records_removed": 0,
+      "duplicates": 0,
+      "missing_or_unavailable": {
+        "From_ENG": 0,
+        "From_CHI": 0,
+        "To_ENG": 0,
+        "To_CHI": 0,
+        "Type_ENG": 0,
+        "Type_CHI": 0,
+        "Adult Fare": 0,
+        "Child Fare": 0,
+        "Validity": 0
+      },
+      "sha256": "38aed94e511a044cc109f11a179eab7e6fd48af1d049555b697852b6aeec394f"
+    },
+    "light_rail_fares.csv": {
+      "records": 4624,
+      "columns": [
+        "from_station_id",
+        "to_station_id",
+        "fare_octo_adult",
+        "fare_octo_child",
+        "fare_octo_elderly",
+        "fare_octo_pwd",
+        "fare_octo_student",
+        "fare_octo_joyyou_sixty",
+        "fare_single_adult",
+        "fare_single_child",
+        "fare_single_elderly"
+      ],
+      "empty_records_removed": 0,
+      "duplicates": 0,
+      "missing_or_unavailable": {
+        "from_station_id": 0,
+        "to_station_id": 0,
+        "fare_octo_adult": 0,
+        "fare_octo_child": 0,
+        "fare_octo_elderly": 0,
+        "fare_octo_pwd": 0,
+        "fare_octo_student": 0,
+        "fare_octo_joyyou_sixty": 0,
+        "fare_single_adult": 0,
+        "fare_single_child": 0,
+        "fare_single_elderly": 0
+      },
+      "sha256": "f5d229966a8ecfe73eb701c554113de0247a709fd746ff995bd3d0068230c6a8"
+    },
+    "light_rail_routes_and_stops.csv": {
+      "records": 382,
+      "columns": [
+        "Line Code",
+        "Direction",
+        "Stop Code",
+        "Stop ID",
+        "Chinese Name",
+        "English Name",
+        "Sequence"
+      ],
+      "empty_records_removed": 0,
+      "duplicates": 0,
+      "missing_or_unavailable": {
+        "Line Code": 0,
+        "Direction": 0,
+        "Stop Code": 0,
+        "Stop ID": 0,
+        "Chinese Name": 0,
+        "English Name": 0,
+        "Sequence": 0
+      },
+      "sha256": "f2fec60de38b72f38d3478fcdeecea4e3332b300b73c23bf41b22d412a2c2066"
+    },
+    "mtr_bus_fares.csv": {
+      "records": 41,
+      "columns": [
+        "ROUTE_ID",
+        "FARE_OCTO_ADULT",
+        "FARE_OCTO_CHILD",
+        "FARE_OCTO_ELDERLY",
+        "FARE_OCTO_JOYU",
+        "FARE_OCTO_PWD",
+        "FARE_OCTO_STUDENT",
+        "FARE_SINGLE_ADULT",
+        "FARE_SINGLE_CHILD",
+        "FARE_SINGLE_ELDERLY",
+        "FARE_SINGLE_JOYU",
+        "FARE_SINGLE_PWD",
+        "FARE_SINGLE_STUDENT",
+        "REFERENCE_ID"
+      ],
+      "empty_records_removed": 0,
+      "duplicates": 0,
+      "missing_or_unavailable": {
+        "ROUTE_ID": 0,
+        "FARE_OCTO_ADULT": 0,
+        "FARE_OCTO_CHILD": 0,
+        "FARE_OCTO_ELDERLY": 0,
+        "FARE_OCTO_JOYU": 0,
+        "FARE_OCTO_PWD": 0,
+        "FARE_OCTO_STUDENT": 0,
+        "FARE_SINGLE_ADULT": 0,
+        "FARE_SINGLE_CHILD": 0,
+        "FARE_SINGLE_ELDERLY": 0,
+        "FARE_SINGLE_JOYU": 41,
+        "FARE_SINGLE_PWD": 41,
+        "FARE_SINGLE_STUDENT": 41,
+        "REFERENCE_ID": 0
+      },
+      "sha256": "371f810971e10db3d539e877004384d3ee667f88aca47096ac4f01511c55d309"
+    },
+    "mtr_bus_routes.csv": {
+      "records": 41,
+      "columns": [
+        "ROUTE_ID",
+        "ROUTE_NAME_CHI",
+        "ROUTE_NAME_ENG",
+        "IS_CIRCULAR",
+        "LINE_UP",
+        "LINE_DOWN",
+        "REFERENCE_ID"
+      ],
+      "empty_records_removed": 0,
+      "duplicates": 0,
+      "missing_or_unavailable": {
+        "ROUTE_ID": 0,
+        "ROUTE_NAME_CHI": 0,
+        "ROUTE_NAME_ENG": 0,
+        "IS_CIRCULAR": 0,
+        "LINE_UP": 0,
+        "LINE_DOWN": 26,
+        "REFERENCE_ID": 0
+      },
+      "sha256": "4ec827f81e96a2a992b8671043410be0dba9b3d5d0a62832ebe829ddd0236508"
+    },
+    "mtr_bus_stops.csv": {
+      "records": 855,
+      "columns": [
+        "ROUTE_ID",
+        "DIRECTION",
+        "STATION_SEQNO",
+        "STATION_ID",
+        "STATION_LATITUDE",
+        "STATION_LONGITUDE",
+        "STATION_NAME_CHI",
+        "STATION_NAME_ENG",
+        "REFERENCE_ID"
+      ],
+      "empty_records_removed": 0,
+      "duplicates": 0,
+      "missing_or_unavailable": {
+        "ROUTE_ID": 0,
+        "DIRECTION": 0,
+        "STATION_SEQNO": 0,
+        "STATION_ID": 0,
+        "STATION_LATITUDE": 0,
+        "STATION_LONGITUDE": 0,
+        "STATION_NAME_CHI": 0,
+        "STATION_NAME_ENG": 0,
+        "REFERENCE_ID": 0
+      },
+      "sha256": "e30021b8e9816f646c10c812645667f476a27ebdea6ec4d796bc2a2c50a84a71"
+    },
+    "mtr_lines_and_stations.csv": {
+      "records": 273,
+      "columns": [
+        "Line Code",
+        "Direction",
+        "Station Code",
+        "Station ID",
+        "Chinese Name",
+        "English Name",
+        "Sequence"
+      ],
+      "empty_records_removed": 3,
+      "duplicates": 2,
+      "missing_or_unavailable": {
+        "Line Code": 3,
+        "Direction": 3,
+        "Station Code": 3,
+        "Station ID": 3,
+        "Chinese Name": 3,
+        "English Name": 3,
+        "Sequence": 3
+      },
+      "sha256": "e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3"
+    },
+    "mtr_lines_fares.csv": {
+      "records": 9216,
+      "columns": [
+        "SRC_STATION_NAME",
+        "SRC_STATION_ID",
+        "DEST_STATION_NAME",
+        "DEST_STATION_ID",
+        "OCT_ADT_FARE",
+        "OCT_STD_FARE",
+        "OCT_JOYYOU_SIXTY_FARE",
+        "SINGLE_ADT_FARE",
+        "OCT_CON_CHILD_FARE",
+        "OCT_CON_ELDERLY_FARE",
+        "OCT_CON_PWD_FARE",
+        "SINGLE_CON_CHILD_FARE",
+        "SINGLE_CON_ELDERLY_FARE"
+      ],
+      "empty_records_removed": 0,
+      "duplicates": 0,
+      "missing_or_unavailable": {
+        "SRC_STATION_NAME": 0,
+        "SRC_STATION_ID": 0,
+        "DEST_STATION_NAME": 0,
+        "DEST_STATION_ID": 0,
+        "OCT_ADT_FARE": 0,
+        "OCT_STD_FARE": 0,
+        "OCT_JOYYOU_SIXTY_FARE": 0,
+        "SINGLE_ADT_FARE": 0,
+        "OCT_CON_CHILD_FARE": 0,
+        "OCT_CON_ELDERLY_FARE": 0,
+        "OCT_CON_PWD_FARE": 0,
+        "SINGLE_CON_CHILD_FARE": 0,
+        "SINGLE_CON_ELDERLY_FARE": 0
+      },
+      "sha256": "1bb28b99c80a019da30123c2815b4f3079584ad353a149637159af946e06f075"
+    }
+  },
+  "nodes": {
+    "Station": 168,
+    "Line": 21,
+    "Fare": 13663,
+    "FacilityCategory": 4,
+    "Facility": 36,
+    "BusRoute": 41,
+    "BusStop": 675,
+    "BusFare": 41
+  },
+  "edges": {
+    "CONTAINS": 325,
+    "NEXT_TO": 603,
+    "HAS_FARE": 13663,
+    "TO_STATION": 13663,
+    "BELONGS_TO": 36,
+    "HAS_FACILITY": 2031,
+    "SERVES": 855,
+    "BUS_NEXT_TO": 799,
+    "HAS_BUS_FARE": 41
+  },
+  "quarantined": {
+    "consecutive_identical_rail_stop": 3,
+    "fare_id_unresolved": 191,
+    "missing_endpoint": 16
+  },
+  "notes": [
+    "Intercity records archived; not used for current routing.",
+    "No mapping inferred between incompatible station IDs.",
+    "Bus and rail have separate namespaces; walking transfers not inferred.",
+    "csv_record is the 1-based data-record index excluding the header."
+  ]
+}

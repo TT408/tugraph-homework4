@@ -1,0 +1,5 @@
+neo4j==4.4.13
+fastapi==0.162.5
+uvicorn==0.54.0
+httpx==0.29.0
+python-dotenv==1.2.4
