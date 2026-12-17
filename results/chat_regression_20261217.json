@@ -1,0 +1,2389 @@
+{
+  "executed_utc": "2026-12-17T06:39:09.278431+00:00",
+  "network_model_calls": 0,
+  "temporary_account": "disabled after checks",
+  "records": [
+    {
+      "id": "QAR001",
+      "http": 200,
+      "response": {
+        "cypher": "MATCH (s:Station)-[r:NEXT_TO]->(t:Station),(l:Line) WHERE l.id=r.line_id AND l.active='true' AND s.active='true' AND t.active='true' RETURN s.id AS source,t.id AS target,r.line_id AS line_id,r.evidence AS evidence LIMIT 5000",
+        "parameters": {
+          "source": "MTR:44",
+          "target": "MTR:47",
+          "objective": "stops"
+        },
+        "rows": [
+          {
+            "source": "MTR:44",
+            "target": "MTR:45",
+            "line_id": "MTR:AEL",
+            "evidence": "[{\"csv_record\": 6, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+          },
+          {
+            "source": "MTR:45",
+            "target": "MTR:46",
+            "line_id": "MTR:AEL",
+            "evidence": "[{\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+          },
+          {
+            "source": "MTR:46",
+            "target": "MTR:47",
+            "line_id": "MTR:AEL",
+            "evidence": "[{\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 9, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+          }
+        ],
+        "route": {
+          "status": "ok",
+          "objective": "stops",
+          "stations": [
+            "MTR:44",
+            "MTR:45",
+            "MTR:46",
+            "MTR:47"
+          ],
+          "lines": [
+            "MTR:AEL",
+            "MTR:AEL",
+            "MTR:AEL"
+          ],
+          "stops": 3,
+          "transfer_stations": [],
+          "transfers": 0,
+          "fare": null,
+          "travel_minutes": null,
+          "limitation": "Static topology only; fare requires a separate OD lookup. No journey time available.",
+          "source": "MTR:44",
+          "target": "MTR:47",
+          "rows": [
+            {
+              "source": "MTR:44",
+              "target": "MTR:45",
+              "line_id": "MTR:AEL",
+              "evidence": "[{\"csv_record\": 6, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+            },
+            {
+              "source": "MTR:45",
+              "target": "MTR:46",
+              "line_id": "MTR:AEL",
+              "evidence": "[{\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+            },
+            {
+              "source": "MTR:46",
+              "target": "MTR:47",
+              "line_id": "MTR:AEL",
+              "evidence": "[{\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 9, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+            }
+          ]
+        },
+        "route_options": [
+          {
+            "status": "ok",
+            "objective": "stops",
+            "stations": [
+              "MTR:44",
+              "MTR:45",
+              "MTR:46",
+              "MTR:47"
+            ],
+            "lines": [
+              "MTR:AEL",
+              "MTR:AEL",
+              "MTR:AEL"
+            ],
+            "stops": 3,
+            "transfer_stations": [],
+            "transfers": 0,
+            "fare": null,
+            "travel_minutes": null,
+            "limitation": "Static topology only; fare requires a separate OD lookup. No journey time available.",
+            "source": "MTR:44",
+            "target": "MTR:47",
+            "rows": [
+              {
+                "source": "MTR:44",
+                "target": "MTR:45",
+                "line_id": "MTR:AEL",
+                "evidence": "[{\"csv_record\": 6, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+              },
+              {
+                "source": "MTR:45",
+                "target": "MTR:46",
+                "line_id": "MTR:AEL",
+                "evidence": "[{\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+              },
+              {
+                "source": "MTR:46",
+                "target": "MTR:47",
+                "line_id": "MTR:AEL",
+                "evidence": "[{\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 9, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+              }
+            ]
+          }
+        ],
+        "resolution": "同系统同站代码的多个票务ID分别计算，只使用真实边；未增加任何跨ID连接。",
+        "answer": "按最少站间数规划：3个站间，0次换乘。\n香港（MTR:44） — 机场快线 → 九龍（MTR:45） — 机场快线 → 青衣（MTR:46） — 机场快线 → 機場（MTR:47）\n换乘站：无需换乘。\n仅依据静态拓扑，不提供实际耗时。完整OD票价需单独查询；未推断缺失步行连接。",
+        "generation": "baseline",
+        "status": "retrieval_only",
+        "context": {
+          "station_ids": [
+            "MTR:44",
+            "MTR:39",
+            "MTR:47"
+          ],
+          "station_groups": [
+            [
+              "MTR:44",
+              "MTR:39"
+            ],
+            [
+              "MTR:47"
+            ]
+          ]
+        },
+        "resolved_entities": [
+          {
+            "mention": "香港",
+            "ids": [
+              "MTR:44",
+              "MTR:39"
+            ]
+          },
+          {
+            "mention": "机场",
+            "ids": [
+              "MTR:47"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "QAR002",
+      "http": 200,
+      "response": {
+        "cypher": "MATCH (s:Station)-[r:NEXT_TO]->(t:Station),(l:Line) WHERE l.id=r.line_id AND l.active='true' AND s.active='true' AND t.active='true' RETURN s.id AS source,t.id AS target,r.line_id AS line_id,r.evidence AS evidence LIMIT 5000",
+        "parameters": {
+          "source": "MTR:44",
+          "target": "MTR:47",
+          "objective": "stops"
+        },
+        "rows": [
+          {
+            "source": "MTR:44",
+            "target": "MTR:45",
+            "line_id": "MTR:AEL",
+            "evidence": "[{\"csv_record\": 6, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+          },
+          {
+            "source": "MTR:45",
+            "target": "MTR:46",
+            "line_id": "MTR:AEL",
+            "evidence": "[{\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+          },
+          {
+            "source": "MTR:46",
+            "target": "MTR:47",
+            "line_id": "MTR:AEL",
+            "evidence": "[{\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 9, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+          }
+        ],
+        "route": {
+          "status": "ok",
+          "objective": "stops",
+          "stations": [
+            "MTR:44",
+            "MTR:45",
+            "MTR:46",
+            "MTR:47"
+          ],
+          "lines": [
+            "MTR:AEL",
+            "MTR:AEL",
+            "MTR:AEL"
+          ],
+          "stops": 3,
+          "transfer_stations": [],
+          "transfers": 0,
+          "fare": null,
+          "travel_minutes": null,
+          "limitation": "Static topology only; fare requires a separate OD lookup. No journey time available.",
+          "source": "MTR:44",
+          "target": "MTR:47",
+          "rows": [
+            {
+              "source": "MTR:44",
+              "target": "MTR:45",
+              "line_id": "MTR:AEL",
+              "evidence": "[{\"csv_record\": 6, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+            },
+            {
+              "source": "MTR:45",
+              "target": "MTR:46",
+              "line_id": "MTR:AEL",
+              "evidence": "[{\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+            },
+            {
+              "source": "MTR:46",
+              "target": "MTR:47",
+              "line_id": "MTR:AEL",
+              "evidence": "[{\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 9, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+            }
+          ]
+        },
+        "route_options": [
+          {
+            "status": "ok",
+            "objective": "stops",
+            "stations": [
+              "MTR:44",
+              "MTR:45",
+              "MTR:46",
+              "MTR:47"
+            ],
+            "lines": [
+              "MTR:AEL",
+              "MTR:AEL",
+              "MTR:AEL"
+            ],
+            "stops": 3,
+            "transfer_stations": [],
+            "transfers": 0,
+            "fare": null,
+            "travel_minutes": null,
+            "limitation": "Static topology only; fare requires a separate OD lookup. No journey time available.",
+            "source": "MTR:44",
+            "target": "MTR:47",
+            "rows": [
+              {
+                "source": "MTR:44",
+                "target": "MTR:45",
+                "line_id": "MTR:AEL",
+                "evidence": "[{\"csv_record\": 6, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+              },
+              {
+                "source": "MTR:45",
+                "target": "MTR:46",
+                "line_id": "MTR:AEL",
+                "evidence": "[{\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+              },
+              {
+                "source": "MTR:46",
+                "target": "MTR:47",
+                "line_id": "MTR:AEL",
+                "evidence": "[{\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 9, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+              }
+            ]
+          }
+        ],
+        "resolution": "同系统同站代码的多个票务ID分别计算，只使用真实边；未增加任何跨ID连接。",
+        "answer": "按最少站间数规划：3个站间，0次换乘。\n香港（MTR:44） — 机场快线 → 九龍（MTR:45） — 机场快线 → 青衣（MTR:46） — 机场快线 → 機場（MTR:47）\n换乘站：无需换乘。\n仅依据静态拓扑，不提供实际耗时。完整OD票价需单独查询；未推断缺失步行连接。",
+        "generation": "baseline",
+        "status": "retrieval_only",
+        "context": {
+          "station_ids": [
+            "MTR:44",
+            "MTR:39",
+            "MTR:47"
+          ],
+          "station_groups": [
+            [
+              "MTR:44",
+              "MTR:39"
+            ],
+            [
+              "MTR:47"
+            ]
+          ]
+        },
+        "resolved_entities": [
+          {
+            "mention": "香港",
+            "ids": [
+              "MTR:44",
+              "MTR:39"
+            ]
+          },
+          {
+            "mention": "機場",
+            "ids": [
+              "MTR:47"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "QAR003",
+      "http": 200,
+      "response": {
+        "cypher": "MATCH (s:Station)-[r:NEXT_TO]->(t:Station),(l:Line) WHERE l.id=r.line_id AND l.active='true' AND s.active='true' AND t.active='true' RETURN s.id AS source,t.id AS target,r.line_id AS line_id,r.evidence AS evidence LIMIT 5000",
+        "parameters": {
+          "source": "MTR:82",
+          "target": "MTR:47",
+          "objective": "stops"
+        },
+        "rows": [],
+        "route": {
+          "status": "cannot_answer",
+          "reason": "no_directed_rail_path"
+        },
+        "answer": "已识别起终点，但当前有向铁路图中没有找到连接路径。数据可能缺少站外步行或跨票务ID的换乘边；这不代表现实中无法到达。请在路径规划页面核对站点ID。",
+        "generation": "baseline",
+        "status": "cannot_answer",
+        "context": {
+          "station_ids": [
+            "MTR:82",
+            "MTR:47"
+          ],
+          "station_groups": [
+            [
+              "MTR:82"
+            ],
+            [
+              "MTR:47"
+            ]
+          ]
+        },
+        "resolved_entities": [
+          {
+            "mention": "香港大学",
+            "ids": [
+              "MTR:82"
+            ]
+          },
+          {
+            "mention": "机场",
+            "ids": [
+              "MTR:47"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "QAR004",
+      "http": 200,
+      "response": {
+        "cypher": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+        "parameters": {
+          "station": "MTR:44"
+        },
+        "executions": [
+          {
+            "cypher": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+            "parameters": {
+              "station": "MTR:44"
+            },
+            "row_count": 0
+          },
+          {
+            "cypher": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+            "parameters": {
+              "station": "MTR:39"
+            },
+            "row_count": 20
+          }
+        ],
+        "rows": [
+          {
+            "facility": "失明人士引導徑",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2009, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 1, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "扶手電梯發聲提示器",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2010, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 2, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "發聲器",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2012, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 4, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "點字板",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2013, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 5, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "色彩分明的扶手桿",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2014, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 6, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "蜂鳴聲",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2015, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 7, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "色彩鮮明的欄障",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2016, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 8, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "改裝障礙物",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2008, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 10, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "闊閘機",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1999, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 11, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "手攜式或活動摺板",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2000, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 12, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "多用途空間",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2001, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 13, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "無障礙洗手間 (閘外區域)",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2002, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 14, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "無障礙洗手間 (職員專用區域)",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2004, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 16, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "感應環迴系統",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1991, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 19, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "乘客資訊顯示系統",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1992, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 20, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "動感行車路綫圖",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1994, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 22, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "液晶顯示資趣台",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1996, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 24, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "諮詢卡",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1990, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 26, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "升降機 - 閘外區域",
+            "category": "出入口設施",
+            "location": "A 和 E、ITCI Drop Off 出口",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1983, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 30, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "升降機 - 已付車費區域",
+            "category": "出入口設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1988, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 35, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          }
+        ],
+        "answer": "查到以下设施配置记录：\n香港（MTR:39）：失明人士引導徑\n香港（MTR:39）：扶手電梯發聲提示器\n香港（MTR:39）：發聲器\n香港（MTR:39）：點字板\n香港（MTR:39）：色彩分明的扶手桿\n香港（MTR:39）：蜂鳴聲\n香港（MTR:39）：色彩鮮明的欄障\n香港（MTR:39）：改裝障礙物\n香港（MTR:39）：闊閘機\n香港（MTR:39）：手攜式或活動摺板\n香港（MTR:39）：多用途空間\n香港（MTR:39）：無障礙洗手間 (閘外區域)\n香港（MTR:39）：無障礙洗手間 (職員專用區域)\n香港（MTR:39）：感應環迴系統\n香港（MTR:39）：乘客資訊顯示系統\n香港（MTR:39）：動感行車路綫圖\n香港（MTR:39）：液晶顯示資趣台\n香港（MTR:39）：諮詢卡\n香港（MTR:39）：升降機 - 閘外區域；位置：A 和 E、ITCI Drop Off 出口\n香港（MTR:39）：升降機 - 已付車費區域\n设施配置不代表实时可用，也不能保证全程无障碍。",
+        "generation": "baseline",
+        "status": "retrieval_only",
+        "context": {
+          "station_ids": [
+            "MTR:44",
+            "MTR:39"
+          ],
+          "station_groups": [
+            [
+              "MTR:44",
+              "MTR:39"
+            ]
+          ]
+        },
+        "resolved_entities": [
+          {
+            "mention": "香港",
+            "ids": [
+              "MTR:44",
+              "MTR:39"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "QAR005",
+      "http": 200,
+      "response": {
+        "cypher": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+        "parameters": {
+          "station": "MTR:44"
+        },
+        "executions": [
+          {
+            "cypher": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+            "parameters": {
+              "station": "MTR:44"
+            },
+            "row_count": 0
+          }
+        ],
+        "rows": [],
+        "answer": "已识别查询对象，但当前图谱未返回匹配记录。不能据此推断票价为零或车站没有设施。可查看下方查询参数和来源覆盖范围。",
+        "generation": "baseline",
+        "status": "cannot_answer",
+        "context": {
+          "station_ids": [
+            "MTR:44"
+          ],
+          "station_groups": [
+            [
+              "MTR:44"
+            ]
+          ]
+        },
+        "resolved_entities": [
+          {
+            "mention": "MTR:44",
+            "ids": [
+              "MTR:44"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "QAR006",
+      "http": 200,
+      "response": {
+        "cypher": "MATCH (s:Station)-[r:NEXT_TO]->(t:Station),(l:Line) WHERE l.id=r.line_id AND l.active='true' AND s.active='true' AND t.active='true' RETURN s.id AS source,t.id AS target,r.line_id AS line_id,r.evidence AS evidence LIMIT 5000",
+        "parameters": {
+          "source": "MTR:1",
+          "target": "MTR:2",
+          "objective": "stops"
+        },
+        "rows": [
+          {
+            "source": "MTR:1",
+            "target": "MTR:2",
+            "line_id": "MTR:ISL",
+            "evidence": "[{\"csv_record\": 92, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 93, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+          }
+        ],
+        "route": {
+          "status": "ok",
+          "objective": "stops",
+          "stations": [
+            "MTR:1",
+            "MTR:2"
+          ],
+          "lines": [
+            "MTR:ISL"
+          ],
+          "stops": 1,
+          "transfer_stations": [],
+          "transfers": 0,
+          "fare": null,
+          "travel_minutes": null,
+          "limitation": "Static topology only; fare requires a separate OD lookup. No journey time available.",
+          "source": "MTR:1",
+          "target": "MTR:2",
+          "rows": [
+            {
+              "source": "MTR:1",
+              "target": "MTR:2",
+              "line_id": "MTR:ISL",
+              "evidence": "[{\"csv_record\": 92, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 93, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+            }
+          ]
+        },
+        "route_options": [
+          {
+            "status": "ok",
+            "objective": "stops",
+            "stations": [
+              "MTR:1",
+              "MTR:2"
+            ],
+            "lines": [
+              "MTR:ISL"
+            ],
+            "stops": 1,
+            "transfer_stations": [],
+            "transfers": 0,
+            "fare": null,
+            "travel_minutes": null,
+            "limitation": "Static topology only; fare requires a separate OD lookup. No journey time available.",
+            "source": "MTR:1",
+            "target": "MTR:2",
+            "rows": [
+              {
+                "source": "MTR:1",
+                "target": "MTR:2",
+                "line_id": "MTR:ISL",
+                "evidence": "[{\"csv_record\": 92, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 93, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+              }
+            ]
+          }
+        ],
+        "resolution": "同系统同站代码的多个票务ID分别计算，只使用真实边；未增加任何跨ID连接。",
+        "answer": "按最少站间数规划：1个站间，0次换乘。\n中環（MTR:1） — 港岛线 → 金鐘（MTR:2）\n换乘站：无需换乘。\n仅依据静态拓扑，不提供实际耗时。完整OD票价需单独查询；未推断缺失步行连接。",
+        "generation": "baseline",
+        "status": "retrieval_only",
+        "context": {
+          "station_ids": [
+            "MTR:1",
+            "MTR:2"
+          ],
+          "station_groups": [
+            [
+              "MTR:1"
+            ],
+            [
+              "MTR:2"
+            ]
+          ]
+        },
+        "resolved_entities": [
+          {
+            "mention": "中环",
+            "ids": [
+              "MTR:1"
+            ]
+          },
+          {
+            "mention": "金钟",
+            "ids": [
+              "MTR:2"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "QAR007",
+      "http": 200,
+      "response": {
+        "cypher": "MATCH (s:Station)-[:HAS_FARE]->(f:Fare)-[:TO_STATION]->(t:Station) WHERE s.id=$source AND t.id=$target AND s.active='true' AND t.active='true' AND f.active='true' RETURN f.id AS id,f.amounts AS amounts,f.source_table AS source_table,f.evidence AS evidence LIMIT 10",
+        "parameters": {
+          "source": "MTR:44",
+          "target": "MTR:47"
+        },
+        "executions": [
+          {
+            "cypher": "MATCH (s:Station)-[:HAS_FARE]->(f:Fare)-[:TO_STATION]->(t:Station) WHERE s.id=$source AND t.id=$target AND s.active='true' AND t.active='true' AND f.active='true' RETURN f.id AS id,f.amounts AS amounts,f.source_table AS source_table,f.evidence AS evidence LIMIT 10",
+            "parameters": {
+              "source": "MTR:44",
+              "target": "MTR:47"
+            },
+            "row_count": 1
+          },
+          {
+            "cypher": "MATCH (s:Station)-[:HAS_FARE]->(f:Fare)-[:TO_STATION]->(t:Station) WHERE s.id=$source AND t.id=$target AND s.active='true' AND t.active='true' AND f.active='true' RETURN f.id AS id,f.amounts AS amounts,f.source_table AS source_table,f.evidence AS evidence LIMIT 10",
+            "parameters": {
+              "source": "MTR:39",
+              "target": "MTR:47"
+            },
+            "row_count": 0
+          }
+        ],
+        "rows": [
+          {
+            "id": "airport_express_fares:44:47",
+            "amounts": "{\"OCT_ADT_FARE\": \"120\", \"OCT_CHD_FARE\": \"60\", \"SINGLE_ADT_FARE\": \"130\", \"SINGLE_CHD_FARE\": \"65\"}",
+            "source_table": "airport_express_fares.csv",
+            "evidence": "[{\"csv_record\": 1, \"file\": \"airport_express_fares.csv\", \"sha256\": \"9d797ac7f64655d64d1f3b58b853c65bb88d235ed9b6dde162b585da33f107f5\"}]",
+            "resolved_parameters": {
+              "source": "MTR:44",
+              "target": "MTR:47"
+            }
+          }
+        ],
+        "answer": "按官方OD记录分别列出，原始字段区分乘客及支付方式，不合并不同票务方案：\n香港（MTR:44） → 機場（MTR:47）\nOCT_ADT_FARE：120 港币；OCT_CHD_FARE：60 港币；SINGLE_ADT_FARE：130 港币；SINGLE_CHD_FARE：65 港币",
+        "generation": "baseline",
+        "status": "retrieval_only",
+        "context": {
+          "station_ids": [
+            "MTR:44",
+            "MTR:39",
+            "MTR:47"
+          ],
+          "station_groups": [
+            [
+              "MTR:44",
+              "MTR:39"
+            ],
+            [
+              "MTR:47"
+            ]
+          ]
+        },
+        "resolved_entities": [
+          {
+            "mention": "香港",
+            "ids": [
+              "MTR:44",
+              "MTR:39"
+            ]
+          },
+          {
+            "mention": "机场",
+            "ids": [
+              "MTR:47"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "QAR008",
+      "http": 200,
+      "response": {
+        "cypher": "MATCH (l:Line)-[:CONTAINS]->(s:Station) WHERE l.id=$line AND l.active='true' AND s.active='true' RETURN s.id AS id,s.name_zh AS name_zh,s.evidence AS evidence LIMIT 200",
+        "parameters": {
+          "line": "MTR:ISL"
+        },
+        "executions": [
+          {
+            "cypher": "MATCH (l:Line)-[:CONTAINS]->(s:Station) WHERE l.id=$line AND l.active='true' AND s.active='true' RETURN s.id AS id,s.name_zh AS name_zh,s.evidence AS evidence LIMIT 200",
+            "parameters": {
+              "line": "MTR:ISL"
+            },
+            "row_count": 17
+          }
+        ],
+        "rows": [
+          {
+            "id": "MTR:2",
+            "name_zh": "金鐘",
+            "evidence": "[{\"csv_record\": 28, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 42, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 43, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 57, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 82, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 93, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 243, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 246, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 261, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 270, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:37",
+            "name_zh": "柴灣",
+            "evidence": "[{\"csv_record\": 71, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 104, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:36",
+            "name_zh": "杏花邨",
+            "evidence": "[{\"csv_record\": 72, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 103, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:35",
+            "name_zh": "筲箕灣",
+            "evidence": "[{\"csv_record\": 73, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 102, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:34",
+            "name_zh": "西灣河",
+            "evidence": "[{\"csv_record\": 74, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 101, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:33",
+            "name_zh": "太古",
+            "evidence": "[{\"csv_record\": 75, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 100, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:32",
+            "name_zh": "鰂魚涌",
+            "evidence": "[{\"csv_record\": 76, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 99, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 214, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 223, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:31",
+            "name_zh": "北角",
+            "evidence": "[{\"csv_record\": 77, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 98, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 215, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 222, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:30",
+            "name_zh": "炮台山",
+            "evidence": "[{\"csv_record\": 78, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 97, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:29",
+            "name_zh": "天后",
+            "evidence": "[{\"csv_record\": 79, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 96, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:28",
+            "name_zh": "銅鑼灣",
+            "evidence": "[{\"csv_record\": 80, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 95, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:27",
+            "name_zh": "灣仔",
+            "evidence": "[{\"csv_record\": 81, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 94, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:1",
+            "name_zh": "中環",
+            "evidence": "[{\"csv_record\": 83, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 92, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 244, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 245, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:26",
+            "name_zh": "上環",
+            "evidence": "[{\"csv_record\": 84, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 91, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:81",
+            "name_zh": "西營盤",
+            "evidence": "[{\"csv_record\": 85, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 90, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:82",
+            "name_zh": "香港大學",
+            "evidence": "[{\"csv_record\": 86, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 89, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          },
+          {
+            "id": "MTR:83",
+            "name_zh": "堅尼地城",
+            "evidence": "[{\"csv_record\": 87, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 88, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]",
+            "resolved_parameters": {
+              "line": "MTR:ISL"
+            }
+          }
+        ],
+        "answer": "查到以下站点（列表未声明行车顺序）：\n金鐘（MTR:2） / \n柴灣（MTR:37） / \n杏花邨（MTR:36） / \n筲箕灣（MTR:35） / \n西灣河（MTR:34） / \n太古（MTR:33） / \n鰂魚涌（MTR:32） / \n北角（MTR:31） / \n炮台山（MTR:30） / \n天后（MTR:29） / \n銅鑼灣（MTR:28） / \n灣仔（MTR:27） / \n中環（MTR:1） / \n上環（MTR:26） / \n西營盤（MTR:81） / \n香港大學（MTR:82） / \n堅尼地城（MTR:83） / ",
+        "generation": "baseline",
+        "status": "retrieval_only",
+        "context": {
+          "station_ids": [],
+          "station_groups": []
+        },
+        "resolved_entities": []
+      }
+    },
+    {
+      "id": "QAR009",
+      "http": 200,
+      "response": {
+        "status": "needs_clarification",
+        "answer": "站名对应不同交通系统或站点代码，请明确站点ID：屯門 / MTR:120；屯門 / LR:295",
+        "candidates": [
+          {
+            "id": "MTR:120",
+            "name_zh": "屯門",
+            "name_en": "Tuen Mun",
+            "code": "TUM",
+            "system": "MTR"
+          },
+          {
+            "id": "LR:295",
+            "name_zh": "屯門",
+            "name_en": "Tuen Mun",
+            "code": "TML",
+            "system": "LR"
+          }
+        ],
+        "context": {
+          "station_ids": [
+            "MTR:120",
+            "LR:295"
+          ],
+          "station_groups": [
+            [
+              "MTR:120",
+              "LR:295"
+            ]
+          ]
+        },
+        "resolved_entities": [
+          {
+            "mention": "屯门",
+            "ids": [
+              "MTR:120",
+              "LR:295"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "QAR010",
+      "http": 200,
+      "response": {
+        "status": "cannot_answer",
+        "answer": "当前数据不包含可靠行程时间、实时状态或全程无障碍保证，不能据此作答。",
+        "context": {
+          "station_ids": [],
+          "station_groups": []
+        },
+        "resolved_entities": []
+      }
+    },
+    {
+      "id": "QAR011",
+      "http": 200,
+      "response": {
+        "status": "needs_clarification",
+        "answer": "请明确起点和终点，例如“从香港站到机场怎么走？”。若站名未识别，可使用站点列表中的名称或完整ID。",
+        "context": {
+          "station_ids": [
+            "MTR:44",
+            "MTR:39"
+          ],
+          "station_groups": [
+            [
+              "MTR:44",
+              "MTR:39"
+            ]
+          ]
+        },
+        "resolved_entities": [
+          {
+            "mention": "香港",
+            "ids": [
+              "MTR:44",
+              "MTR:39"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "QAR012",
+      "http": 200,
+      "response": {
+        "cypher": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+        "parameters": {
+          "station": "MTR:44"
+        },
+        "executions": [
+          {
+            "cypher": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+            "parameters": {
+              "station": "MTR:44"
+            },
+            "row_count": 0
+          },
+          {
+            "cypher": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+            "parameters": {
+              "station": "MTR:39"
+            },
+            "row_count": 20
+          }
+        ],
+        "rows": [
+          {
+            "facility": "失明人士引導徑",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2009, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 1, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "扶手電梯發聲提示器",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2010, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 2, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "發聲器",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2012, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 4, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "點字板",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2013, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 5, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "色彩分明的扶手桿",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2014, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 6, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "蜂鳴聲",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2015, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 7, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "色彩鮮明的欄障",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2016, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 8, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "改裝障礙物",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2008, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 10, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "闊閘機",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1999, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 11, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "手攜式或活動摺板",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2000, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 12, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "多用途空間",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2001, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 13, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "無障礙洗手間 (閘外區域)",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2002, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 14, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "無障礙洗手間 (職員專用區域)",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2004, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 16, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "感應環迴系統",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1991, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 19, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "乘客資訊顯示系統",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1992, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 20, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "動感行車路綫圖",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1994, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 22, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "液晶顯示資趣台",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1996, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 24, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "諮詢卡",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1990, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 26, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "升降機 - 閘外區域",
+            "category": "出入口設施",
+            "location": "A 和 E、ITCI Drop Off 出口",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1983, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 30, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          },
+          {
+            "facility": "升降機 - 已付車費區域",
+            "category": "出入口設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 1988, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 35, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:39"
+            }
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "S1",
+            "csv_record": 2009,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S2",
+            "csv_record": 1,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S3",
+            "csv_record": 2010,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S4",
+            "csv_record": 2,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S5",
+            "csv_record": 2012,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S6",
+            "csv_record": 4,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S7",
+            "csv_record": 2013,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S8",
+            "csv_record": 5,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S9",
+            "csv_record": 2014,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S10",
+            "csv_record": 6,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S11",
+            "csv_record": 2015,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S12",
+            "csv_record": 7,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S13",
+            "csv_record": 2016,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S14",
+            "csv_record": 8,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S15",
+            "csv_record": 2008,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S16",
+            "csv_record": 10,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S17",
+            "csv_record": 1999,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S18",
+            "csv_record": 11,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S19",
+            "csv_record": 2000,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S20",
+            "csv_record": 12,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S21",
+            "csv_record": 2001,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S22",
+            "csv_record": 13,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S23",
+            "csv_record": 2002,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S24",
+            "csv_record": 14,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S25",
+            "csv_record": 2004,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S26",
+            "csv_record": 16,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S27",
+            "csv_record": 1991,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S28",
+            "csv_record": 19,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S29",
+            "csv_record": 1992,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S30",
+            "csv_record": 20,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S31",
+            "csv_record": 1994,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S32",
+            "csv_record": 22,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S33",
+            "csv_record": 1996,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S34",
+            "csv_record": 24,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S35",
+            "csv_record": 1990,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S36",
+            "csv_record": 26,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S37",
+            "csv_record": 1983,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S38",
+            "csv_record": 30,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          },
+          {
+            "source_id": "S39",
+            "csv_record": 1988,
+            "file": "barrier_free_facilities.csv",
+            "sha256": "f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf"
+          },
+          {
+            "source_id": "S40",
+            "csv_record": 35,
+            "file": "barrier_free_facility_category.csv",
+            "sha256": "84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963"
+          }
+        ],
+        "generation": "deterministic_fallback",
+        "status": "retrieval_only",
+        "answer": "查到以下设施配置记录：\n香港（MTR:39）：失明人士引導徑\n香港（MTR:39）：扶手電梯發聲提示器\n香港（MTR:39）：發聲器\n香港（MTR:39）：點字板\n香港（MTR:39）：色彩分明的扶手桿\n香港（MTR:39）：蜂鳴聲\n香港（MTR:39）：色彩鮮明的欄障\n香港（MTR:39）：改裝障礙物\n香港（MTR:39）：闊閘機\n香港（MTR:39）：手攜式或活動摺板\n香港（MTR:39）：多用途空間\n香港（MTR:39）：無障礙洗手間 (閘外區域)\n香港（MTR:39）：無障礙洗手間 (職員專用區域)\n香港（MTR:39）：感應環迴系統\n香港（MTR:39）：乘客資訊顯示系統\n香港（MTR:39）：動感行車路綫圖\n香港（MTR:39）：液晶顯示資趣台\n香港（MTR:39）：諮詢卡\n香港（MTR:39）：升降機 - 閘外區域；位置：A 和 E、ITCI Drop Off 出口\n香港（MTR:39）：升降機 - 已付車費區域\n设施配置不代表实时可用，也不能保证全程无障碍。\n\n模型未生成可用答案，以上为规则整理的数据库检索结果。",
+        "context": {
+          "station_ids": [
+            "MTR:44",
+            "MTR:39"
+          ],
+          "station_groups": [
+            [
+              "MTR:44",
+              "MTR:39"
+            ]
+          ]
+        },
+        "resolved_entities": [
+          {
+            "mention": "香港",
+            "ids": [
+              "MTR:44",
+              "MTR:39"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow_one",
+      "question": "朗屏有哪些设施？",
+      "http": 200,
+      "response": {
+        "cypher": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+        "parameters": {
+          "station": "MTR:117"
+        },
+        "executions": [
+          {
+            "cypher": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+            "parameters": {
+              "station": "MTR:117"
+            },
+            "row_count": 21
+          }
+        ],
+        "rows": [
+          {
+            "facility": "失明人士引導徑",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 29, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 1, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "扶手電梯發聲提示器",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 30, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 2, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "發聲器",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 32, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 4, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "點字板",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 33, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 5, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "色彩分明的扶手桿",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 34, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 6, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "蜂鳴聲",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 35, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 7, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "色彩鮮明的欄障",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 36, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 8, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "觸覺車站佈置圖",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 27, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 9, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "改裝障礙物",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 28, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 10, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "闊閘機",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 19, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 11, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "手攜式或活動摺板",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 20, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 12, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "多用途空間",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 21, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 13, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "無障礙洗手間 (已付車費區域)",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 23, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 15, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "感應環迴系統",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 11, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 19, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "乘客資訊顯示系統",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 12, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 20, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "動感行車路綫圖",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 14, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 22, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "港鐵車廂電視屏幕",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 17, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 25, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "諮詢卡",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 10, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 26, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "斜道",
+            "category": "出入口設施",
+            "location": "B2 出口",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 29, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "升降機 - 閘外區域",
+            "category": "出入口設施",
+            "location": "A 出口",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 3, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 30, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "升降機 - 已付車費區域",
+            "category": "出入口設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 8, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 35, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          }
+        ],
+        "answer": "查到以下设施配置记录：\n朗屏（MTR:117）：失明人士引導徑\n朗屏（MTR:117）：扶手電梯發聲提示器\n朗屏（MTR:117）：發聲器\n朗屏（MTR:117）：點字板\n朗屏（MTR:117）：色彩分明的扶手桿\n朗屏（MTR:117）：蜂鳴聲\n朗屏（MTR:117）：色彩鮮明的欄障\n朗屏（MTR:117）：觸覺車站佈置圖\n朗屏（MTR:117）：改裝障礙物\n朗屏（MTR:117）：闊閘機\n朗屏（MTR:117）：手攜式或活動摺板\n朗屏（MTR:117）：多用途空間\n朗屏（MTR:117）：無障礙洗手間 (已付車費區域)\n朗屏（MTR:117）：感應環迴系統\n朗屏（MTR:117）：乘客資訊顯示系統\n朗屏（MTR:117）：動感行車路綫圖\n朗屏（MTR:117）：港鐵車廂電視屏幕\n朗屏（MTR:117）：諮詢卡\n朗屏（MTR:117）：斜道；位置：B2 出口\n朗屏（MTR:117）：升降機 - 閘外區域；位置：A 出口\n朗屏（MTR:117）：升降機 - 已付車費區域\n设施配置不代表实时可用，也不能保证全程无障碍。",
+        "generation": "baseline",
+        "status": "retrieval_only",
+        "context": {
+          "station_ids": [
+            "MTR:117"
+          ],
+          "station_groups": [
+            [
+              "MTR:117"
+            ]
+          ]
+        },
+        "resolved_entities": [
+          {
+            "mention": "朗屏",
+            "ids": [
+              "MTR:117"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow_one",
+      "question": "那里有什么设施？",
+      "http": 200,
+      "response": {
+        "cypher": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+        "parameters": {
+          "station": "MTR:117"
+        },
+        "executions": [
+          {
+            "cypher": "MATCH (s:Station)-[r:HAS_FACILITY]->(f:Facility)-[:BELONGS_TO]->(c:FacilityCategory) WHERE s.id=$station AND s.active='true' AND f.active='true' AND c.active='true' RETURN f.name_zh AS facility,c.name_zh AS category,r.location_zh AS location,r.availability AS availability,r.evidence AS evidence,f.evidence AS entity_evidence LIMIT 100",
+            "parameters": {
+              "station": "MTR:117"
+            },
+            "row_count": 21
+          }
+        ],
+        "rows": [
+          {
+            "facility": "失明人士引導徑",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 29, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 1, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "扶手電梯發聲提示器",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 30, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 2, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "發聲器",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 32, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 4, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "點字板",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 33, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 5, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "色彩分明的扶手桿",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 34, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 6, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "蜂鳴聲",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 35, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 7, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "色彩鮮明的欄障",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 36, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 8, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "觸覺車站佈置圖",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 27, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 9, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "改裝障礙物",
+            "category": "視覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 28, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 10, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "闊閘機",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 19, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 11, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "手攜式或活動摺板",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 20, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 12, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "多用途空間",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 21, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 13, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "無障礙洗手間 (已付車費區域)",
+            "category": "行動不便人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 23, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 15, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "感應環迴系統",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 11, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 19, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "乘客資訊顯示系統",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 12, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 20, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "動感行車路綫圖",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 14, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 22, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "港鐵車廂電視屏幕",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 17, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 25, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "諮詢卡",
+            "category": "聽覺受損人士設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 10, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 26, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "斜道",
+            "category": "出入口設施",
+            "location": "B2 出口",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 2, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 29, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "升降機 - 閘外區域",
+            "category": "出入口設施",
+            "location": "A 出口",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 3, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 30, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          },
+          {
+            "facility": "升降機 - 已付車費區域",
+            "category": "出入口設施",
+            "location": "",
+            "availability": "static_provision_only",
+            "evidence": "[{\"csv_record\": 8, \"file\": \"barrier_free_facilities.csv\", \"sha256\": \"f220d56aab3fc129aec4d6ca5ebb57b6e1db70491eb23d1e5d2cc041b8c66daf\"}]",
+            "entity_evidence": "[{\"csv_record\": 35, \"file\": \"barrier_free_facility_category.csv\", \"sha256\": \"84ba231566dab0a7ae3f87f9a702f234040fb8b1aea95faf6fe135ab5973f963\"}]",
+            "resolved_parameters": {
+              "station": "MTR:117"
+            }
+          }
+        ],
+        "answer": "查到以下设施配置记录：\n朗屏（MTR:117）：失明人士引導徑\n朗屏（MTR:117）：扶手電梯發聲提示器\n朗屏（MTR:117）：發聲器\n朗屏（MTR:117）：點字板\n朗屏（MTR:117）：色彩分明的扶手桿\n朗屏（MTR:117）：蜂鳴聲\n朗屏（MTR:117）：色彩鮮明的欄障\n朗屏（MTR:117）：觸覺車站佈置圖\n朗屏（MTR:117）：改裝障礙物\n朗屏（MTR:117）：闊閘機\n朗屏（MTR:117）：手攜式或活動摺板\n朗屏（MTR:117）：多用途空間\n朗屏（MTR:117）：無障礙洗手間 (已付車費區域)\n朗屏（MTR:117）：感應環迴系統\n朗屏（MTR:117）：乘客資訊顯示系統\n朗屏（MTR:117）：動感行車路綫圖\n朗屏（MTR:117）：港鐵車廂電視屏幕\n朗屏（MTR:117）：諮詢卡\n朗屏（MTR:117）：斜道；位置：B2 出口\n朗屏（MTR:117）：升降機 - 閘外區域；位置：A 出口\n朗屏（MTR:117）：升降機 - 已付車費區域\n设施配置不代表实时可用，也不能保证全程无障碍。",
+        "generation": "baseline",
+        "status": "retrieval_only",
+        "context": {
+          "station_ids": [
+            "MTR:117"
+          ],
+          "station_groups": [
+            [
+              "MTR:117"
+            ]
+          ]
+        },
+        "resolved_entities": [
+          {
+            "mention": "上轮站点",
+            "ids": [
+              "MTR:117"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow_two",
+      "question": "从香港站到机场怎么走？",
+      "http": 200,
+      "response": {
+        "cypher": "MATCH (s:Station)-[r:NEXT_TO]->(t:Station),(l:Line) WHERE l.id=r.line_id AND l.active='true' AND s.active='true' AND t.active='true' RETURN s.id AS source,t.id AS target,r.line_id AS line_id,r.evidence AS evidence LIMIT 5000",
+        "parameters": {
+          "source": "MTR:44",
+          "target": "MTR:47",
+          "objective": "stops"
+        },
+        "rows": [
+          {
+            "source": "MTR:44",
+            "target": "MTR:45",
+            "line_id": "MTR:AEL",
+            "evidence": "[{\"csv_record\": 6, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+          },
+          {
+            "source": "MTR:45",
+            "target": "MTR:46",
+            "line_id": "MTR:AEL",
+            "evidence": "[{\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+          },
+          {
+            "source": "MTR:46",
+            "target": "MTR:47",
+            "line_id": "MTR:AEL",
+            "evidence": "[{\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 9, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+          }
+        ],
+        "route": {
+          "status": "ok",
+          "objective": "stops",
+          "stations": [
+            "MTR:44",
+            "MTR:45",
+            "MTR:46",
+            "MTR:47"
+          ],
+          "lines": [
+            "MTR:AEL",
+            "MTR:AEL",
+            "MTR:AEL"
+          ],
+          "stops": 3,
+          "transfer_stations": [],
+          "transfers": 0,
+          "fare": null,
+          "travel_minutes": null,
+          "limitation": "Static topology only; fare requires a separate OD lookup. No journey time available.",
+          "source": "MTR:44",
+          "target": "MTR:47",
+          "rows": [
+            {
+              "source": "MTR:44",
+              "target": "MTR:45",
+              "line_id": "MTR:AEL",
+              "evidence": "[{\"csv_record\": 6, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+            },
+            {
+              "source": "MTR:45",
+              "target": "MTR:46",
+              "line_id": "MTR:AEL",
+              "evidence": "[{\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+            },
+            {
+              "source": "MTR:46",
+              "target": "MTR:47",
+              "line_id": "MTR:AEL",
+              "evidence": "[{\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 9, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+            }
+          ]
+        },
+        "route_options": [
+          {
+            "status": "ok",
+            "objective": "stops",
+            "stations": [
+              "MTR:44",
+              "MTR:45",
+              "MTR:46",
+              "MTR:47"
+            ],
+            "lines": [
+              "MTR:AEL",
+              "MTR:AEL",
+              "MTR:AEL"
+            ],
+            "stops": 3,
+            "transfer_stations": [],
+            "transfers": 0,
+            "fare": null,
+            "travel_minutes": null,
+            "limitation": "Static topology only; fare requires a separate OD lookup. No journey time available.",
+            "source": "MTR:44",
+            "target": "MTR:47",
+            "rows": [
+              {
+                "source": "MTR:44",
+                "target": "MTR:45",
+                "line_id": "MTR:AEL",
+                "evidence": "[{\"csv_record\": 6, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+              },
+              {
+                "source": "MTR:45",
+                "target": "MTR:46",
+                "line_id": "MTR:AEL",
+                "evidence": "[{\"csv_record\": 7, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+              },
+              {
+                "source": "MTR:46",
+                "target": "MTR:47",
+                "line_id": "MTR:AEL",
+                "evidence": "[{\"csv_record\": 8, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}, {\"csv_record\": 9, \"file\": \"mtr_lines_and_stations.csv\", \"sha256\": \"e0e781152e2e6c5f6d7763262acbae76577b71ca4c66b4b7b72a97252175e0c3\"}]"
+              }
+            ]
+          }
+        ],
+        "resolution": "同系统同站代码的多个票务ID分别计算，只使用真实边；未增加任何跨ID连接。",
+        "answer": "按最少站间数规划：3个站间，0次换乘。\n香港（MTR:44） — 机场快线 → 九龍（MTR:45） — 机场快线 → 青衣（MTR:46） — 机场快线 → 機場（MTR:47）\n换乘站：无需换乘。\n仅依据静态拓扑，不提供实际耗时。完整OD票价需单独查询；未推断缺失步行连接。",
+        "generation": "baseline",
+        "status": "retrieval_only",
+        "context": {
+          "station_ids": [
+            "MTR:44",
+            "MTR:39",
+            "MTR:47"
+          ],
+          "station_groups": [
+            [
+              "MTR:44",
+              "MTR:39"
+            ],
+            [
+              "MTR:47"
+            ]
+          ]
+        },
+        "resolved_entities": [
+          {
+            "mention": "香港",
+            "ids": [
+              "MTR:44",
+              "MTR:39"
+            ]
+          },
+          {
+            "mention": "机场",
+            "ids": [
+              "MTR:47"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow_two",
+      "question": "那里有什么设施？",
+      "http": 200,
+      "response": {
+        "status": "needs_clarification",
+        "answer": "上一轮提到了多个车站，请说明“那里”指哪个车站。",
+        "context": {
+          "station_ids": [],
+          "station_groups": []
+        },
+        "resolved_entities": []
+      }
+    }
+  ],
+  "planner_validation": [
+    {
+      "input": {
+        "intent": "route",
+        "parameters": {
+          "source": "MTR:44",
+          "target": "cannot_answer",
+          "objective": "stops"
+        }
+      },
+      "expected": "在路径算法调用之前拒绝无效终点ID，不执行拓扑路径搜索。",
+      "actual": "无法将target解析为已识别的真实站点ID，请明确起终点或车站",
+      "passed": true
+    },
+    {
+      "input": {
+        "intent": "route",
+        "parameters": {
+          "source": "MTR:44",
+          "target": "MTR:47",
+          "objective": "minutes"
+        }
+      },
+      "expected": "拒绝不支持的规划目标。",
+      "actual": "路线计划缺少起终点或包含无效规划目标",
+      "passed": true
+    }
+  ],
+  "model_transport_check": {
+    "name": "model_transport_failure",
+    "passed": true,
+    "actual": "模型服务连接失败或超时，请稍后重试；本次不自动重试。",
+    "network_requests": 0,
+    "method": "transport exception injected; no external request"
+  },
+  "summary": {
+    "business_scenarios": 13,
+    "business_passed": 13,
+    "planner_checks": 2,
+    "planner_passed": 2,
+    "transport_check_passed": true,
+    "overall_passed": true,
+    "scope": "HTTP API and TuGraph regression; no visual browser verification; no online model generation evaluation"
+  }
+}

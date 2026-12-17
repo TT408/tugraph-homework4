@@ -15,6 +15,8 @@ from backend.retrieval import retrieve
 from backend.maintenance import mutate, add_relationship
 from graphrag.answer import grounded_answer
 from graphrag.model import ModelUnavailable, model_enabled
+from backend.understanding import resolve_stations, ambiguity, rule_plan
+from backend.chat_service import retrieve_plan, summarize
 from graphrag.planner import plan
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -99,7 +101,7 @@ def status(user=Depends(current_user)):
 
 @app.get('/api/stations')
 def stations(user=Depends(current_user)):
-    return query("MATCH (s:Station) WHERE s.active='true' RETURN s.id AS id,s.name_zh AS name_zh,s.name_en AS name_en LIMIT 1000")
+    return query("MATCH (s:Station) WHERE s.active='true' RETURN s.id AS id,s.name_zh AS name_zh,s.name_en AS name_en,s.code AS code,s.system AS system LIMIT 1000")
 
 
 @app.get('/api/route')
@@ -138,54 +140,55 @@ def history(conversation: str='default', user=Depends(current_user)):
 @app.post('/api/chat')
 def chat(body: Chat, user=Depends(current_user)):
     all_stations = stations(user)
-    matched = [s for s in all_stations if any(name and name.lower() in body.question.lower()
-               for name in (s['id'], s['name_zh'], s['name_en']))]
     previous = accounts.history(user['id'], body.conversation)
     context = previous[-1]['response'].get('context', {}) if previous else {}
-    # Explicit follow-up words carry entity context; ordinary unrelated questions do not.
-    if not matched and any(word in body.question for word in ('那里', '那裡', '该站', '該站', '它')):
-        matched = [s for s in all_stations if s['id'] in context.get('station_ids', [])]
-    if any(word in body.question for word in ('分钟', '分鐘', '实时', '實時', '全程无障碍', '全程無障礙')):
-        result = {'status': 'cannot_answer', 'answer': '静态图谱不能支持运行时间、实时状态或全程无障碍保证。'}
+    groups = resolve_stations(body.question, all_stations)
+    ambiguous_followup = False
+    if not groups and any(word in body.question for word in ('那里', '那裡', '该站', '該站', '它', '这个站', '這個站')):
+        saved_groups = context.get('station_groups') or [context.get('station_ids', [])]
+        ambiguous_followup = len([ids for ids in saved_groups if ids]) > 1
+        for identities in ([] if ambiguous_followup else saved_groups):
+            found = [s for s in all_stations if s['id'] in identities]
+            if found:
+                groups.append(dict(candidates=found, explicit=False, mention='上轮站点'))
+    matched = list({s['id']:s for g in groups for s in g['candidates']}.values())
+    result = None
+    chosen = rule_plan(body.question, groups)
+    if ambiguous_followup:
+        result = dict(status='needs_clarification', answer='上一轮提到了多个车站，请说明“那里”指哪个车站。')
+    elif ambiguity(groups):
+        result = dict(status='needs_clarification', answer='站名对应不同交通系统或站点代码，请明确站点ID：'+
+                      '；'.join(s['name_zh']+' / '+s['id'] for s in matched), candidates=matched)
+    elif chosen and chosen['intent'] in ('unsupported', 'need_station', 'need_endpoints'):
+        messages = {'unsupported': '当前数据不包含可靠行程时间、实时状态或全程无障碍保证，不能据此作答。',
+                    'need_station': '请提供车站名称，例如“香港站有哪些无障碍设施？”。',
+                    'need_endpoints': '请明确起点和终点，例如“从香港站到机场怎么走？”。若站名未识别，可使用站点列表中的名称或完整ID。'}
+        result = dict(status='needs_clarification' if chosen['intent']!='unsupported' else 'cannot_answer',
+                      answer=messages[chosen['intent']])
     else:
-        selected = None
-        params = {}
-        if body.mode == 'full':
-            try:
-                planned = plan(body.question, matched, context)
-                if planned['intent'] != 'cannot_answer':
-                    selected, params = planned['intent'], planned['parameters']
-            except (ModelUnavailable, ValueError) as exc:
-                result = {'status': 'cannot_answer', 'answer': str(exc), 'generation': 'not_executed'}
-                accounts.remember(user['id'], body.conversation, body.question, result)
-                return result
-        elif matched:
-            if any(w in body.question for w in ('设施', '設施', '电梯', '電梯', '无障碍', '無障礙')):
-                selected, params = 'facilities', {'station': matched[0]['id']}
-            elif len(matched) >= 2 and any(w in body.question for w in ('票价', '票價', '多少钱', '多少錢')):
-                ordered = sorted(matched, key=lambda s: min((body.question.find(name) for name in (s['id'],s['name_zh'],s['name_en']) if name and name in body.question), default=9999))
-                selected, params = 'fare', {'source': ordered[0]['id'], 'target': ordered[1]['id']}
+        try:
+            if chosen is None and body.mode == 'full':
+                chosen = plan(body.question, matched, context)
+            if chosen is None or chosen['intent'] == 'cannot_answer':
+                result = dict(status='needs_clarification', answer='暂未识别到明确的交通查询。支持两站路线、票价、指定站设施、线路站点和换乘站查询；请提供站名或线路名。')
             else:
-                selected, params = 'station_search', {'id': matched[0]['id'], 'name': matched[0]['name_zh']}
-        if selected:
-            if selected == 'route':
-                if set(params) != {'source','target','objective'} or params['objective'] not in ('stops','transfers'):
-                    raise HTTPException(400, 'Invalid route plan')
-                topology = retrieve('rail_topology', {})
-                path = plan_route(topology['rows'],params['source'],params['target'],params['objective'])
-                keys = set(zip(path.get('stations',[]),path.get('stations',[])[1:],path.get('lines',[])))
-                path_rows = [r for r in topology['rows'] if (r['source'],r['target'],r['line_id']) in keys]
-                retrieval = dict(cypher=topology['cypher'],parameters=params,rows=path_rows,route=path)
-            else:
-                retrieval = retrieve(selected, params)
-            if body.mode == 'full':
-                result = grounded_answer(body.question, retrieval)
-            else:
-                result = dict(retrieval, status='retrieval_only' if retrieval['rows'] else 'cannot_answer',
-                              generation='baseline', answer='下方为实际数据库记录。' if retrieval['rows'] else '图谱没有相关记录，无法回答。')
-        else:
-            result = {'status': 'cannot_answer', 'answer': '未找到能够确定实体及查询类型的图谱证据，无法回答。'}
-    result['context'] = {'station_ids': [s['id'] for s in matched]}
+                intent, params = chosen['intent'], chosen['parameters']
+                retrieval = retrieve_plan(intent, params, groups)
+                answer = summarize(intent, retrieval, all_stations)
+                if body.mode == 'full' and retrieval['rows']:
+                    result = grounded_answer(body.question, retrieval)
+                    if result.get('generation') != 'qwen':
+                        result.update(answer=answer+'\n\n模型未生成可用答案，以上为规则整理的数据库检索结果。',
+                                      generation='deterministic_fallback', status='retrieval_only')
+                else:
+                    result = dict(retrieval, answer=answer, generation='baseline',
+                                  status='retrieval_only' if retrieval['rows'] else 'cannot_answer')
+        except (ModelUnavailable, ValueError) as exc:
+            result = dict(status='needs_clarification', generation='not_executed',
+                          answer='查询计划未执行：'+str(exc)+'。请明确站名/ID或改用规则检索。')
+    result['context'] = {'station_ids': [s['id'] for s in matched],
+                         'station_groups': [[s['id'] for s in g['candidates']] for g in groups]}
+    result['resolved_entities'] = [dict(mention=g['mention'], ids=[s['id'] for s in g['candidates']]) for g in groups]
     accounts.remember(user['id'], body.conversation, body.question, result)
     return result
 

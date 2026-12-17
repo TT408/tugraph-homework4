@@ -1,0 +1,203 @@
+{
+  "issue": "MTR-QA-20261217",
+  "status": "passed",
+  "reason": "用户随后授权运行；使用本地HTTP服务和真实TuGraph执行规则问答，模型计划/网络异常通过隔离桩验证，未发起模型网络请求。",
+  "execution": "用户重启后端后，登录网页逐项输入；full模式必须先确认免费额度。记录实际answer、parameters、rows、resolved_entities和Cypher，全部通过前问题不得标为verified。",
+  "cases": [
+    {
+      "id": "QAR001",
+      "question": "从香港站到机场怎么走？",
+      "mode": "baseline",
+      "expected": "识别香港多个同代码ID和機場MTR:47；route意图；不把cannot_answer作为站点；以真实边返回路线和证据。",
+      "actual": {
+        "status": "retrieval_only",
+        "generation": "baseline",
+        "rows": 3,
+        "evidence_file": "results/chat_regression_20261217.json"
+      },
+      "passed": true
+    },
+    {
+      "id": "QAR002",
+      "question": "從香港站到機場怎麼走？",
+      "mode": "baseline",
+      "expected": "与QAR001相同实体和路线意图。",
+      "actual": {
+        "status": "retrieval_only",
+        "generation": "baseline",
+        "rows": 3,
+        "evidence_file": "results/chat_regression_20261217.json"
+      },
+      "passed": true
+    },
+    {
+      "id": "QAR003",
+      "question": "从香港大学站到机场怎么走？",
+      "mode": "baseline",
+      "expected": "香港大學不被拆成香港和大學；若缺连接，应说明拓扑覆盖不足。",
+      "actual": {
+        "status": "cannot_answer",
+        "generation": "baseline",
+        "rows": 0,
+        "evidence_file": "results/chat_regression_20261217.json"
+      },
+      "passed": true
+    },
+    {
+      "id": "QAR004",
+      "question": "香港站有哪些无障碍设施？",
+      "mode": "baseline",
+      "expected": "分别读取MTR:44和MTR:39；本地快照MTR:39有20条配置，结果保留实际ID与证据；不得以MTR:44空结果宣称香港没有设施。",
+      "actual": {
+        "status": "retrieval_only",
+        "generation": "baseline",
+        "rows": 20,
+        "evidence_file": "results/chat_regression_20261217.json"
+      },
+      "passed": true
+    },
+    {
+      "id": "QAR005",
+      "question": "MTR:44有哪些无障碍设施？",
+      "mode": "baseline",
+      "expected": "显式ID只查44，不自动替换为39；空结果解释为该ID没有记录。",
+      "actual": {
+        "status": "cannot_answer",
+        "generation": "baseline",
+        "rows": 0,
+        "evidence_file": "results/chat_regression_20261217.json"
+      },
+      "passed": true
+    },
+    {
+      "id": "QAR006",
+      "question": "从中环到金钟怎么走？",
+      "mode": "baseline",
+      "expected": "识别中環、金鐘，执行真实拓扑路线查询而非station_search。",
+      "actual": {
+        "status": "retrieval_only",
+        "generation": "baseline",
+        "rows": 1,
+        "evidence_file": "results/chat_regression_20261217.json"
+      },
+      "passed": true
+    },
+    {
+      "id": "QAR007",
+      "question": "从香港到机场票价多少钱？",
+      "mode": "baseline",
+      "expected": "按候选OD分别检索，不把不同票务ID金额混合；返回支付及乘客原字段与港币金额。",
+      "actual": {
+        "status": "retrieval_only",
+        "generation": "baseline",
+        "rows": 1,
+        "evidence_file": "results/chat_regression_20261217.json"
+      },
+      "passed": true
+    },
+    {
+      "id": "QAR008",
+      "question": "港岛线有哪些站？",
+      "mode": "baseline",
+      "expected": "查询MTR:ISL，不按香港站资料处理；不把无序列表称为行车顺序。",
+      "actual": {
+        "status": "retrieval_only",
+        "generation": "baseline",
+        "rows": 17,
+        "evidence_file": "results/chat_regression_20261217.json"
+      },
+      "passed": true
+    },
+    {
+      "id": "QAR009",
+      "question": "屯门有哪些设施？",
+      "mode": "baseline",
+      "expected": "MTR与LR同名但系统不同，返回候选并要求明确ID，不擅自合并。",
+      "actual": {
+        "status": "needs_clarification",
+        "generation": null,
+        "rows": 0,
+        "evidence_file": "results/chat_regression_20261217.json"
+      },
+      "passed": true
+    },
+    {
+      "id": "QAR010",
+      "question": "现在列车几分钟到？",
+      "mode": "baseline",
+      "expected": "明确静态数据不支持实时到达时间，不生成分钟数。",
+      "actual": {
+        "status": "cannot_answer",
+        "generation": null,
+        "rows": 0,
+        "evidence_file": "results/chat_regression_20261217.json"
+      },
+      "passed": true
+    },
+    {
+      "id": "QAR011",
+      "question": "从香港站到不存在的车站怎么走？",
+      "mode": "baseline",
+      "expected": "要求补充终点，不能编造ID或按第一个站点回资料。",
+      "actual": {
+        "status": "needs_clarification",
+        "generation": null,
+        "rows": 0,
+        "evidence_file": "results/chat_regression_20261217.json"
+      },
+      "passed": true
+    },
+    {
+      "id": "QAR012",
+      "question": "香港站有哪些无障碍设施？",
+      "mode": "full",
+      "expected": "规则检索先得到实际设施行；仅用户确认免费额度后才测模型生成；网络失败时保留规则摘要并说明模型未完成。",
+      "actual": {
+        "status": "retrieval_only",
+        "generation": "deterministic_fallback",
+        "rows": 20,
+        "evidence_file": "results/chat_regression_20261217.json"
+      },
+      "passed": true
+    },
+    {
+      "id": "QAR013",
+      "question": "那里有什么设施？",
+      "mode": "baseline",
+      "expected": "先询问朗屏设施后追问：继承单一站点；先询问两站路径后追问：要求明确那里指哪个站。",
+      "actual": {
+        "single_station_followup": "retrieval_only",
+        "multiple_station_followup": "needs_clarification"
+      },
+      "passed": true
+    }
+  ],
+  "planner_validation": [
+    {
+      "input": {
+        "intent": "route",
+        "parameters": {
+          "source": "MTR:44",
+          "target": "cannot_answer",
+          "objective": "stops"
+        }
+      },
+      "expected": "在路径算法调用之前拒绝无效终点ID，不执行拓扑路径搜索。",
+      "actual": "无法将target解析为已识别的真实站点ID，请明确起终点或车站",
+      "passed": true
+    },
+    {
+      "input": {
+        "intent": "route",
+        "parameters": {
+          "source": "MTR:44",
+          "target": "MTR:47",
+          "objective": "minutes"
+        }
+      },
+      "expected": "拒绝不支持的规划目标。",
+      "actual": "路线计划缺少起终点或包含无效规划目标",
+      "passed": true
+    }
+  ]
+}
